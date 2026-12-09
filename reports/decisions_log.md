@@ -17,4 +17,4 @@ any of these by editing config/settings.yaml and adding a dated line here.
 | 2026-12-09 | Software-loan exposure tagging | Deferred to v2 | Hand-tagging is expensive; separate from the rate question. |
 | 2026-12-09 | Universe scope | Credit BDCs for the main analysis; venture-equity BDCs (GSVC/SSSS/NSLR, TINY, XRDC, RVII, Firsthand, Rand, Equus) kept in the universe but flagged and excluded from the main regressions | Their NAVs are equity marks; the rate-earnings channel does not apply. |
 | 2026-12-09 | BDC window | A company is in the universe only while it is both exchange-listed and a BDC (Medallion until 2018-04, Newtek 2014-11 to 2023-01, Harris & Harris until 2017-03, AFC from 2025-12-31) | Avoids mixing in non-BDC periods. |
-| 2026-12-09 | Prices for dead BDCs | OPEN: no free source found; see reports/m1_data_notes.md | 20 dead names, ~19% of company-years. Needs Taha's call before buying anything. |
+| 2026-12-09 | Prices for dead BDCs | Tiingo API (Taha chose it; his key, kept outside the repo) | Covers 17 of 20 dead names with full history. |

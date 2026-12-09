@@ -8,3 +8,5 @@ data/raw/edgar/full-index/
 data/raw/edgar/submissions/
 data/interim/
 .ipynb_checkpoints/
+data/raw/edgar/docs/
+data/raw/edgar/companyfacts/
