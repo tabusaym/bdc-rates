@@ -131,6 +131,8 @@ def curves(rows: pd.DataFrame, fil: pd.DataFrame, col: str = "net_ps") -> dict:
     """accession -> SensCurve, for usable filings only."""
     ok = set(fil.loc[usable(fil), "accession"])
     out = {}
+    if col not in rows:
+        return out
     for acc, d in rows[rows.accession.isin(ok)].groupby("accession"):
         d = d.dropna(subset=[col])
         if len(d):

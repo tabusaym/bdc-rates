@@ -151,3 +151,28 @@ LIBOR history and 12-month forwards.
   incentive fees (PSEC also shows an after-fee column, kept as `net_after_fees`).
 * Pre-2018 tables are LIBOR-based; SOFR afterwards. `r_base` must match the index the filing used.
 * Shares are the cover-page count (a few weeks after period end), not the weighted average.
+
+## Forward NII and coverage panel (wired 2026-12-09)
+
+`scripts/build_coverage.py` -> `data/processed/coverage_weekly.parquet`, one row per
+company-week of the M3 weekly panel (`src/bdc/features/coverage.py`). Inputs, all as-of
+with `known_date < t`:
+
+* run-rate NII = latest quarter's `nii_ps` × 4 (M2 `nii_pit`, `nii_ok` only)
+* regular dividend = latest regular payment × 12 (median gap ≤ 45 days) or × 4.
+  Regular = M2's non-irregular payments plus any the release calls
+  regular/quarterly/monthly/base (M2 flags BXSL's 2022 quarterlies as irregular
+  because of its specials); supplemental/special/additional excluded. Known at the
+  declaration date where matched, else the ex-date.
+* sensitivity = latest usable 7A table; filings flagged `review` are skipped
+* r_base = M4 `r_now` on the table's balance-sheet date; r_now and r_fwd = M4
+  `r_now` and `implied_12m` on t (market close)
+* every per-share input is moved to date t's share basis using the split ratios
+
+Columns: `nii_run_ps, div_annual_ps, cov_now, nii_fwd_ps, cov_fwd, d_cov` (fwd − now),
+`d_nii_fwd_pct`, `method` (per_share / pct), `extrapolated`, `shock_now_bp`,
+`shock_fwd_bp`, ages of the NII and the table.
+
+Coverage (credit BDCs): current coverage on 80% of company-weeks, forward coverage on
+66% (92% since 2023). The binding gap is M2's NII (72% of quarters; ARCC has none
+before 2022), not the tables.
