@@ -169,3 +169,19 @@ def nii_row(text: str) -> float | None:
             continue
         return -v if raw.startswith("(") else v
     return None
+
+
+# Financial-highlights table: "Net asset value, beginning of period $ 10.18 $ 10.51 Net investment income (1) 0.20 0.30"
+# NOTE: in Q2/Q3 10-Qs many filers show year-to-date columns here; callers must de-cumulate.
+FH_NII = re.compile(r"(?i)net\s+asset\s+value,?\s+(?:at\s+)?beginning\s+of\s+(?:the\s+)?(?:period|year)[^A-Za-z]{0,60}?"
+                    r"(?:income\s+from\s+operations\s*(?:\(\w\))?\s*)?(?:\(\d\)\s*)?"
+                    r"net\s+investment\s+(?:income|loss)(?:\s*\(loss\))?\s*(?:\(\w{1,2}\)\s*)*\$?\s*(\(?\d{1,2}\.\d{2,3}\s*\)?)")
+
+
+def fh_nii(text: str) -> float | None:
+    m = FH_NII.search(text)
+    if not m:
+        return None
+    raw = m.group(1).replace(" ", "")
+    v = float(raw.strip("()"))
+    return -v if raw.startswith("(") else v

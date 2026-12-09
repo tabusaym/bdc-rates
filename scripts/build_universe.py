@@ -82,7 +82,8 @@ def main() -> int:
         problems.append(f"ticker reused across CIKs inside universe: {ov.ticker.unique()}")
 
     PROCESSED.mkdir(parents=True, exist_ok=True)
-    keep = ["cik", "name", "edgar_name", "fate", "successor", "listed", "delisted", "bdc_start", "bdc_end", "dead",
+    u["category"] = u["category"].fillna("credit") if "category" in u else "credit"
+    keep = ["cik", "name", "edgar_name", "category", "fate", "successor", "listed", "delisted", "bdc_start", "bdc_end", "dead",
             "first_periodic", "last_periodic", "note", "verify"]
     u = u[[c for c in keep if c in u]]
     for c in ("successor", "note", "verify"):
