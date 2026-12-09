@@ -36,8 +36,9 @@ so, can the lag be traded after costs?
 | M1 Universe and prices | Done: 71 of 74 priced (Yahoo + Tiingo for dead names). See [reports/m1_data_notes.md](reports/m1_data_notes.md) |
 | M2 Fundamentals point-in-time (with as-of join test) | Done; NII partial. See [reports/m2_data_notes.md](reports/m2_data_notes.md) |
 | M3 Discount panel + Stage 0 | Done. See [reports/m3_notes.md](reports/m3_notes.md) |
-| M4-M6 | In progress in parallel threads |
-| M7-M11 | Not started (M7 is the gate) |
+| M4-M6 | Done (rates, controls, rate sensitivity). See reports/m4_m5_notes.md, reports/m6_rate_sensitivity.md |
+| M7 Stages 1-2 (H1-H3) | Done: small same-week rate effect, no sensitivity interaction, no lag. See [reports/m7_gate.md](reports/m7_gate.md) |
+| M8-M11 | Not started; waiting on the M7 gate decision |
 
 ## Rules for this codebase
 

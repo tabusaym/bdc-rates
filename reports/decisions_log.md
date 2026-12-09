@@ -23,3 +23,6 @@ any of these by editing config/settings.yaml and adding a dated line here.
 | 2026-12-09 | Credit control for 2012+ | HYG/JNK returns and Baa-10Y spread; ICE HY OAS only from 2023-12 | FRED truncated ICE history to ~3 years. |
 | 2026-12-09 | Rate sensitivity measure (M6) | Read each filing's full Item 7A table at the implied shock (interpolated, flat beyond the disclosed range) rather than a single S per 100 bp | The tables already reflect floors and fixed/floating debt; one S misses the asymmetry when floors bind. Single-S formula kept for filings with one shock. |
 | 2026-12-09 | Known date for 10-Q/10-K data (M6) | Usable from the day after the EDGAR filing date | Filing dates have no time of day; many are filed after the close. |
+| 2026-12-09 | M7 dependent variable | Weekly discount change with that week's dividends added back, winsorized 1/99%; price-only and unwinsorized as checks | The ex-dividend drop is not a valuation change; a handful of extreme weeks otherwise dominate. |
+| 2026-12-09 | M7 sample | 2012-01 to 2024-12 (holdout 2025+ untouched); credit BDCs only | Holdout rule. |
+| 2026-12-09 | H2 sensitivity measure | % of run-rate NII lost per 100 bp of cuts (Item 7A S(-100) / trailing-4Q NII x 4), as of filing date + 1 day; S(+100) and liability offset as alternatives | Matches the handoff's NII rate beta. |
