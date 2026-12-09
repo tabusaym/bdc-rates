@@ -53,3 +53,24 @@ def parse_chart(path: Path) -> tuple[pd.DataFrame, dict]:
     df["ret_px"] = df["close"].pct_change()
     df["ret_yahoo_adj"] = df["adjclose"].pct_change()
     return df.reset_index(), meta
+
+
+def parse_tiingo(path: Path) -> tuple[pd.DataFrame, dict]:
+    """Same output columns as parse_chart. Tiingo `close` is unadjusted (as printed);
+    `splitFactor` on the split date uses the same convention as Yahoo (2.0 = 2-for-1)."""
+    doc = json.loads(Path(path).read_text())
+    meta = doc["meta"]
+    p = pd.DataFrame(doc["prices"])
+    p["date"] = pd.to_datetime(p["date"]).dt.tz_localize(None).dt.normalize()
+    p = p.sort_values("date").drop_duplicates("date", keep="last").reset_index(drop=True)
+    after = p["splitFactor"][::-1].cumprod()[::-1].shift(-1).fillna(1.0)
+    df = pd.DataFrame({"date": p.date, "open": p.open / after, "high": p.high / after, "low": p.low / after,
+                       "close": p.close / after, "volume": p.volume * after, "adjclose": p.adjClose,
+                       "div": p.divCash / after, "split_ratio": p.splitFactor,
+                       "close_raw": p.close, "div_raw": p.divCash})
+    gross = (df["close"] + df["div"]) / df["close"].shift(1)
+    df["ret_tr"] = gross - 1
+    df["tr_index"] = gross.fillna(1.0).cumprod()
+    df["ret_px"] = df["close"].pct_change()
+    df["ret_yahoo_adj"] = df["adjclose"].pct_change()  # Tiingo adjClose; name kept for one schema
+    return df, {"longName": meta.get("name"), "startDate": meta.get("startDate"), "endDate": meta.get("endDate")}

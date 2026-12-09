@@ -9,8 +9,9 @@ from __future__ import annotations
 
 import pandas as pd
 
-from bdc.clean.prices import parse_chart
+from bdc.clean.prices import parse_chart, parse_tiingo
 from bdc.ingest.prices import YAHOO_DIR
+from bdc.ingest.prices_tiingo import TIINGO_DIR
 from bdc.utils.paths import PROCESSED, REPORTS
 
 SAMPLE_START = pd.Timestamp("2012-01-01")
@@ -36,11 +37,20 @@ for r in u.itertuples():
             df, meta = parse_chart(files[-1])
         except (KeyError, TypeError, IndexError):
             df = None
+    source, src_ticker = "yahoo", (cur.ticker.iloc[0] if len(cur) else None)
+    if df is None and r.dead:
+        # dead names: Tiingo keeps delisted tickers, keyed by the LAST ticker used
+        last = spells.ticker.iloc[-1]
+        tf = sorted((TIINGO_DIR / last).glob("*.json"))
+        if tf:
+            df, meta = parse_tiingo(tf[-1])
+            source, src_ticker = "tiingo", last
     if df is None:
         rows.append({**rec, "status": "NO FREE SOURCE (dead ticker)"}); continue
     df = df[(df.date >= win_start - pd.Timedelta(days=10)) & (df.date <= win_end)].copy()
     df["cik"] = r.cik
-    df["source_ticker"] = cur.ticker.iloc[0]
+    df["source_ticker"] = src_ticker
+    df["source"] = source
     # ticker in force on each date
     df["ticker"] = None
     for s in spells.itertuples():
@@ -51,7 +61,7 @@ for r in u.itertuples():
     bdays = len(pd.bdate_range(win_start, win_end))
     first_gap = (got.date.min() - win_start).days if len(got) else None
     tr_check = (got.ret_tr - got.ret_yahoo_adj).abs()
-    rows.append({**rec, "status": "ok", "first_date": got.date.min().date(), "last_date": got.date.max().date(),
+    rows.append({**rec, "status": "ok", "source": source, "first_date": got.date.min().date(), "last_date": got.date.max().date(),
                  "days": len(got), "coverage_vs_bdays": round(len(got) / bdays, 3), "start_gap_days": first_gap,
                  "yahoo_name": meta.get("longName"), "n_divs": int((got["div"] > 0).sum()),
                  "n_splits": int((got.split_ratio != 1).sum()),

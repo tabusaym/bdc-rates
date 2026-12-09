@@ -7,6 +7,7 @@ changing period, e.g. this quarter's EDGAR index).
 from __future__ import annotations
 
 import os
+import threading
 import time
 from pathlib import Path
 
@@ -17,6 +18,7 @@ import requests
 SEC_USER_AGENT = os.environ.get("SEC_USER_AGENT", "bdc-rates-research research@example.org")
 _SEC_MIN_INTERVAL = 0.12  # SEC fair-access limit is 10 req/s; stay under it
 _last_sec_call = 0.0
+_lock = threading.Lock()
 
 _session = requests.Session()
 
@@ -24,10 +26,11 @@ _session = requests.Session()
 def sec_get(url: str, retries: int = 4) -> requests.Response:
     global _last_sec_call
     for attempt in range(retries):
-        wait = _SEC_MIN_INTERVAL - (time.time() - _last_sec_call)
-        if wait > 0:
-            time.sleep(wait)
-        _last_sec_call = time.time()
+        with _lock:  # global pacing across threads
+            wait = _SEC_MIN_INTERVAL - (time.time() - _last_sec_call)
+            if wait > 0:
+                time.sleep(wait)
+            _last_sec_call = time.time()
         r = _session.get(url, headers={"User-Agent": SEC_USER_AGENT, "Accept-Encoding": "gzip, deflate"}, timeout=60)
         if r.status_code == 200:
             return r
