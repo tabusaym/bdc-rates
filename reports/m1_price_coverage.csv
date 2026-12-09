@@ -1,0 +1,75 @@
+cik,name,fate,need_start,need_end,tickers,status,first_date,last_date,days,coverage_vs_bdays,start_gap_days,yahoo_name,n_divs,n_splits,tr_vs_yahoo_max_abs_diff,zero_volume_days
+1287750,Ares Capital,active,2012-01-01,2026-12-09,ARCC,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Ares Capital Corporation,59.0,0.0,0.0016215014880258671,0.0
+1396440,Main Street Capital,active,2012-01-01,2026-12-09,MAIN,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Main Street Capital Corporation,214.0,0.0,0.0007376617947603137,0.0
+1280784,Hercules Capital,active,2012-01-01,2026-12-09,HTGC,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,"Hercules Capital, Inc.",60.0,0.0,0.0021823333000412504,0.0
+1287032,Prospect Capital,active,2012-01-01,2026-12-09,PSEC,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Prospect Capital Corporation,179.0,0.0,0.0009199214704926906,0.0
+1143513,Gladstone Capital,active,2012-01-01,2026-12-09,GLAD,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Gladstone Capital Corporation,183.0,1.0,0.003526103313358009,0.0
+1321741,Gladstone Investment,active,2012-01-01,2026-12-09,GAIN,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,,201.0,0.0,0.0010739123027234676,0.0
+1383414,PennantPark Investment,active,2012-01-01,2026-12-09,PNNT,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,PennantPark Investment Corporation,85.0,0.0,0.006837128080881771,0.0
+1504619,PennantPark Floating Rate Capital,active,2012-01-01,2026-12-09,PFLT,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,PennantPark Floating Rate Capital Ltd.,183.0,0.0,0.0024450965803567426,0.0
+1418076,SLR Investment (fka Solar Capital),active,2012-01-01,2026-12-09,SLRC,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,SLR Investment Corp.,71.0,0.0,0.012085740397110634,0.0
+1476765,Golub Capital BDC,active,2012-01-01,2026-12-09,GBDC,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,"Golub Capital BDC, Inc.",66.0,1.0,0.0008973312367834829,0.0
+1487428,Horizon Technology Finance,active,2012-01-01,2026-12-09,HRZN,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Horizon Technology Finance Corporation,171.0,0.0,0.002075086122851455,0.0
+1496099,New Mountain Finance,active,2012-01-01,2026-12-09,NMFC,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,New Mountain Finance Corporation,64.0,0.0,0.002703256674232213,0.0
+1513363,Fidus Investment,active,2012-01-01,2026-12-09,FDUS,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Fidus Investment Corporation,62.0,0.0,0.006064871195882393,0.0
+1508655,Sixth Street Specialty Lending (fka TPG Specialty),active,2014-03-21,2026-12-09,TSLX,ok,2014-03-21,2026-12-09,3200.0,0.964,0.0,"Sixth Street Specialty Lending, Inc.",87.0,0.0,0.0018755071354198405,0.0
+1370755,BlackRock TCP Capital,active,2012-04-04,2026-12-09,TCPC,ok,2012-04-04,2026-12-09,3692.0,0.964,0.0,BlackRock TCP Capital Corp.,59.0,0.0,0.00833800973697929,0.0
+1551901,Stellus Capital,active,2012-11-08,2026-12-09,SCM,ok,2012-11-08,2026-12-09,3542.0,0.964,0.0,Stellus Capital Investment Corporation,155.0,1.0,0.0012436037415570755,0.0
+1552198,WhiteHorse Finance,active,2012-12-05,2026-12-09,WHF,ok,2012-12-06,2026-12-09,3523.0,0.964,1.0,"WhiteHorse Finance, Inc.",63.0,0.0,0.004862845347126665,0.0
+1487918,OFS Capital,active,2012-11-08,2026-12-09,OFS,ok,2012-11-08,2026-12-09,3542.0,0.964,0.0,OFS Capital Corporation,55.0,0.0,0.015038551020535529,0.0
+1544206,Carlyle Secured Lending (fka TCG BDC),active,2017-06-14,2026-12-09,CGBD,ok,2017-06-14,2026-12-09,2386.0,0.964,0.0,"Carlyle Secured Lending, Inc.",38.0,0.0,0.004009045926900989,0.0
+1572694,Goldman Sachs BDC,active,2015-03-18,2026-12-09,GSBD,ok,2015-03-18,2026-12-09,2951.0,0.964,0.0,"Goldman Sachs BDC, Inc.",54.0,0.0,0.0013748537894081592,0.0
+1633336,Crescent Capital BDC,active,2020-02-03,2026-12-09,CCAP,ok,2020-02-03,2026-12-09,1723.0,0.964,0.0,"Crescent Capital BDC, Inc.",43.0,0.0,0.001471925273684782,0.0
+1580345,TriplePoint Venture Growth,active,2014-03-06,2026-12-09,TPVG,ok,2014-03-06,2026-12-09,3211.0,0.964,0.0,TriplePoint Venture Growth BDC Corp.,55.0,0.0,0.0025741319281697983,0.0
+1655050,Bain Capital Specialty Finance,active,2018-11-15,2026-12-09,BCSF,ok,2018-11-15,2026-12-09,2026.0,0.962,0.0,"Bain Capital Specialty Finance, Inc.",33.0,1.0,0.004733877369638484,0.0
+1675033,Great Elm Capital,active,2016-11-04,2026-12-09,GECC,ok,2016-11-04,2026-12-09,2537.0,0.963,0.0,Great Elm Capital Corp.,74.0,2.0,0.0031760471857634753,1.0
+1736035,Blackstone Secured Lending,active,2021-10-28,2026-12-09,BXSL,ok,2021-10-28,2026-12-09,1284.0,0.962,0.0,Blackstone Secured Lending Fund,24.0,0.0,0.0009419144674924773,0.0
+1786108,Trinity Capital,active,2021-01-29,2026-12-09,TRIN,ok,2021-01-29,2026-12-09,1473.0,0.963,0.0,Trinity Capital Inc.,31.0,0.0,0.0036393005697077374,0.0
+1653384,Runway Growth Finance,active,2021-10-21,2026-12-09,RWAY,ok,2021-10-21,2026-12-09,1289.0,0.962,0.0,Runway Growth Finance Corp.,21.0,0.0,0.0015068391812508297,0.0
+1534254,CION Investment,active,2021-10-05,2026-12-09,CION,ok,2021-10-05,2026-12-09,1301.0,0.962,0.0,CION Investment Corporation,35.0,0.0,0.0007959462388208438,0.0
+1794776,Palmer Square Capital BDC,active,2024-01-17,2026-12-09,PSBD,ok,2024-01-18,2026-12-09,727.0,0.962,1.0,Palmer Square Capital BDC Inc.,11.0,0.0,0.0011965192243059697,0.0
+1737924,Nuveen Churchill Direct Lending,active,2024-01-25,2026-12-09,NCDL,ok,2024-01-25,2026-12-09,722.0,0.963,0.0,Nuveen Churchill Direct Lending Corp.,15.0,0.0,0.0005457080142163839,0.0
+1782524,Morgan Stanley Direct Lending,active,2024-01-24,2026-12-09,MSDL,ok,2024-01-24,2026-12-09,723.0,0.963,0.0,Morgan Stanley Direct Lending Fund,14.0,0.0,0.001105166223011378,0.0
+1747172,Kayne Anderson BDC,active,2024-05-22,2026-12-09,KBDC,ok,2024-05-22,2026-12-09,640.0,0.961,0.0,"Kayne Anderson BDC, Inc.",13.0,0.0,0.0008061733611659516,0.0
+1747777,Blue Owl Technology Finance,active,2025-06-12,2026-12-09,OTF,ok,2025-06-12,2026-12-09,376.0,0.964,0.0,Blue Owl Technology Finance Corp.,11.0,0.0,0.00045803647968400973,0.0
+1535778,MSC Income Fund,active,2025-01-29,2026-12-09,MSIF,ok,2025-01-29,2026-12-09,469.0,0.965,0.0,"MSC Income Fund, Inc.",12.0,0.0,0.0008210984487968531,0.0
+17313,Capital Southwest,active,2012-01-01,2026-12-09,CSWC,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Capital Southwest Corporation,64.0,2.0,0.0024800994065270476,0.0
+878932,Equus Total Return,active,2012-01-01,2026-12-09,EQS,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,"Equus Total Return, Inc.",0.0,0.0,0.0,217.0
+81955,Rand Capital,active,2012-01-01,2026-12-09,RAND,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Rand Capital Corporation,25.0,1.0,0.028695882412375306,556.0
+1377936,Saratoga Investment (fka GSC Investment),active,2012-01-01,2026-12-09,SAR,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Saratoga Investment Corp.,67.0,0.0,0.005300839302811111,24.0
+1495584,Firsthand Technology Value Fund,active,2012-01-01,2026-08-18,SVVC,ok,2012-01-03,2026-08-18,3677.0,0.963,2.0,"Firsthand Technology Value Fund, Inc.",4.0,0.0,0.0015085029686873197,171.0
+1843162,Chicago Atlantic BDC (fka Silver Spike Investment),active,2022-02-04,2026-12-09,SSIC/LIEN,ok,2022-02-04,2026-12-09,1216.0,0.962,0.0,"Chicago Atlantic BDC, Inc.",13.0,0.0,0.0020365135503627174,57.0
+1822523,Advanced Flower Capital (fka AFC Gamma),active,2025-12-31,2026-12-09,AFCG,ok,2025-12-31,2026-12-09,237.0,0.963,0.0,Advanced Flower Capital Inc.,3.0,0.0,0.00168186170859852,0.0
+2131040,Robinhood Ventures Fund II,active,2026-09-01,2026-12-09,RVII,ok,2026-09-01,2026-12-09,70.0,0.972,0.0,Robinhood Ventures Fund II,0.0,0.0,0.0,0.0
+1422183,FS KKR Capital (fka FS Investment Corp),active,2014-04-16,2026-12-09,FSIC/FSK,ok,2014-04-16,2026-12-09,3182.0,0.964,0.0,FS KKR Capital Corp.,65.0,1.0,0.0018866696098387425,0.0
+1278752,MidCap Financial Investment (fka Apollo Investment),active,2012-01-01,2026-12-09,AINV/MFIC,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,MidCap Financial Investment Corporation,61.0,1.0,0.004881118993550815,0.0
+1414932,Oaktree Specialty Lending (fka Fifth Street Finance),active,2012-01-01,2026-12-09,FSC/OCSL,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Oaktree Specialty Lending Corporation,100.0,1.0,0.0024374381369998144,0.0
+1379785,Barings BDC (fka Triangle Capital),active,2012-01-01,2026-12-09,TCAP/BBDC,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,"Barings BDC, Inc.",62.0,0.0,0.0021148209686094877,0.0
+1259429,Oxford Square Capital (fka TICC Capital),active,2012-01-01,2026-12-09,TICC/OXSQ,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Oxford Square Capital Corp.,121.0,0.0,0.006669659797924998,0.0
+1372807,"BCP Investment (fka KCAP Financial, Portman Ridge)",active,2012-01-01,2026-12-09,KCAP/PTMN/BCIC,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,BCP Investment Corp.,66.0,1.0,0.004640456859304809,0.0
+1490349,PhenixFIN (fka Medley Capital),active,2012-01-01,2026-12-09,MCC/PFX,ok,2012-01-03,2026-12-08,3755.0,0.963,2.0,PhenixFIN Corporation,5.0,1.0,0.000997273698784662,245.0
+1509470,"Neostellar Capital (fka GSV Capital, SuRo Capital)",active,2012-01-01,2026-12-09,GSVC/SSSS/NSLR,ok,2012-01-03,2026-12-09,3756.0,0.964,2.0,Neostellar Capital Corp.,17.0,0.0,0.00816556640732835,3.0
+1578348,Investcorp Credit Management BDC (fka CM Finance),active,2014-02-05,2026-12-09,CMFN/ICMB,ok,2014-02-06,2026-12-09,3230.0,0.964,1.0,"Investcorp Credit Management BDC, Inc.",49.0,1.0,0.015002413038282092,0.0
+1655888,Blue Owl Capital Corp (fka Owl Rock Capital Corp),active,2019-07-18,2026-12-09,ORCC/OBDC,ok,2019-07-18,2026-12-09,1860.0,0.964,0.0,Blue Owl Capital Corporation,43.0,0.0,0.0017439868975890338,2.0
+1000209,Medallion Financial,converted,2012-01-01,2018-04-02,TAXI/MFIN,ok,2012-01-03,2018-04-02,1571.0,0.963,2.0,Medallion Financial Corp.,20.0,0.0,0.0007907843014733906,0.0
+1587987,Newtek Business Services / NewtekOne,converted,2014-11-12,2023-01-06,NEWT,ok,2014-11-12,2023-01-06,2052.0,0.964,0.0,"NewtekOne, Inc.",33.0,0.0,0.0033432887179133397,0.0
+893739,Harris & Harris Group (now 180 Degree Capital),converted,2012-01-01,2017-03-30,TINY,NO FREE SOURCE (dead ticker),,,,,,,,,,
+817473,American Capital,acquired,2012-01-01,2017-01-03,ACAS,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1141299,MCG Capital,acquired,2012-01-01,2015-08-18,MCGC,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1297704,OHA Investment (fka NGP Capital Resources),merged,2012-01-01,2019-12-18,NGPC/OHAI,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1099941,MVC Capital,merged,2012-01-01,2020-12-23,MVC,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1326003,BlackRock Capital Investment (fka BlackRock Kelso),merged,2012-01-01,2024-03-18,BKCC,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1494538,Corporate Capital Trust,merged,2017-11-14,2018-12-19,CCT,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1490013,Full Circle Capital,merged,2012-01-01,2016-11-03,FULL,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1508171,SLR Senior Investment (fka Solar Senior Capital),merged,2012-01-01,2022-04-01,SUNS,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1509892,Garrison Capital,merged,2013-03-27,2020-10-28,GARS,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1512931,Monroe Capital,merged,2012-10-25,2026-04-14,MRCC,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1525759,FS KKR Capital Corp II (fka FS Investment Corp II),merged,2020-06-17,2021-06-16,FSKR,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1559909,Harvest Capital Credit,merged,2013-05-03,2021-06-09,HCAP,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1571329,Logan Ridge Finance (fka Capitala Finance),merged,2013-09-25,2025-07-15,CPTA/LRFC,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1577791,Oaktree Strategic Income (fka Fifth Street Senior Floating Rate),merged,2013-07-12,2021-03-19,FSFR/OCSI,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1578620,Alcentra Capital,merged,2014-05-09,2020-01-31,ABDC,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1581934,American Capital Senior Floating,acquired,2014-01-16,2018-08-16,ACSF,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1807427,Blue Owl Capital Corp III,merged,2024-01-25,2025-01-13,OBDE,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1464963,First Eagle Alternative Capital BDC (fka THL Credit),acquired,2012-01-01,2023-03-09,TCRD/FCRD,NO FREE SOURCE (dead ticker),,,,,,,,,,
+1444706,Crossroads Capital (fka Keating Capital,delisted,2012-01-01,2017-06-23,KIPO/BDCV/XRDC,NO FREE SOURCE (dead ticker),,,,,,,,,,

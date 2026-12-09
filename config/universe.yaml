@@ -1,0 +1,185 @@
+# Exchange-listed U.S. BDCs, 2012-01-01 onward, including dead/merged names.
+#
+# How this list was built (see scripts/build_universe.py, which checks it):
+#   1. Every CIK that filed a BDC election/withdrawal/intent form (N-54A,
+#      N-54C, N-6F) in EDGAR form indexes 1996-2026, plus N-2 filers that also
+#      filed an exchange registration (8-A12B), plus pre-1996 names in
+#      universe_supplement.yaml.
+#   2. Kept those with an Investment Company Act file number 814-xxxxx (BDC).
+#   3. Kept those with exchange-listing evidence (8-A12B, 25-NSE, or a current
+#      NYSE/Nasdaq ticker) and BDC status overlapping the sample.
+#   4. Each name below was hand-curated from EDGAR evidence (former names with
+#      dates, N-54A/N-54C dates, Form 25 delisting notices). The build script
+#      fails if an EDGAR candidate is neither listed here nor in `excluded`.
+#
+# Fields:
+#   tickers: list of {ticker, start, end}. end null = current. The *current*
+#            ticker usually carries the full price history on Yahoo after a
+#            rename; dead tickers do not (see price coverage report).
+#   bdc_start / bdc_end: BDC status window (N-54A / N-54C dates where known).
+#   listed / delisted: common-stock exchange listing window (approximate
+#            month-level dates are marked approx: true).
+#   fate: active | merged | acquired | converted | delisted.
+#   successor: ticker of the acquirer for merged/acquired names.
+#   verify: things not yet confirmed against a primary source.
+
+sample_start: 2012-01-01
+
+companies:
+  # ---------------- active, single ticker ----------------
+  - {cik: 1287750, name: Ares Capital, tickers: [{ticker: ARCC, start: 2004-10-08, end: null}], listed: 2004-10-08, delisted: null, fate: active}
+  - {cik: 1396440, name: Main Street Capital, tickers: [{ticker: MAIN, start: 2007-10-05, end: null}], listed: 2007-10-05, delisted: null, fate: active}
+  - {cik: 1280784, name: Hercules Capital, tickers: [{ticker: HTGC, start: 2005-06-09, end: null}], listed: 2005-06-09, delisted: null, fate: active}
+  - {cik: 1287032, name: Prospect Capital, tickers: [{ticker: PSEC, start: 2004-07-28, end: null}], listed: 2004-07-28, delisted: null, fate: active}
+  - {cik: 1143513, name: Gladstone Capital, tickers: [{ticker: GLAD, start: 2001-08-01, end: null}], listed: 2001-08-01, delisted: null, fate: active, approx: true}
+  - {cik: 1321741, name: Gladstone Investment, tickers: [{ticker: GAIN, start: 2005-06-22, end: null}], listed: 2005-06-22, delisted: null, fate: active}
+  - {cik: 1383414, name: PennantPark Investment, tickers: [{ticker: PNNT, start: 2007-04-19, end: null}], listed: 2007-04-19, delisted: null, fate: active}
+  - {cik: 1504619, name: PennantPark Floating Rate Capital, tickers: [{ticker: PFLT, start: 2011-04-06, end: null}], listed: 2011-04-06, delisted: null, fate: active}
+  - {cik: 1418076, name: SLR Investment (fka Solar Capital), tickers: [{ticker: SLRC, start: 2010-02-10, end: null}], listed: 2010-02-10, delisted: null, fate: active}
+  - {cik: 1476765, name: Golub Capital BDC, tickers: [{ticker: GBDC, start: 2010-04-15, end: null}], listed: 2010-04-15, delisted: null, fate: active}
+  - {cik: 1487428, name: Horizon Technology Finance, tickers: [{ticker: HRZN, start: 2010-10-29, end: null}], listed: 2010-10-29, delisted: null, fate: active}
+  - {cik: 1496099, name: New Mountain Finance, tickers: [{ticker: NMFC, start: 2011-05-19, end: null}], listed: 2011-05-19, delisted: null, fate: active}
+  - {cik: 1513363, name: Fidus Investment, tickers: [{ticker: FDUS, start: 2011-06-21, end: null}], listed: 2011-06-21, delisted: null, fate: active}
+  - {cik: 1508655, name: Sixth Street Specialty Lending (fka TPG Specialty), tickers: [{ticker: TSLX, start: 2014-03-21, end: null}], listed: 2014-03-21, delisted: null, fate: active}
+  - {cik: 1370755, name: BlackRock TCP Capital, tickers: [{ticker: TCPC, start: 2012-04-04, end: null}], listed: 2012-04-04, delisted: null, fate: active}
+  - {cik: 1551901, name: Stellus Capital, tickers: [{ticker: SCM, start: 2012-11-08, end: null}], listed: 2012-11-08, delisted: null, fate: active}
+  - {cik: 1552198, name: WhiteHorse Finance, tickers: [{ticker: WHF, start: 2012-12-05, end: null}], listed: 2012-12-05, delisted: null, fate: active}
+  - {cik: 1487918, name: OFS Capital, tickers: [{ticker: OFS, start: 2012-11-08, end: null}], listed: 2012-11-08, delisted: null, fate: active}
+  - {cik: 1544206, name: Carlyle Secured Lending (fka TCG BDC), tickers: [{ticker: CGBD, start: 2017-06-14, end: null}], listed: 2017-06-14, delisted: null, fate: active}
+  - {cik: 1572694, name: Goldman Sachs BDC, tickers: [{ticker: GSBD, start: 2015-03-18, end: null}], listed: 2015-03-18, delisted: null, fate: active}
+  - {cik: 1633336, name: Crescent Capital BDC, tickers: [{ticker: CCAP, start: 2020-02-03, end: null}], listed: 2020-02-03, delisted: null, fate: active}
+  - {cik: 1580345, name: TriplePoint Venture Growth, tickers: [{ticker: TPVG, start: 2014-03-06, end: null}], listed: 2014-03-06, delisted: null, fate: active}
+  - {cik: 1655050, name: Bain Capital Specialty Finance, tickers: [{ticker: BCSF, start: 2018-11-15, end: null}], listed: 2018-11-15, delisted: null, fate: active}
+  - {cik: 1675033, name: Great Elm Capital, tickers: [{ticker: GECC, start: 2016-11-04, end: null}], listed: 2016-11-04, delisted: null, fate: active}
+  - {cik: 1736035, name: Blackstone Secured Lending, tickers: [{ticker: BXSL, start: 2021-10-28, end: null}], listed: 2021-10-28, delisted: null, fate: active}
+  - {cik: 1786108, name: Trinity Capital, tickers: [{ticker: TRIN, start: 2021-01-29, end: null}], listed: 2021-01-29, delisted: null, fate: active}
+  - {cik: 1653384, name: Runway Growth Finance, tickers: [{ticker: RWAY, start: 2021-10-21, end: null}], listed: 2021-10-21, delisted: null, fate: active}
+  - {cik: 1534254, name: CION Investment, tickers: [{ticker: CION, start: 2021-10-05, end: null}], listed: 2021-10-05, delisted: null, fate: active}
+  - {cik: 1794776, name: Palmer Square Capital BDC, tickers: [{ticker: PSBD, start: 2024-01-17, end: null}], listed: 2024-01-17, delisted: null, fate: active}
+  - {cik: 1737924, name: Nuveen Churchill Direct Lending, tickers: [{ticker: NCDL, start: 2024-01-25, end: null}], listed: 2024-01-25, delisted: null, fate: active}
+  - {cik: 1782524, name: Morgan Stanley Direct Lending, tickers: [{ticker: MSDL, start: 2024-01-24, end: null}], listed: 2024-01-24, delisted: null, fate: active}
+  - {cik: 1747172, name: Kayne Anderson BDC, tickers: [{ticker: KBDC, start: 2024-05-22, end: null}], listed: 2024-05-22, delisted: null, fate: active}
+  - {cik: 1747777, name: Blue Owl Technology Finance, tickers: [{ticker: OTF, start: 2025-06-12, end: null}], listed: 2025-06-12, delisted: null, fate: active, approx: true}
+  - {cik: 1535778, name: MSC Income Fund, tickers: [{ticker: MSIF, start: 2025-01-29, end: null}], listed: 2025-01-29, delisted: null, fate: active, approx: true}
+  - {cik: 17313, name: Capital Southwest, tickers: [{ticker: CSWC, start: 1990-01-01, end: null}], listed: 1990-01-01, delisted: null, fate: active, approx: true}
+  - {cik: 878932, name: Equus Total Return, tickers: [{ticker: EQS, start: 1992-01-01, end: null}], listed: 1992-01-01, delisted: null, fate: active, approx: true}
+  - {cik: 81955, name: Rand Capital, tickers: [{ticker: RAND, start: 1971-01-01, end: null}], listed: 1971-01-01, delisted: null, fate: active, approx: true}
+  - {cik: 1377936, name: Saratoga Investment (fka GSC Investment), tickers: [{ticker: SAR, start: 2010-08-01, end: null}], listed: 2007-03-23, delisted: null, fate: active, approx: true}
+  - {cik: 1495584, name: Firsthand Technology Value Fund, tickers: [{ticker: SVVC, start: 2011-04-19, end: null}], listed: 2011-04-19, delisted: null, fate: active, verify: "moved from Nasdaq to OTC; find delisting date (25-NSE on file)"}
+  - {cik: 1843162, name: Chicago Atlantic BDC (fka Silver Spike Investment), tickers: [{ticker: SSIC, start: 2022-02-04, end: 2024-10-01}, {ticker: LIEN, start: 2024-10-01, end: null}], listed: 2022-02-04, delisted: null, fate: active, verify: "exact SSIC->LIEN ticker change date"}
+  - {cik: 1822523, name: Advanced Flower Capital (fka AFC Gamma), tickers: [{ticker: AFCG, start: 2021-03-19, end: null}], listed: 2021-03-19, delisted: null, bdc_start: 2025-12-31, fate: active, note: "REIT until it elected BDC status on 2025-12-31; only the BDC window is in the universe"}
+  - {cik: 2131040, name: Robinhood Ventures Fund II, tickers: [{ticker: RVII, start: 2026-09-01, end: null}], listed: 2026-09-01, delisted: null, fate: active, approx: true, note: "venture-style BDC listed 2026; exclude from credit-BDC analyses"}
+
+  # ---------------- active, renamed / ticker changed ----------------
+  - cik: 1422183
+    name: FS KKR Capital (fka FS Investment Corp)
+    tickers: [{ticker: FSIC, start: 2014-04-16, end: 2018-12-19}, {ticker: FSK, start: 2018-12-19, end: null}]
+    listed: 2014-04-16
+    delisted: null
+    fate: active
+    corporate_actions: ["2018-12-19 merged with CCT, renamed FSK", "2020-06-15 1:4 reverse split", "2021-06-16 merged FSKR"]
+  - cik: 1278752
+    name: MidCap Financial Investment (fka Apollo Investment)
+    tickers: [{ticker: AINV, start: 2004-04-05, end: 2022-08-15}, {ticker: MFIC, start: 2022-08-15, end: null}]
+    listed: 2004-04-05
+    delisted: null
+    fate: active
+    corporate_actions: ["2018-11-30 1:3 reverse split", "2024-07 merged AFT and AIF (CEFs)"]
+  - cik: 1414932
+    name: Oaktree Specialty Lending (fka Fifth Street Finance)
+    tickers: [{ticker: FSC, start: 2008-06-12, end: 2017-10-18}, {ticker: OCSL, start: 2017-10-18, end: null}]
+    listed: 2008-06-12
+    delisted: null
+    fate: active
+    corporate_actions: ["2017-10-17 Oaktree replaced Fifth Street as adviser", "2021-03-19 merged OCSI", "2023-01-23 1:3 reverse split", "2024-01 merged OSI2 (non-traded)"]
+  - cik: 1379785
+    name: Barings BDC (fka Triangle Capital)
+    tickers: [{ticker: TCAP, start: 2007-02-21, end: 2018-08-03}, {ticker: BBDC, start: 2018-08-03, end: null}]
+    listed: 2007-02-21
+    delisted: null
+    fate: active
+    corporate_actions: ["2018-08-02 asset sale + externalization to Barings, tender offer", "2020-12-23 merged MVC", "2022-02 merged Sierra Income (non-traded)"]
+  - cik: 1259429
+    name: Oxford Square Capital (fka TICC Capital)
+    tickers: [{ticker: TICC, start: 2003-11-21, end: 2018-03-19}, {ticker: OXSQ, start: 2018-03-19, end: null}]
+    listed: 2003-11-21
+    delisted: null
+    fate: active
+  - cik: 1372807
+    name: BCP Investment (fka KCAP Financial, Portman Ridge)
+    tickers: [{ticker: KCAP, start: 2006-12-12, end: 2019-04-02}, {ticker: PTMN, start: 2019-04-02, end: 2025-08-21}, {ticker: BCIC, start: 2025-08-21, end: null}]
+    listed: 2006-12-12
+    delisted: null
+    fate: active
+    corporate_actions: ["2019-04-01 externalized to Sierra Crest, renamed PTMN", "2019-12-18 merged OHAI", "2021-06-09 merged HCAP", "2021-08-26 1:10 reverse split", "2025-07-15 merged LRFC", "2025-08-21 renamed BCP Investment"]
+  - cik: 1490349
+    name: PhenixFIN (fka Medley Capital)
+    tickers: [{ticker: MCC, start: 2011-01-21, end: 2021-01-04}, {ticker: PFX, start: 2021-01-04, end: null}]
+    listed: 2011-01-21
+    delisted: null
+    fate: active
+    corporate_actions: ["2020-07-24 1:20 reverse split", "2021-01-01 internalized"]
+  - cik: 1509470
+    name: Neostellar Capital (fka GSV Capital, SuRo Capital)
+    tickers: [{ticker: GSVC, start: 2011-05-02, end: 2019-07-24}, {ticker: SSSS, start: 2019-07-24, end: 2026-06-26}, {ticker: NSLR, start: 2026-06-26, end: null}]
+    listed: 2011-05-02
+    delisted: null
+    fate: active
+    note: "venture-equity BDC; exclude from credit-BDC analyses"
+    verify: "NSLR rename date taken from EDGAR former-name date"
+  - cik: 1578348
+    name: Investcorp Credit Management BDC (fka CM Finance)
+    tickers: [{ticker: CMFN, start: 2014-02-05, end: 2019-08-30}, {ticker: ICMB, start: 2019-08-30, end: null}]
+    listed: 2014-02-05
+    delisted: null
+    fate: active
+  - cik: 1655888
+    name: Blue Owl Capital Corp (fka Owl Rock Capital Corp)
+    tickers: [{ticker: ORCC, start: 2019-07-18, end: 2023-07-06}, {ticker: OBDC, start: 2023-07-06, end: null}]
+    listed: 2019-07-18
+    delisted: null
+    fate: active
+    corporate_actions: ["2025-01-13 merged OBDE"]
+
+  # ---------------- BDC status changed while listed ----------------
+  - {cik: 1000209, name: Medallion Financial, tickers: [{ticker: TAXI, start: 1996-05-23, end: 2018-04-02}, {ticker: MFIN, start: 2018-04-02, end: null}], listed: 1996-05-23, delisted: null, bdc_end: 2018-04-02, fate: converted, note: "withdrew BDC election 2018-04-02; only the BDC window is in the universe"}
+  - {cik: 1587987, name: Newtek Business Services / NewtekOne, tickers: [{ticker: NEWT, start: 2014-11-12, end: null}], listed: 2014-11-12, delisted: null, bdc_start: 2014-11-12, bdc_end: 2023-01-06, fate: converted, note: "converted to BDC 2014-11-12 and to a bank holding company 2023-01-06"}
+  - {cik: 893739, name: Harris & Harris Group (now 180 Degree Capital), tickers: [{ticker: TINY, start: 1990-01-01, end: 2017-03-30}], listed: 1990-01-01, delisted: null, bdc_end: 2017-03-30, fate: converted, approx: true, note: "venture-equity BDC; became a registered CEF (TURN) 2017-03-30"}
+
+  # ---------------- dead: merged / acquired / delisted ----------------
+  - {cik: 817473, name: American Capital, tickers: [{ticker: ACAS, start: 1997-08-29, end: 2017-01-03}], listed: 1997-08-29, delisted: 2017-01-03, fate: acquired, successor: ARCC, note: "cash + ARCC stock"}
+  - {cik: 1141299, name: MCG Capital, tickers: [{ticker: MCGC, start: 2001-12-04, end: 2015-08-12}], listed: 2001-12-04, delisted: 2015-08-18, fate: acquired, successor: PSEC}
+  - {cik: 1297704, name: OHA Investment (fka NGP Capital Resources), tickers: [{ticker: NGPC, start: 2004-11-10, end: 2014-09-30}, {ticker: OHAI, start: 2014-09-30, end: 2019-12-18}], listed: 2004-11-10, delisted: 2019-12-18, fate: merged, successor: PTMN}
+  - {cik: 1099941, name: MVC Capital, tickers: [{ticker: MVC, start: 2000-06-26, end: 2020-12-23}], listed: 2000-06-26, delisted: 2020-12-23, fate: merged, successor: BBDC}
+  - {cik: 1326003, name: BlackRock Capital Investment (fka BlackRock Kelso), tickers: [{ticker: BKCC, start: 2007-06-27, end: 2024-03-18}], listed: 2007-06-27, delisted: 2024-03-18, fate: merged, successor: TCPC}
+  - {cik: 1494538, name: Corporate Capital Trust, tickers: [{ticker: CCT, start: 2017-11-14, end: 2018-12-19}], listed: 2017-11-14, delisted: 2018-12-19, fate: merged, successor: FSK}
+  - {cik: 1490013, name: Full Circle Capital, tickers: [{ticker: FULL, start: 2010-08-31, end: 2016-11-03}], listed: 2010-08-31, delisted: 2016-11-03, fate: merged, successor: GECC}
+  - {cik: 1508171, name: SLR Senior Investment (fka Solar Senior Capital), tickers: [{ticker: SUNS, start: 2011-02-24, end: 2022-04-01}], listed: 2011-02-24, delisted: 2022-04-01, fate: merged, successor: SLRC, note: "ticker SUNS later reused by an unrelated REIT (Sunrise Realty, 2024): never pull SUNS by ticker alone"}
+  - {cik: 1509892, name: Garrison Capital, tickers: [{ticker: GARS, start: 2013-03-27, end: 2020-10-28}], listed: 2013-03-27, delisted: 2020-10-28, fate: merged, successor: PFLT}
+  - {cik: 1512931, name: Monroe Capital, tickers: [{ticker: MRCC, start: 2012-10-25, end: 2026-04-14}], listed: 2012-10-25, delisted: 2026-04-14, fate: merged, successor: null, verify: "acquirer and terms of 2026 merger (N-54C/25-NSE filed 2026-04-14)"}
+  - {cik: 1525759, name: FS KKR Capital Corp II (fka FS Investment Corp II), tickers: [{ticker: FSKR, start: 2020-06-17, end: 2021-06-16}], listed: 2020-06-17, delisted: 2021-06-17, fate: merged, successor: FSK}
+  - {cik: 1559909, name: Harvest Capital Credit, tickers: [{ticker: HCAP, start: 2013-05-03, end: 2021-06-09}], listed: 2013-05-03, delisted: 2021-06-09, fate: merged, successor: PTMN}
+  - {cik: 1571329, name: Logan Ridge Finance (fka Capitala Finance), tickers: [{ticker: CPTA, start: 2013-09-25, end: 2021-07-01}, {ticker: LRFC, start: 2021-07-01, end: 2025-07-15}], listed: 2013-09-25, delisted: 2025-07-15, fate: merged, successor: PTMN, corporate_actions: ["2020-08-21 1:6 reverse split"]}
+  - {cik: 1577791, name: Oaktree Strategic Income (fka Fifth Street Senior Floating Rate), tickers: [{ticker: FSFR, start: 2013-07-12, end: 2017-10-18}, {ticker: OCSI, start: 2017-10-18, end: 2021-03-19}], listed: 2013-07-12, delisted: 2021-03-19, fate: merged, successor: OCSL}
+  - {cik: 1578620, name: Alcentra Capital, tickers: [{ticker: ABDC, start: 2014-05-09, end: 2020-01-31}], listed: 2014-05-09, delisted: 2020-01-31, fate: merged, successor: CCAP}
+  - {cik: 1581934, name: American Capital Senior Floating, tickers: [{ticker: ACSF, start: 2014-01-16, end: 2018-08-16}], listed: 2014-01-16, delisted: 2018-08-16, fate: acquired, successor: null, verify: "2018 sale terms (cash sale to Ivy Hill / Ares affiliate?)"}
+  - {cik: 1807427, name: Blue Owl Capital Corp III, tickers: [{ticker: OBDE, start: 2024-01-25, end: 2025-01-13}], listed: 2024-01-25, delisted: 2025-01-13, fate: merged, successor: OBDC}
+  - {cik: 1464963, name: First Eagle Alternative Capital BDC (fka THL Credit), tickers: [{ticker: TCRD, start: 2010-04-22, end: 2020-07-28}, {ticker: FCRD, start: 2020-07-28, end: 2023-03-09}], listed: 2010-04-22, delisted: 2023-03-09, fate: acquired, successor: CCAP}
+  - {cik: 1444706, name: Crossroads Capital (fka Keating Capital, BDCA Venture), tickers: [{ticker: KIPO, start: 2011-12-12, end: 2014-06-24}, {ticker: BDCV, start: 2014-06-24, end: 2015-11-16}, {ticker: XRDC, start: 2015-11-16, end: 2017-06-23}], listed: 2011-12-12, delisted: 2017-06-23, fate: delisted, note: "venture-equity BDC; liquidated", verify: "ticker change dates approximated from EDGAR name changes"}
+
+# EDGAR candidates (814- file number + listing evidence) deliberately left out.
+excluded:
+  - {cik: 1363890, name: Kayne Anderson Energy Development, reason: "withdrew BDC election 2010-07 (became a CEF); no BDC window in sample"}
+  - {cik: 1347652, name: CorEnergy / Tortoise Capital Resources, reason: "withdrew BDC election 2011-09; no BDC window in sample"}
+  - {cik: 1098482, name: Innovaro (fka UTEK), reason: "withdrew BDC election 2009"}
+  - {cik: 1106838, name: Sonnet BioTherapeutics (fka Chanticleer), reason: "BDC only 2005-2008"}
+  - {cik: 1158420, name: Green Giant, reason: "BDC only 2003-2006"}
+  - {cik: 95047, name: Deer Valley, reason: "BDC only 2004-2005"}
+  - {cik: 748268, name: Red Cat Holdings (fka Broadleaf), reason: "OTC-traded while a BDC (until 2014); exchange listing came later as an operating company"}
+  - {cik: 1425355, name: SUI Group (fka Mill City Ventures), reason: "OTC-traded while a BDC (2013-2019)"}
+  - {cik: 1514183, name: Silo Pharma (fka Point Capital), reason: "OTC-traded while a BDC (2013-2018)"}
+  - {cik: 1445175, name: Xiamen Lutong (fka HighLight Networks), reason: "BDC for three months in 2013-14, OTC"}
+  - {cik: 1550913, name: MacKenzie Realty Capital, reason: "non-traded while a BDC (withdrew 2020-12); listed later as a REIT"}
+  - {cik: 1627515, name: Golub Capital Investment Corp, reason: "non-traded; 15-12B on merger into GBDC 2019"}
+  - {cik: 1577134, name: Terra Income Fund 6, reason: "only notes were exchange-listed; common never traded"}
+  - {cik: 1646614, name: Silver Point Specialty Lending, reason: "8-A12B on file but no evidence common shares trade; re-check", verify: true}

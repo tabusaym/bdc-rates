@@ -1,0 +1,14 @@
+sample_start: 2012-01-01
+holdout_start: 2025-01-01      # untouched until final evaluation (overfitting rule)
+rate_measure_v1: DGS2          # 2Y Treasury (FRED); futures-implied measures later (M4)
+regression_frequency: weekly   # Friday close
+strategy_primary: long_only_bizd_hedged
+rebalance: monthly
+execution_lag_days: 1          # trade at next day's close after signal
+dividend_definition: regular   # supplemental/special tracked separately (see decisions log)
+backtest_liquidity_min_adv_usd: 1000000   # 60-day median dollar volume
+costs:
+  half_spread_bps_default: 15
+  slippage_bps: 5
+  borrow_bps_annual_default: 100
+  stress_multiplier: 2

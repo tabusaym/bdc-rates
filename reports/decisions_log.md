@@ -1,0 +1,20 @@
+# Decisions log
+
+Open questions from the handoff doc, with the default chosen and why. Change
+any of these by editing config/settings.yaml and adding a dated line here.
+
+| Date | Question | Decision | Why |
+| --- | --- | --- | --- |
+| 2026-12-09 | Sample start | 2012-01-01 | More listed BDCs, covers the 2015-18 hikes, 2020, 2022-23 hikes and the cuts. Agreed with Taha. |
+| 2026-12-09 | Rate measure | 2Y Treasury (FRED DGS2) first; fed funds / SOFR futures measures in M4 | Free, long history; swap after pipeline works. Agreed with Taha. No paid CME DataMine without asking. |
+| 2026-12-09 | Strategy form | Long-only, hedged with BIZD (primary); long/short as a secondary check | No borrow data needed; simpler to defend. Agreed with Taha. |
+| 2026-12-09 | Purpose / rigor bar | Recruiting portfolio piece first; possible personal trading or pitch to RiverNorth only if alpha survives costs out of sample | Sets the bar: honest null results are a valid outcome. |
+| 2026-12-09 | Frequency | Weekly (Friday) for regressions; daily for FOMC and dividend event studies | Weekly cuts noise; events need daily timing. |
+| 2026-12-09 | Holdout | 2025-01-01 onward is untouched until the final evaluation | Overfitting rule in the doc; covers the most recent cut cycle. |
+| 2026-12-09 | Backtest liquidity filter | 60-day median dollar volume >= $1M; no filter for the explanatory regressions | Matches the doc; threshold to be checked against the count of eligible names per year. |
+| 2026-12-09 | Dividend definition | Regular dividend only for coverage; supplemental/special stored separately and tested as a robustness check | Base dividends are what managers defend and what retail anchors on. |
+| 2026-12-09 | NAV nowcast | v1.5 (after M3) | Keep v1 simple; the raw discount comes first. |
+| 2026-12-09 | Software-loan exposure tagging | Deferred to v2 | Hand-tagging is expensive; separate from the rate question. |
+| 2026-12-09 | Universe scope | Credit BDCs for the main analysis; venture-equity BDCs (GSVC/SSSS/NSLR, TINY, XRDC, RVII, Firsthand, Rand, Equus) kept in the universe but flagged and excluded from the main regressions | Their NAVs are equity marks; the rate-earnings channel does not apply. |
+| 2026-12-09 | BDC window | A company is in the universe only while it is both exchange-listed and a BDC (Medallion until 2018-04, Newtek 2014-11 to 2023-01, Harris & Harris until 2017-03, AFC from 2025-12-31) | Avoids mixing in non-BDC periods. |
+| 2026-12-09 | Prices for dead BDCs | OPEN: no free source found; see reports/m1_data_notes.md | 20 dead names, ~19% of company-years. Needs Taha's call before buying anything. |

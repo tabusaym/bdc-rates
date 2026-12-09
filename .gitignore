@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.part
+# EDGAR form indexes are ~4 GB and re-downloadable: python -m bdc.ingest.edgar_index
+data/raw/edgar/full-index/
+# submissions JSON is re-downloadable: python scripts/fetch_submissions.py
+data/raw/edgar/submissions/
+data/interim/
+.ipynb_checkpoints/

@@ -1,0 +1,22 @@
+[project]
+name = "bdc-rates"
+version = "0.1.0"
+description = "Do listed BDC discounts to NAV respond (with a lag) to market-implied rate expectations?"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.2", "numpy", "pyarrow", "requests", "pyyaml", "yfinance>=0.2.40",
+  "statsmodels", "linearmodels", "matplotlib", "scikit-learn",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

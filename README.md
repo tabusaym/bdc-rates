@@ -1,0 +1,60 @@
+# bdc-rates
+
+Do listed BDC discounts to NAV respond to changes in market-implied interest
+rate expectations, after controlling for credit risk and market sentiment, and
+does any of that response lag the point when the information was public? If
+so, can the lag be traded after costs?
+
+## Project brief
+**Goal:** build and backtest a model that explains, and ideally predicts, changes in listed BDC discounts to NAV using changes in market-implied interest rate expectations, after controlling for credit risk and market sentiment. If a predictable lag exists, test whether it can be traded for alpha after costs.
+
+**Core question:** when the market's implied probability of Fed rate cuts changes, how much, how fast and through which channel do BDC discounts respond? Does the response lag the point at which the information was public?
+
+**Working hypothesis in one sentence:** rate cuts mechanically lower BDC earnings (floating-rate assets, partly fixed-rate liabilities), but a retail-dominated holder base reprices only when a dividend cut is actually announced, so discounts lag the math by weeks to months.
+
+**Scope (v1):**
+
+- Universe: exchange-listed U.S. BDCs only (no non-traded or private BDCs, no interval funds).
+- Frequency: daily prices, quarterly fundamentals.
+- Period: as far back as clean data allows, ideally 2012 onward to include the 2015 to 2018 hike cycle, the 2020 shock, the 2022 to 2023 hikes and the subsequent cuts.
+- Output: (1) a research notebook with regressions and event studies, (2) a backtested long/short or long/hedged strategy, (3) a short write-up of findings.
+
+**Out of scope for v1:** loan-level NAV re-marking from 10-Q schedules of investments (planned for v2), options, intraday data.
+
+**What success looks like:**
+
+1. A clear, statistically defensible answer on whether rate expectations explain BDC discount changes beyond credit spreads and equity beta.
+2. A measured lag (or proof there is none) between changes in implied rates and discount moves.
+3. An out-of-sample backtest with realistic costs, reported honestly even if the answer is "no alpha."
+
+**Origin:** this project grew out of RiverNorth's November 2026 Market Perspectives episode on CEFs and BDCs (summary doc in the earlier chat), which argued that discount volatility creates opportunity.
+
+## Status
+
+| Milestone | Status |
+| --- | --- |
+| M1 Universe and prices | Done for survivors; dead-name prices pending a data-source decision. See [reports/m1_data_notes.md](reports/m1_data_notes.md) |
+| M2 Fundamentals point-in-time (with as-of join test) | Next |
+| M3-M11 | Not started |
+
+## Rules for this codebase
+
+- Raw data in `data/raw/` is never edited; every transform is a script.
+- Every fundamental row carries a `known_date`; all joins are as-of joins on `known_date <= t`.
+- Dead and merged BDCs stay in the universe.
+- Every regression specification tried is logged to `reports/spec_log.csv`, including failures.
+- 2025-01-01 onward is a holdout, untouched until the final evaluation.
+- Decisions on open questions: [reports/decisions_log.md](reports/decisions_log.md).
+
+## Layout
+
+```
+config/      universe.yaml (hand-curated, checked against EDGAR), settings.yaml
+data/raw/    untouched downloads   data/interim/  parsed   data/processed/  point-in-time panels
+src/bdc/     ingest/ clean/ features/ models/ backtest/ utils/
+scripts/     runnable pipeline steps
+tests/       pytest
+reports/     notes, coverage, decisions and spec logs, figures
+```
+
+See [reports/m1_data_notes.md](reports/m1_data_notes.md) for how to reproduce.

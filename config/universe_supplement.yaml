@@ -1,0 +1,10 @@
+# Listed BDCs that the automated EDGAR candidate search misses because their
+# BDC election and exchange registration predate electronic form indexes
+# (EDGAR full-index starts 1993-96). Each is confirmed as a BDC downstream by
+# its 814- file number. CIKs looked up via EDGAR company search.
+companies:
+  - {cik: 817473, name: "American Capital, Ltd. (ACAS)"}
+  - {cik: 1141299, name: "MCG Capital Corp (MCGC)"}
+  - {cik: 1297704, name: "OHA Investment Corp, fka NGP Capital Resources (OHAI/NGPC)"}
+  - {cik: 1363890, name: "Kayne Anderson Energy Development Co (KED)"}
+  - {cik: 893739, name: "180 Degree Capital, fka Harris & Harris Group (TURN/TINY)"}
