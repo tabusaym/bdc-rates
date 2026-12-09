@@ -1,0 +1,58 @@
+# SAR 10-Q period 2020-11-30 filed 2021-01-06 acc 0001213900-21-000658
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT
+MARKET RISK
+Our business activities contain elements
+of market risk. We consider our principal market risk to be the fluctuation in interest rates. Managing this risk is essential
+to our business. Accordingly, we have systems and procedures designed to identify and analyze our risks, to establish appropriate
+policies and thresholds and to continually monitor this risk and thresholds by means of administrative and information technology
+systems and other policies and processes. In addition, U.S. and global capital markets and credit markets have experienced a higher
+level of stress due to the global COVID-19 pandemic, which has resulted in an increase in the level of volatility across such markets
+and a general decline in value of the securities held by us.
+Interest rate risk is defined as the sensitivity
+of our current and future earnings to interest rate volatility, including relative changes in different interest rates, variability
+of spread relationships, the difference in re-pricing intervals between our assets and liabilities and the effect that interest
+rates may have on our cash flows. Changes in the general level of interest rates can affect our net interest income, which is the
+difference between the interest income earned on interest earning assets and our interest expense incurred in connection with our
+interest-bearing debt and liabilities. Changes in interest rates can also affect, among other things, our ability to acquire leveraged
+loans, high yield bonds and other debt investments and the value of our investment portfolio.
+Our investment income is affected by fluctuations
+in various interest rates, including LIBOR and the prime rate. A large portion of our portfolio is, and we expect will continue
+to be, comprised of floating rate investments that utilize LIBOR. In connection with the COVID-19 pandemic, the U.S. Federal Reserve
+and other central banks have reduced certain interest rates and LIBOR has decreased. A prolonged reduction in interest rates will
+reduce our gross investment income and could result in a decrease in our net investment income if such decreases in LIBOR are not
+offset by a corresponding increase in the spread over LIBOR that we earn on any portfolio investments, a decrease in in our operating
+expenses, including with respect to our income incentive fee, or a decrease in the interest rate of our floating interest rate
+liabilities tied to LIBOR. Our interest expense is affected by fluctuations in LIBOR only on our revolving credit facility. At
+November 30, 2020, we had $284.0 million of borrowings outstanding. There were no borrowings outstanding on the revolving credit
+facility as of November 30, 2020.
+We have analyzed the potential impact of
+changes in interest rates on interest income from investments. Assuming that our investments as of November 30, 2020 were to remain
+constant for a full fiscal year and no actions were taken to alter the existing interest rate terms, a hypothetical change of a
+1.0% increase in interest rates would cause a corresponding increase of approximately $0.7 million to our interest income. Conversely,
+a hypothetical change of a 1.0% decrease in interest rates would cause a corresponding decrease of approximately $0.08 million
+to our interest income.
+Changes in interest rates would have no
+impact to our current interest and debt financing expense, as all our borrowings except for our credit facility are fixed rate,
+and our credit facility is currently undrawn.
+Although management believes that this measure
+is indicative of our sensitivity to interest rate changes, it does not adjust for potential changes in credit quality, size and
+composition of the assets on the statements of assets and liabilities and other business developments that could magnify or diminish
+our sensitivity to interest rate changes, nor does it account for divergences in LIBOR and the commercial paper rate, which have
+historically moved in tandem but, in times of unusual credit dislocations, have experienced periods of divergence. Accordingly,
+no assurances can be given that actual results would not materially differ from the potential outcome simulated by this estimate.
+96
+For further information, the following table shows the approximate
+annualized increase or decrease in the components of net investment income due to hypothetical base rate changes in interest rates,
+assuming no changes in our investments and borrowings as of November 30, 2020.
+Basis Point Change | Increase (Decrease) in Interest Income | (Increase) Decrease in Interest Expense | Increase (Decrease) in Net Investment Income | Increase (Decrease) in Net Investment Income per Share
+($ in thousands)
+-100 | (80 | - | (80 | (0.01
+-50 | (80 | - | (80 | (0.01
+-25 | (80 | - | (80 | (0.01
+25 | 88 | - | 88 | 0.01
+50 | 190 | - | 190 | 0.02
+100 | 727 | - | 727 | 0.06
+200 | 3,379 | - | 3,379 | 0.30
+300 | 7,824 | - | 7,824 | 0.70
+400 | 12,567 | - | 12,567 | 1.12
+

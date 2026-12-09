@@ -1,0 +1,16 @@
+# SLRC 10-Q period 2017-03-31 filed 2017-05-02 acc 0001193125-17-154010
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. During the three months ended March 31, 2017, certain
+of the investments in our portfolio had floating interest rates. These floating rate investments were primarily based on floating LIBOR and typically have durations of one to three months after which they reset to current market interest rates.
+Additionally, some of these investments have LIBOR floors. The Company also has revolving credit facilities that are generally based on floating LIBOR. Assuming no changes to our balance sheet as of March 31, 2017 and no new defaults by
+portfolio companies, a hypothetical one-quarter of one percent decrease in LIBOR on our floating rate assets and liabilities would reduce our net investment income by $0.01 per average share over the next twelve months. Assuming no changes to our
+balance sheet as of March 31, 2017 and no new defaults by portfolio companies, a hypothetical one percent increase in LIBOR on our floating rate assets and liabilities would increase our net investment income by approximately fifteen cents per
+average share over the next twelve months. However, we may hedge against interest rate fluctuations from time-to-time by using standard hedging instruments such as futures, options, swaps and forward contracts subject to the requirements of the 1940
+Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in any benefits of certain changes in interest rates with respect to our portfolio of investments. At
+March 31, 2017, we have no interest rate hedging instruments outstanding.
+Increase (Decrease) in LIBOR | (0.25%) | 1.00%
+Increase (Decrease) in Net Investment Income Per Share Per Year | ($0.01) | $0.15
+We may also have exposure to foreign currencies (e.g., Canadian Dollars) through various investments.
+These investments are converted into U.S. dollars at the balance sheet date, exposing us to movements in foreign exchange rates. In order to reduce our exposure to fluctuations in foreign exchange rates, we may borrow from time-to-time in such
+currencies (e.g., Canadian Dollars) under our multi-currency revolving credit facility or enter into forward currency contracts.
+

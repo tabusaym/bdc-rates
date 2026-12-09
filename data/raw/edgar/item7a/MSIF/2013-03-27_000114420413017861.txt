@@ -1,0 +1,34 @@
+# MSIF 10-K period 2012-12-31 filed 2013-03-27 acc 0001144204-13-017861
+Quantitative and Qualitative Disclosures about Market
+Risk
+We are subject to financial market risks,
+in particular changes in interest rates. Changes in interest rates may affect our interest income from portfolio investments,
+the fair value of our fixed income investments, and our cost of funding.
+Our interest income will be affected by
+changes in various interest rates, including LIBOR and prime rates, to the extent any of our debt investments include floating
+interest rates. As of December 31, 2012, approximately 73% of our portfolio investments (based on cost) contained floating interest
+rates. Assuming no changes to our investment portfolio, a 1% upward or downward change in interest rates for the next twelve months
+would decrease or increase our interest income from debt investments by approximately $118,000, respectively.
+In addition, any fluctuations in prevailing
+interest rates may affect the fair value of our fixed rate debt instruments and result in changes in unrealized gains and losses,
+and may also affect a net increase or decrease in net assets resulting from operations. Such changes in unrealized appreciation
+and depreciation will materialize into realized gains and losses if we sell our investments before their respective debt maturity
+dates.
+Because we borrow money to make investments,
+our net investment income is partially dependent upon the difference between the interest rate at which we invest borrowed funds
+and the interest rate at which we borrow funds. In periods of rising interest rates and when we have borrowed capital with floating
+interest rates, then our interest expense would increase, which could increase our financing costs and reduce our net investment
+income, especially to the extent we hold fixed-rate debt investments. As a result, there can be no assurance that a significant
+change in market interest rates will not have a material adverse affect on our net investment income. Pursuant to the terms of
+the Credit Facility which we maintain with Capital One (see “Item 7. Management’s Discussion
+and Analysis of Financial Condition and Results of Operations — “Liquidity and Capital Resources”), as
+of December 31, 2012 we borrow at a floating rate of LIBOR plus 2.75%. Therefore, given our current level of borrowing (of $7
+million), a 1% upward or downward change in interest rates for the next twelve months would increase or decrease our interest
+expense by approximately $70,000, respectively.
+If deemed prudent, we may use interest
+rate risk management techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may include
+various interest rate hedging activities to the extent permitted by the 1940 Act. Adverse developments resulting from changes
+in interest rates or hedging transactions could have a material adverse effect on our business, financial condition and results
+of operations. As of December 31, 2012, we had not entered into any interest rate hedging arrangements.
+51
+

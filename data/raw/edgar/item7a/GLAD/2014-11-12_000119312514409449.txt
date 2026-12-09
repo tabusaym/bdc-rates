@@ -1,0 +1,38 @@
+# GLAD 10-K period 2014-09-30 filed 2014-11-12 acc 0001193125-14-409449
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK (DOLLAR AMOUNTS IN THOUSANDS, UNLESS OTHERWISE
+INDICATED)
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and
+other market changes that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the
+general economy; overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The primary
+risk we believe we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment income is dependent upon the difference between the rate at which we borrow funds and the rate at which we invest those funds.
+As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We use a combination of debt and equity capital to finance our investing activities. We
+may use interest rate risk management techniques from time to time to limit our exposure to interest rate fluctuations. Such techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act.
+We target to have approximately 10.0% of the loans in our portfolio at fixed rates, with approximately 90.0% made at variable rates or variable rates with a
+floor. All of our variable-rate loans have rates generally associated with either the current LIBOR or prime rate. As of September 30, 2014, our portfolio consisted of the following:
+85.2% | Variable rates with a LIBOR or prime rate floor
+14.8 | Fixed rates
+100.0% | total
+In July 2013, we, through our wholly-owned subsidiary, Business Loan, entered into an interest rate cap agreement with
+Keybank, effective July 9, 2013 and expiring January 19, 2016, for a notional amount of $35.0 million that effectively limits the interest rate on a portion of our borrowings under the terms of our Credit Facility. This agreement will
+entitle us to receive payments, if any, equal to the amount by which interest payments on the current notational amount at the one month LIBOR exceed the payments on the current notional amount at 5.0%. The agreement therefore helps mitigate our
+exposure to increases in interest rates on our borrowings on the Credit Facility, which are at variable rates. As of September 30, 2014 and 2013, the interest rate cap agreement had a minimal fair value.
+To illustrate the potential impact of changes in interest rates on our net increase (decrease) in net assets resulting from operations, we have performed the
+following hypothetical analysis, which assumes that our balance sheet and interest rates remain constant as of September 30, 2014 and no further actions are taken to alter our existing interest rate sensitivity.
+Basis Point Change (A) | Increase inInterest Income | Increase (Decrease)in Interest Expense | Net Increase (Decrease) inNet Assets Resulting fromOperations
+Up 300 basis points | 2,530 | 1,101 | 1,429
+Up 200 basis points | 892 | 734 | 158
+Up 100 basis points | 93 | 367 | (274
+Down 15 basis points | — | (57 | 57
+(A) | As of September 30, 2014, our effective average LIBOR was 0.15%, therefore, the largest decrease in basis points that could occur was 15 basis points.
+Although management believes that this analysis is indicative of our existing interest rate sensitivity, it does not adjust for potential changes in credit
+quality, size and composition of our loan portfolio on the balance sheet and other business developments that could affect net increase (decrease) in net assets resulting from operations. Accordingly, actual results could differ significantly from
+those in the hypothetical analysis in the table above.
+69
+Table of Contents
+We may also experience risk associated with investing in securities of companies with foreign operations. Some of
+our portfolio companies have operations located outside the U.S. These risks include, but are not limited to, fluctuations in foreign currency exchange rates, imposition of foreign taxes, changes in exportation regulations and political and social
+instability.
+70
+Table of Contents
+

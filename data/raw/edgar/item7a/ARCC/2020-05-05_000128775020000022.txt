@@ -1,0 +1,36 @@
+# ARCC 10-Q period 2020-03-31 filed 2020-05-05 acc 0001287750-20-000022
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio. Uncertainty with respect to the economic effects of the COVID-19 outbreak has introduced significant volatility in the financial markets, and the effects of this volatility could materially impact our market risks, including those listed below. For additional information concerning the COVID-19 pandemic and its potential impact on our business and our operating results, see Part II - Other information, Item 1A. Risk Factors, “Risk Factors - The COVID-19 pandemic has caused severe disruptions in the global economy, which has had, and may continue to have, a negative impact on our portfolio companies and our business and operations.”
+Investment valuation risk
+Because there is not a readily available market value for most of the investments in our portfolio, we value substantially all of our portfolio investments at fair value as determined in good faith by our board of directors based on, among other things, the input of our management and audit committee and independent valuation firms that have been engaged at the direction of our board of directors to assist in the valuation of each portfolio investment without a readily available market quotation at least once during a trailing 12-month period (with certain de minimis exceptions). Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may fluctuate from period to period. Additionally, the fair value of our investments may differ significantly from the values that would have been used had a ready market existed for such investments and may differ materially from the values that we may ultimately realize. Further, such investments are generally subject to legal and other restrictions on resale or otherwise are less liquid than publicly traded securities. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we could realize significantly less than the value at which we have recorded it. In addition, changes in the market environment and other events that may occur over the life of the investments may cause the gains or losses ultimately realized on these investments to be different than the unrealized gains or losses reflected in the valuations currently assigned. See “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies” as
+148
+well as Notes 2 and 8 to our consolidated financial statements for the three months ended March 31, 2020 for more information relating to our investment valuation.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of March 31, 2020, 85% of the investments at fair value in our portfolio bore interest at variable rates (including our investment in the SDLP Certificates which accounted for 6% of our total investments at fair value), 5% bore interest at fixed rates, 8% were non-interest earning and 2% were on non-accrual status. Additionally, excluding our investment in the SDLP Certificates, 79% of the remaining variable rate investments at fair value contained interest rate floors. The Facilities all bear interest at variable rates with no interest rate floors, while the Unsecured Notes and the Convertible Unsecured Notes bear interest at fixed rates.
+We regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+In December 2017, in connection with $395 million of the term loan tranche of our Revolving Credit Facility, we entered into a three-year interest rate swap agreement for a total notional amount of $395 million. Under the interest rate swap agreement, we will pay a fixed interest rate of 2.06% and receive a floating rate based on the prevailing one-month LIBOR. See Note 5 to our consolidated financial statements for the three months ended March 31, 2020 for more information on the Revolving Credit Facility and see Note 6 to our consolidated financial statements for the three months ended March 31, 2020 for more information on the interest rate swap.
+Based on our March 31, 2020 balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+(in millions)Basis Point Change | InterestIncome | InterestExpense(1) | NetIncome(2)
+Up 300 basis points | 389 | 98 | 291
+Up 200 basis points | 259 | 65 | 194
+Up 100 basis points | 130 | 33 | 97
+Down 100 basis points | (54 | (29 | (25
+Down 200 basis points | (48 | (29 | (19
+Down 300 basis points | (48 | (29 | (19
+________________________________________
+(1) | Includes the impact of the interest rate swap (discussed above) as a result of changes in interest rates.
+(2) | Excludes the impact of income based fees. See Note 3 to our consolidated financial statements for the three months ended March 31, 2020 for more information on the income based fees.
+Based on our December 31, 2019 balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+149
+(in millions)Basis Point Change | InterestIncome | InterestExpense(1) | NetIncome(2)
+Up 300 basis points | 372 | 84 | 288
+Up 200 basis points | 248 | 56 | 192
+Up 100 basis points | 124 | 28 | 96
+Down 100 basis points | (106 | (28 | (78
+Down 200 basis points | (107 | (50 | (57
+Down 300 basis points | (107 | (50 | (57
+________________________________________
+(1) | Includes the impact of the interest rate swap (discussed above) as a result of changes in interest rates.
+(2) | Excludes the impact of income based fees. See Note 3 to our consolidated financial statements for the three months ended March 31, 2020 for more information on the income based fees.
+

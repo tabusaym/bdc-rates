@@ -1,0 +1,18 @@
+# OFS 10-Q period 2017-06-30 filed 2017-08-04 acc 0001487918-17-000051
+Quantitative and Qualitative Disclosures About Market Risk
+There have been no material changes to our market risks reported in our Annual Report on Form 10-K for the year ended December 31, 2016.
+Assuming that the interim and unaudited consolidated balance sheet as of June 30, 2017 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical base rate changes in interest rates (in thousands).
+61
+Basis point increase | Interest income | Interest expense | Net increase(decrease)
+50 | 1,048 | — | 1,048
+100 | 2,019 | — | 2,019
+150 | 3,033 | — | 3,033
+200 | 4,046 | — | 4,046
+250 | 5,059 | — | 5,059
+Basis point decrease | Interest income | Interest expense | Net increase(decrease)
+50 | (413 | — | (413
+100 | (474 | — | (474
+150 | (496 | — | (496
+200 | (496 | — | (496
+250 | (496 | — | (496
+

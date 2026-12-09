@@ -1,0 +1,14 @@
+# TCPC 10-Q period 2018-03-31 filed 2018-05-09 acc 0001370755-18-000018
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. At March 31, 2018, 87.6% of debt investments in our portfolio bore interest based on floating rates, such as LIBOR, EURIBOR, the Federal Funds Rate or the Prime Rate. The interest rates on such investments generally reset by reference to the current market index after one to six months. At March 31, 2018, the percentage of floating rate debt investments in our portfolio that bore interest based on an interest rate floor was 78.4%. Floating rate investments subject to a floor generally reset by reference to the current market index after one to six months only if the index exceeds the floor.
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We assess our portfolio companies periodically to determine whether such companies will be able to continue making interest payments in the event that interest rates increase. There can be no assurances that the portfolio companies will be able to meet their contractual obligations at any or all levels of increases in interest rates.
+Based on our March 31, 2018 balance sheet, the following table shows the annual impact on net investment income (excluding the related incentive compensation impact) of base rate changes in interest rates (considering interest rate floors for variable rate instruments and the fact that our assets and liabilities may not have the same base rate period as assumed in this table) assuming no changes in our investment and borrowing structure:
+Basis Point Change | Interest income | Interest Expense | Net Investment Income
+Up 300 basis points | 43,044,720 | (10,739,850 | 32,304,870
+Up 200 basis points | 28,696,480 | (7,159,900 | 21,536,580
+Up 100 basis points | 14,348,240 | (3,579,950 | 10,768,290
+Down 100 basis points | (14,264,932 | 3,579,950 | (10,684,982
+Down 200 basis points | (20,406,232 | 7,159,900 | (13,246,332
+Down 300 basis points | (21,002,277 | 7,802,859 | (13,199,418
+70
+

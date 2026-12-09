@@ -1,0 +1,18 @@
+# BKCC 10-Q period 2012-06-30 filed 2012-08-02 acc 0001193125-12-330502
+Quantitative and Qualitative
+Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. At
+June 30, 2012, 47.8% of our debt investments bore interest based on floating rates, such as LIBOR, the Federal Funds Rate or the Prime Rate. The interest rates on such investments generally reset by reference to the current market index after
+one to six months. At June 30, 2012, the percentage of our total debt investments that bore floating rate interest based on an interest rate floor was 42.3%. Floating rate investments subject to a floor generally reset by reference to the
+current market index after one to six months only if the index exceeds the floor.
+To illustrate the potential impact of
+changes in interest rates, the Administrator provided the following analysis based on our June 30, 2012 balance sheet and assuming no changes in our investment structure. Net asset value is analyzed using the assumptions that interest rates, as
+defined by the LIBOR and U.S. Treasury yield curves, increase or decrease and that the yield curves of the rate shocks will be parallel to each other. Under this analysis, an instantaneous 100 basis point increase in LIBOR and U.S. Treasury yields
+would cause a decline of approximately $5,400,000, or $0.07 per share, in the value of our net assets at June 30, 2012 and a corresponding 100 basis point decrease in LIBOR and U.S. Treasury yields would cause an increase of approximately
+$5,600,000, or $0.08 per share, in the value of our net assets on that date.
+While hedging activities may help to insulate us
+against adverse changes in interest rates, they also may limit our ability to participate in the benefits of lower interest rates with respect to our portfolio of investments. During the three and six months ended June 30, 2012 and 2011, we did
+not engage in any interest rate hedging activity.
+51
+Table of Contents
+

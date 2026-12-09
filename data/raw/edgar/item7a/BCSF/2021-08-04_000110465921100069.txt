@@ -1,0 +1,24 @@
+# BCSF 10-Q period 2021-06-30 filed 2021-08-04 acc 0001104659-21-100069
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial
+market risks, including changes in interest rates. We will generally invest in illiquid loans and securities including debt and equity
+securities of middle-market companies. Because we expect that there will not be a readily available market for many of the investments
+in our portfolio, we expect to value many of our portfolio investments at fair value as determined in good faith by the Board using a
+documented valuation policy and a consistently applied valuation process. Due to the inherent uncertainty of determining the fair value
+of investments that do not have a readily available market value, the fair value of our investments may differ significantly from the
+values that would have been used had a readily available market value existed for such investments, and the differences could be material.
+Assuming that the statement
+of financial condition as of June 30, 2021 were to remain constant and that we took no actions to alter our existing interest rate sensitivity,
+the following table shows the annualized impact of hypothetical base rate changes in interest rates (dollars in thousands):
+Change in Interest Rates | Increase (Decrease) in Interest Income | Increase (Decrease) in Interest Expense | Net Increase (Decrease) in Net Investment Income
+Down 25 basis points | (543 | (1,249 | 706
+Up 100 basis points | 7,445 | 8,547 | (1,102
+Up 200 basis points | 30,623 | 17,094 | 13,529
+Up 300 basis points | 54,107 | 25,640 | 28,467
+From time to time, we may
+make investments that are denominated in a foreign currency. These investments are translated into U.S. dollars at the balance sheet date,
+exposing us to movements in foreign exchange rates. We may employ hedging techniques to minimize these risks, but we cannot assure you
+that such strategies will be effective or without risk to us. We may seek to utilize instruments such as, but not limited to, forward
+contracts to seek to hedge against fluctuations in the relative values of our portfolio positions from changes in currency exchange rates.
+112
+

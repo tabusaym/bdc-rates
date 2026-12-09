@@ -1,0 +1,26 @@
+# MAIN 10-K period 2021-12-31 filed 2022-02-25 acc 0001558370-22-002131
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates, and changes in interest rates may affect both our interest expense on the debt outstanding under our Credit Facility and our interest income from portfolio investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks. Our investment income will be affected by changes in various interest rates, including LIBOR and prime rates, to the extent that any debt investments include floating interest rates. See “Risk Factors — Risks Related to our Investments — Changes relating to the LIBOR calculation process, the phase-out of LIBOR and the use of replacement rates for LIBOR may adversely affect the value of our portfolio securities.”, “Risk Factors — Risks Related to our Investments — Changes in interest rates may affect our cost of capital, net investment income and value of our investments.” and “Risk Factors — Risks Related to Leverage — Because we borrow money, the potential for gain or loss on amounts invested in us is magnified and may increase the risk of investing in us.” for more information regarding risks associated with our debt investments and borrowings that utilize LIBOR as a reference rate.
+The majority of our debt investments are made with either fixed interest rates or floating rates that are subject to contractual minimum interest rates for the term of the investment. As of December 31, 2021, approximately 70.9% of our debt investment portfolio (at cost) bore interest at floating rates, 92.8% of which were subject to contractual minimum interest rates. Our interest expense will be affected by changes in the published LIBOR rate in connection with our Credit Facility; however, the interest rates on our outstanding SBIC debentures, 4.50% Notes, 5.20% Notes and 3.00% Notes, which collectively comprise the majority of our outstanding debt, are fixed for the life of such debt. As of December 31, 2021, we had not entered into any interest rate hedging arrangements. Due to our limited use of derivatives, we have claimed an exclusion from the definition of the term “commodity pool operator” under the Commodity Exchange Act and, therefore, are not subject to registration or regulation as a pool operator under such Act. The following table shows the approximate annualized increase or decrease in the components of net investment income due to hypothetical base rate changes in interest rates, assuming no changes in our investments and borrowings as of December 31, 2021.
+| | | | | | | | | | | |
+| Increase | (Increase) | Increase | Increase
+| | (Decrease) | | Decrease | | (Decrease) in Net | | (Decrease) in Net
+| | in Interest | | in Interest | | Investment | | Investment
+Basis Point Change | Income | Expense | Income | Income per Share
+| | (dollars in thousands, except per share amounts) | | |
+(150) | | (330) | | 320 | | (10) | | —
+(100) | | (289) | | 320 | | 31 | | —
+(50) | | (242) | | 320 | | 78 | | —
+(25) | | (218) | | 320 | | 102 | | —
+25 | | 381 | | (800) | | (419) | | (0.01)
+50 | | 787 | | (1,600) | | (813) | | (0.01)
+75 | | | 1,514 | | | (2,400) | | | (886) | | | (0.01)
+100 | | 4,766 | | (3,200) | | 1,566 | | 0.02
+125 | | | 8,994 | | | (4,000) | | | 4,994 | | | 0.07
+150 | | | 13,455 | | | (4,800) | | | 8,655 | | | 0.12
+73
+Table of Contents
+The hypothetical results assume that all LIBOR and prime rate changes would be effective on the first day of the period. However, the contractual LIBOR and prime rate reset dates would vary throughout the period, on either a monthly or quarterly basis, for both our investments and our Credit Facility. The hypothetical results would also be impacted by the changes in the amount of debt outstanding under our Credit Facility (with an increase (decrease) in the debt outstanding under the Credit Facility resulting in an (increase) decrease in the hypothetical interest expense).
+74
+Table of Contents
+

@@ -1,0 +1,34 @@
+# ARCC 10-Q period 2021-09-30 filed 2021-10-26 acc 0001287750-21-000074
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio. Uncertainty with respect to the economic effects of the COVID-19 pandemic introduced significant volatility in the financial markets, and the effects of this volatility has materially impacted and could continue to materially impact our market risks, including those listed below. For additional information concerning the COVID-19 pandemic and its potential impact on our business and our operating results, see Part II - Other information, Item 1A. Risk Factors, “Risk Factors - The COVID-19
+155
+pandemic has caused severe disruptions in the global economy, which has had, and may continue to have, a negative impact on our portfolio companies and our business and operations.”
+Investment valuation risk
+Because there is not a readily available market value for most of the investments in our portfolio, we value substantially all of our portfolio investments at fair value as determined in good faith by our board of directors based on, among other things, the input of our management and audit committee and independent third-party valuation firms that have been engaged at the direction of our board of directors to assist in the valuation of each portfolio investment without a readily available market quotation at least once during a trailing 12-month period (with certain de minimis exceptions). Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may fluctuate from period to period. Additionally, the fair value of our investments may differ significantly from the values that would have been used had a ready market existed for such investments and may differ materially from the values that we may ultimately realize. Further, such investments are generally subject to legal and other restrictions on resale or otherwise are less liquid than publicly traded securities. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we could realize significantly less than the value at which we have recorded it. In addition, changes in the market environment and other events that may occur over the life of the investments may cause the gains or losses ultimately realized on these investments to be different than the unrealized gains or losses reflected in the valuations currently assigned. See “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies” as well as Notes 2 and 8 to our consolidated financial statements for the three and nine months ended September 30, 2021 for more information relating to our investment valuation.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+In connection with the COVID-19 pandemic, the U.S. Federal Reserve and other central banks have reduced certain interest rates and LIBOR has decreased. In addition, in a prolonged low interest rate environment, the difference between the total interest income earned on interest earning assets and the total interest expense incurred on interest bearing liabilities may be compressed, reducing our net interest income and potentially adversely affecting our operating results.
+As of September 30, 2021, 80% of the investments at fair value in our portfolio bore interest at variable rates (including our investment in the SDLP Certificates which accounted for 5% of our total investments at fair value), 10% were non-interest earning, 9% bore interest at fixed rates and 1% were on non-accrual status. Additionally, excluding our investment in the SDLP Certificates, 91% of the remaining variable rate investments at fair value contained interest rate floors. The Revolving Credit Facility, the Revolving Funding Facility, the SMBC Funding Facility and the BNP Funding Facility bear interest at variable rates with no interest rate floors. The Unsecured Notes and the Convertible Unsecured Notes bear interest at fixed rates.
+We regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+Based on our September 30, 2021 balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+156
+(in millions)Basis Point Change | InterestIncome | InterestExpense | NetIncome(1)
+Up 300 basis points | 309 | 49 | 260
+Up 200 basis points | 167 | 33 | 134
+Up 100 basis points | 29 | 16 | 13
+Down 100 basis points | — | (2) | 2
+Down 200 basis points | — | (2) | 2
+Down 300 basis points | — | (2) | 2
+________________________________________
+(1)Excludes the impact of income based fees. See Note 3 to our consolidated financial statements for the three and nine months ended September 30, 2021 for more information on the income based fees.
+Based on our December 31, 2020 balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+(in millions)Basis Point Change | InterestIncome | InterestExpense | NetIncome(1)
+Up 300 basis points | 291 | 72 | 219
+Up 200 basis points | 160 | 48 | 112
+Up 100 basis points | 34 | 24 | 10
+Down 100 basis points | 4 | (6) | 10
+Down 200 basis points | 4 | (6) | 10
+Down 300 basis points | 3 | (6) | 9
+________________________________________
+(1)Excludes the impact of income based fees. See Note 3 to our consolidated financial statements for the three and nine months ended September 30, 2021 for more information on the income based fees.
+

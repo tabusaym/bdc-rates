@@ -1,0 +1,31 @@
+# OCSL 10-Q period 2014-12-31 filed 2015-02-09 acc 0001414932-15-000004
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments, cash and cash equivalents and idle funds investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks and limits by means of reliable administrative and information systems and other policies and programs. Our investment income will be affected by changes in various interest rates, including LIBOR and prime rates, to the extent our debt investments include floating interest rates. In addition, our investments are carried at fair value as determined in good faith by our Board of Directors in accordance with the 1940 Act (See "Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations — Critical Accounting Policies — Investment Valuation"). Our valuation methodology utilizes discount rates in part in valuing our investments, and changes in those discount rates may have an impact on the valuation of our investments.
+As of December 31, 2014, 75.3% of our debt investment portfolio (at fair value) and 74.9% of our debt investment portfolio (at cost) bore interest at floating rates. The composition of our floating rate debt investments by cash interest rate floor (excluding PIK) as of December 31, 2014 and September 30, 2014 was as follows:
+98
+December 31, 2014 | September 30, 2014
+Fair Value | % of FloatingRate Portfolio | Fair Value | % of FloatingRate Portfolio
+Under 1% | 203,601 | 10.55 | 181,450 | 11.05
+1% to under 2% | 1,684,290 | 87.23 | 1,397,913 | 85.16
+2% to under 3% | 27,914 | 1.45 | 39,970 | 2.44
+3% and over | 14,957 | 0.77 | 22,143 | 1.35
+Total | 1,930,762 | 100.00 | 1,641,476 | 100.00
+Based on our Consolidated Statement of Assets and Liabilities as of December 31, 2014, the following table shows the approximate annualized increase (decrease) in components of net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes in our investment and capital structure:
+Basis point increase | Interestincome | Interestexpense | Net increase(decrease)
+500 | 77,600 | (31,400 | 46,200
+400 | 58,300 | (25,100 | 33,200
+300 | 39,000 | (18,800 | 20,200
+200 | 19,800 | (12,500 | 7,300
+100 | 2,400 | (6,200 | (3,800
+We regularly measure exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. The following table shows a comparison of the interest rate base for our interest-bearing cash and outstanding investments, at principal, and our outstanding borrowings as of December 31, 2014 and September 30, 2014:
+December 31, 2014 | September 30, 2014
+Interest BearingCash andInvestments | Borrowings | Interest BearingCash andInvestments | Borrowings
+Money market rate | 110,553 | — | 109,046 | —
+Prime rate | 4,044 | 135,600 | 1,040 | 80,000
+LIBOR
+30 day | 62,809 | 481,895 | 62,509 | 237,395
+90 day | 1,909,300 | 34,775 | 1,546,536 | 84,750
+Fixed rate | 664,178 | 751,250 | 709,963 | 751,250
+Total | 2,750,884 | 1,403,520 | 2,429,094 | 1,153,395
+99
+

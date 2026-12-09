@@ -1,0 +1,21 @@
+# PFX 10-Q period 2020-03-31 filed 2020-05-11 acc 0001490349-20-000017
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments and cash and cash equivalents. Our investment income will be affected by changes in various interest rates, including LIBOR, to the extent our debt investments include floating interest rates. In the future, we expect other loans in our portfolio will have floating interest rates. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act. For the three months ended March 31, 2020, we did not engage in hedging activities.
+As of March 31, 2020, 82.7% of our income-bearing investment portfolio bore interest based on floating rates. The composition of our floating rate debt investments by cash interest rate LIBOR floor as of March 31, 2020 was as follows (dollars in thousands):
+March 31, 2020
+LIBOR Floor | Fair Value | % of FloatingRate Portfolio
+Under 1% | — | —
+1% to under 2% | 81,837 | 100.0
+2% to under 3% | — | —
+Total | 81,837 | 100.0
+Based on our Consolidated Statements of Assets and Liabilities as of March 31, 2020, the following table (dollars in thousands) shows the approximate increase/(decrease) in components of net assets resulting from operations of hypothetical LIBOR base rate changes in interest rates, assuming no changes in our investment and capital structure.
+Basis point increase/(decrease) | Interest Income(1) | Interest Expense | Net Increase/(Decrease)
+300 | 2,700 | — | 2,700
+200 | 1,800 | — | 1,800
+100 | 900 | — | 900
+(100) | (400 | — | (400
+(200) | (400 | — | (400
+(300) | (400 | — | (400
+(1) | Assumes no defaults or prepayments by portfolio companies over the next twelve months.
+21
+

@@ -1,0 +1,610 @@
+# GSBD 10-K period 2017-12-31 filed 2018-02-22 acc 0001193125-18-054327
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, most significantly changes in interest rates. Interest rate sensitivity refers to the
+change in our earnings that may result from changes in the level of interest rates. Because we expect to fund a portion of our investments with borrowings, our net investment income is expected to be affected by the difference between the rate at
+which we invest and the rate at which we borrow. As a result, we can offer no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of December 31, 2017 and 2016, on a fair value basis, approximately 3.6% and 7.2%, respectively, of our performing
+debt investments bore interest at a fixed rate (including income producing preferred stock investments), and approximately 96.4% and 92.8%, respectively, of our performing debt investments bore interest at a floating rate. Our borrowings under the
+Revolving Credit Facility bear interest at a floating rate and the Convertible Notes bear interest at a fixed rate.
+We
+regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities.
+Based on our December 31, 2017 balance sheet, the following table shows the annual impact on net income of base rate
+changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+As of December 31, 2017 Basis Point Change | InterestIncome | InterestExpense | NetIncome
+(in millions)
+Up 300 basis points | 29.71 | (12.07 | 17.64
+Up 200 basis points | 19.81 | (8.05 | 11.76
+Up 100 basis points | 9.90 | (4.02 | 5.88
+Up 75 basis points | 7.43 | (3.02 | 4.41
+Up 50 basis points | 4.95 | (2.01 | 2.94
+Up 25 basis points | 2.48 | (1.01 | 1.47
+Down 25 basis points | (2.48 | 1.01 | (1.47
+Down 50 basis points | (4.92 | 2.02 | (2.90
+Down 75 basis points | (6.29 | 3.02 | (3.27
+Down 100 basis points | (6.44 | 4.03 | (2.41
+Down 200 basis points | (6.70 | 6.29 | (0.41
+Down 300 basis points | (6.77 | 6.29 | (0.48
+We may, in the future, hedge against interest rate fluctuations by using standard hedging
+instruments such as futures, options and forward contracts subject to the requirements of the Investment Company Act, applicable CFTC regulations and in a manner consistent with SEC guidance. While hedging activities may insulate us against adverse
+changes in interest rates, they may also limit our ability to participate in benefits of lower interest rates with respect to our portfolio of investments with fixed interest rates.
+88
+CONSOLIDATED FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA
+GOLDMAN SACHS BDC, INC.
+INDEX TO CONSOLIDATED FINANCIAL STATEMENTS
+Page
+Report of Independent Registered Public Accounting Firm | 90
+Consolidated Statements of Assets and Liabilities as of December 31, 2017 and 2016 | 91
+Consolidated Statements of Operations for the years ended December 31, 2017, 2016 and 2015 | 92
+Consolidated Statements of Changes in Net Assets for the years ended December 31, 2017, 2016 and 2015 | 93
+Consolidated Statements of Cash Flows for the years ended December 31, 2017, 2016 and 2015 | 94
+Consolidated Schedules of Investments as of December 31, 2017 and 2016 | 95
+Notes to Consolidated Financial Statements | 101
+89
+Report of Independent Registered Public Accounting Firm
+To the Board of Directors and Shareholders of Goldman Sachs BDC, Inc.
+Opinions on the Financial Statements and Internal Control over Financial Reporting
+We have audited the accompanying consolidated statements of assets and liabilities, including the consolidated schedules of investments, of
+Goldman Sachs BDC, Inc. and its subsidiaries (the “Company”) as of December 31, 2017 and 2016, and the related consolidated statements of operations, of changes in net assets and of cash flows for each of the three years in
+the period ended December 31, 2017, including the related notes (collectively referred to as the “consolidated financial statements”). We also have audited the Company’s internal control over financial reporting as of December
+31, 2017, based on criteria established in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO).
+In our opinion, the consolidated financial statements referred to above present fairly, in all material respects, the financial
+position of the Company as of December 31, 2017 and 2016, and the results of their operations, changes in their net assets and their cash flows for each of the three years in the period ended December 31, 2017 in conformity with
+accounting principles generally accepted in the United States of America. Also in our opinion, the Company maintained, in all material respects, effective internal control over financial reporting as of December 31, 2017, based on criteria
+established in Internal Control - Integrated Framework (2013) issued by the COSO.
+Basis for Opinions
+The Company’s management is responsible for these consolidated financial statements, for maintaining effective internal control over
+financial reporting, and for its assessment of the effectiveness of internal control over financial reporting, included in Management’s Report on Internal Control over Financial Reporting appearing under item 9A. Our responsibility is to
+express opinions on the Company’s consolidated financial statements and on the Company’s internal control over financial reporting based on our audits. We are a public accounting firm registered with the Public Company Accounting
+Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission
+and the PCAOB.
+We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform
+the audits to obtain reasonable assurance about whether the consolidated financial statements are free of material misstatement, whether due to error or fraud, and whether effective internal control over financial reporting was maintained in
+all material respects.
+Our audits of the consolidated financial statements included performing procedures to assess the risks of
+material misstatement of the consolidated financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and
+disclosures in the consolidated financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the consolidated
+financial statements. Our procedures included confirmation of investments owned as of December 31, 2017 and 2016 by correspondence with the custodian, transfer agent and brokers; when replies were not received from brokers, we performed other
+auditing procedures. Our audit of internal control over financial reporting included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, and testing and evaluating the design
+and operating effectiveness of internal control based on the assessed risk. Our audits also included performing such other procedures as we considered necessary in the circumstances. We believe that our audits provide a reasonable basis for our
+opinions.
+Definition and Limitations of Internal Control over Financial Reporting
+A company’s internal control over financial reporting is a process designed to provide reasonable assurance regarding the reliability of
+financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles. A company’s internal control over financial reporting includes those policies and procedures that
+(i) pertain to the maintenance of records that, in reasonable detail, accurately and fairly reflect the transactions and dispositions of the assets of the company; (ii) provide reasonable assurance that transactions are recorded as
+necessary to permit preparation of financial statements in accordance with generally accepted accounting principles, and that receipts and expenditures of the company are being made only in accordance with authorizations of management and directors
+of the company; and (iii) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of the company’s assets that could have a material effect on the financial statements.
+Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of
+any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.
+/s/ PricewaterhouseCoopers LLP
+Boston, Massachusetts
+February
+22, 2018
+We have served as the auditor of one or more
+companies in the following group of business
+development companies since 2012 - Goldman Sachs BDC, Inc.,
+Goldman Sachs Private Middle Market Credit LLC, and
+Goldman Sachs Middle Market Lending Corp.
+90
+Goldman Sachs BDC, Inc.
+Consolidated Statements of Assets and Liabilities
+(in thousands, except share and per share amounts)
+December 31, 2017 | December 31, 2016
+Assets
+Investments, at fair value
+Non-controlled/non-affiliated investments (cost of $1,053,226 and $1,055,203, respectively) | 1,050,179 | 1,004,793
+Non-controlled affiliated investments (cost of $109,528 and $89,715, respectively) | 95,468 | 84,103
+Controlled affiliated investments (cost of $114,911 and $77,592, respectively) | 112,666 | 78,394
+Investments in affiliated money market fund (cost of $11,539 and $1, respectively) | 11,539 | 1
+Cash | 11,606 | 4,565
+Interest and dividends receivable from non-controlled/affiliated investments and non-controlled/non-affiliated investments | 8,302 | 7,841
+Dividend receivable from controlled affiliated investments | 2,400 | 1,925
+Other income receivable from controlled affiliated investments | 1,308 | 2,212
+Deferred financing costs | 4,847 | 6,018
+Deferred offering costs | 275 | 605
+Other assets | 2 | 76
+Total assets | 1,298,592 | 1,190,533
+Liabilities
+Debt (net of debt issuance costs of $3,724 and $4,598, respectively) | 542,526 | 498,152
+Interest and other debt expenses payable | 1,688 | 1,569
+Management fees payable | 4,647 | 4,406
+Incentive fees payable | 3,180 | 1,474
+Distribution payable | 18,059 | 16,349
+Accrued offering costs | 289 | 518
+Directors’ fees payable | – | 8
+Accrued expenses and other liabilities | 2,373 | 2,920
+Total liabilities | 572,762 | 525,396
+Commitments and Contingencies (Note 7)
+Net Assets
+Preferred stock, par value $0.001 per share (1,000,000 shares authorized, no shares issued and outstanding) | – | –
+Common stock, par value $0.001 per share (200,000,000 shares authorized, 40,130,665 and 36,331,662 shares issued and outstanding as of December 31, 2017 and December 31, 2016, respectively) | 40 | 36
+Paid-in capital in excess of par | 799,936 | 719,847
+Accumulated net realized gain (loss) | (85,451 | (23,729
+Accumulated undistributed net investment income | 32,078 | 25,624
+Net unrealized appreciation (depreciation) on investments | (19,352 | (55,220
+Allocated income tax expense | (1,421 | (1,421
+TOTAL NET ASSETS | 725,830 | 665,137
+TOTAL LIABILITIES AND NET ASSETS | 1,298,592 | 1,190,533
+Net asset value per share | 18.09 | 18.31
+The accompanying notes are part of
+these consolidated financial statements.
+91
+Goldman Sachs BDC, Inc.
+Consolidated Statements of Operations
+(in thousands, except share and per share amounts)
+For the year endedDecember 31, 2017 | For the year endedDecember 31, 2016 | For the year endedDecember 31, 2015
+Investment Income:
+From non-controlled/non-affiliated investments:
+Interest income | 113,402 | 109,568 | 109,700
+Dividend income | – | 2,107 | 2,476
+Other income | 3,273 | 2,058 | 1,584
+Total investment income from non-controlled/non-affiliated investments | 116,675 | 113,733 | 113,760
+From non-controlled affiliated investments:
+Payment-in-kind | 7,198 | 1,503 | –
+Interest income | 1,861 | 1,026 | –
+Dividend income | 27 | 46 | 3
+Other income | 25 | 13 | –
+Total investment income from non-controlled affiliated investments | 9,111 | 2,588 | 3
+From controlled affiliated investments:
+Payment-in-kind | 37 | – | –
+Dividend income | 9,650 | 6,575 | 3,992
+Other income | 1,308 | 2,212 | 681
+Total investment income from controlled affiliated investments | 10,995 | 8,787 | 4,673
+Total investment income | 136,781 | 125,108 | 118,436
+Expenses:
+Interest and other debt expenses | 19,607 | 14,299 | 10,705
+Management fees | 17,828 | 17,012 | 15,436
+Incentive fees | 12,775 | 10,422 | 11,786
+Professional fees | 2,194 | 2,563 | 2,752
+Administration, custodian and transfer agent fees | 824 | 865 | 974
+Directors’ fees | 716 | 1,012 | 623
+Other expenses | 1,292 | 1,671 | 1,062
+Total expenses | 55,236 | 47,844 | 43,338
+NET INVESTMENT INCOME (LOSS) BEFORE TAXES | 81,545 | 77,264 | 75,098
+Excise tax expense | 1,552 | 1,037 | 518
+NET INVESTMENT INCOME (LOSS) AFTER TAXES | 79,993 | 76,227 | 74,580
+Net realized and unrealized gains (losses) on investment transactions:
+Net realized gain (loss) from:
+Non-controlled/non-affiliated investments | (63,821 | (21,994 | (67
+Non-controlled affiliated investments | (2,492 | – | –
+Net change in unrealized appreciation (depreciation) from:
+Non controlled/non-affiliated investments | 47,363 | (21,154 | (24,458
+Non-controlled affiliated investments | (8,448 | 5,501 | (2,530
+Controlled affiliated investments | (3,047 | 2,072 | (897
+Net realized and unrealized gains (losses) | (30,445 | (35,575 | (27,952
+NET INCREASE IN NET ASSETS RESULTING FROM OPERATIONS | 49,548 | 40,652 | 46,628
+Net investment income (loss) per share (basic and diluted) | 2.07 | 2.10 | 2.14
+Earnings per share (basic and diluted) | 1.28 | 1.12 | 1.34
+Weighted average shares outstanding | 38,633,652 | 36,317,131 | 34,782,967
+The accompanying notes are part of
+these consolidated financial statements.
+92
+Goldman Sachs BDC, Inc.
+Consolidated Statements of Changes in Net Assets
+(in thousands, except share and per share amounts)
+For the year endedDecember 31, 2017 | For the year endedDecember 31, 2016 | For the year endedDecember 31, 2015
+Increase (decrease) in net assets resulting from operations:
+Net investment income | 79,993 | 76,227 | 74,580
+Net realized gain (loss) on investments | (66,313 | (21,994 | (67
+Net change in unrealized appreciation (depreciation) on investments | 35,868 | (13,581 | (27,885
+Net increase (decrease) in net assets resulting from operations | 49,548 | 40,652 | 46,628
+Distributions to stockholders from:
+Net investment income | (70,504 | (65,373 | (63,624
+Net realized gain | – | – | (1,297
+Total distributions to stockholders | (70,504 | (65,373 | (64,921
+Capital transactions:
+Issuance of common stock, net of offering and underwriting costs (3,737,500, 0 and 6,900,000 shares, respectively) | 80,288 | – | 131,839
+Equity component of convertible notes | – | 717 | –
+Reinvestment of stockholder distributions (61,503 and 24,780 and 25,755 shares, respectively) | 1,361 | 491 | 522
+Net increase (decrease) in net assets resulting from capital transactions | 81,649 | 1,208 | 132,361
+TOTAL INCREASE (DECREASE) IN NET ASSETS | 60,693 | (23,513 | 114,068
+Net assets at beginning of period | 665,137 | 688,650 | 574,582
+Net assets at end of period | 725,830 | 665,137 | 688,650
+Accumulated undistributed net investment income | 32,078 | 25,624 | 14,351
+Distributions declared per share | 1.80 | 1.80 | 1.80
+The accompanying notes are part of
+these consolidated financial statements.
+93
+Goldman Sachs BDC, Inc.
+Consolidated Statements of Cash Flows
+(in thousands, except share and per share amounts)
+For the year endedDecember 31, 2017 | For the year endedDecember 31, 2016 | For the year endedDecember 31, 2015
+Cash flows from operating activities:
+Net increase (decrease) in net assets resulting from operations: | 49,548 | 40,652 | 46,628
+Adjustments to reconcile net increase (decrease) in net assets resulting from operations to net cash provided by (used for) operating activities:
+Purchases of investments | (569,463 | (310,173 | (320,740
+Payment-in-kind interest | (7,188 | (2,045 | (411
+Investments in affiliated money market fund, net | (11,538 | 10,116 | 19,451
+Proceeds from sales of investments and principal repayments | 464,259 | 195,363 | 131,090
+Net realized (gain) loss on investments | 66,313 | 21,994 | 67
+Net change in unrealized (appreciation) depreciation on investments | (35,868 | 13,581 | 27,885
+Amortization of premium and accretion of discount, net | (9,076 | (4,946 | (5,008
+Amortization of deferred financing and debt issuance costs | 1,986 | 1,399 | 1,170
+Amortization of original issue discount on convertible notes | 117 | 30 | –
+Increase (decrease) in operating assets and liabilities:
+(Increase) decrease in receivable for investments sold | – | 313 | (313
+(Increase) decrease in interest and dividends receivable | (936 | 1,983 | (2,739
+(Increase) decrease in other income receivable | 904 | (1,531 | (681
+(Increase) decrease in other assets | 74 | 274 | (350
+Increase (decrease) in interest and other debt expenses payable | 179 | 1,130 | (86
+Increase (decrease) in management fees payable | 241 | 168 | 912
+Increase (decrease) in incentive fees payable | 1,706 | 1,114 | 360
+Increase (decrease) in investments purchased payable | – | – | (19,700
+Increase (decrease) in directors’ fees payable | (8 | 8 | (115
+Increase (decrease) in accrued expenses and other liabilities | (547 | (781 | 1,171
+Net cash provided by (used for) operating activities | (49,297 | (31,351 | (121,409
+Cash flows from financing activities:
+Proceeds from issuance of common stock (net of underwriting costs) | 81,571 | – | 135,111
+Offering costs paid | (1,182 | (127 | (2,322
+Repurchase of common stock | – | – | (732
+Distributions paid | (67,433 | (64,871 | (63,567
+Deferred financing and debt issuance costs paid | (118 | (5,546 | (1,980
+Borrowings on debt | 516,850 | 387,000 | 288,000
+Repayments of debt | (473,350 | (303,250 | (219,000
+Net cash provided by (used for) financing activities | 56,338 | 13,206 | 135,510
+Net increase (decrease) in cash | 7,041 | (18,145 | 14,101
+Cash, beginning of year | 4,565 | 22,710 | 8,609
+Cash, end of year | 11,606 | 4,565 | 22,710
+Supplemental and non-cash financing activities
+Interest expense paid | 16,340 | 11,174 | 8,829
+Accrued but unpaid excise tax expense | 1,515 | 1,031 | 512
+Accrued but unpaid deferred financing and debt issuance costs | – | 60 | 54
+Accrued but unpaid offering costs | 289 | 518 | 40
+Accrued but unpaid distributions | 18,059 | 16,349 | 16,338
+Reinvestment of stockholder distributions | 1,361 | 491 | 522
+Non-cash purchases of investments | (65,713 | (4,726 | –
+Non-cash sales of investments | 65,713 | 4,726 | –
+The accompanying notes are part of
+these consolidated financial statements.
+94
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2017
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | Interest(+) | Maturity | Par Amount | Cost | Fair Value
+Investments at Fair Value – 173.36% #
+Corporate Debt (1) – 155.62%
+1st Lien/Senior Secured Debt – 56.08%
+Artesyn Embedded Technologies, Inc.(2) | Electronic Equipment, Instruments & Components | 9.75% | 10/15/2020 | 20,000 | 20,000 | 19,600
+Continuum Managed Services LLC(3)(4) | IT Services | 10.32% (L + 8.75%; 1.00% Floor) | 06/08/2023 | 21,552 | 20,999 | 21,013
+Continuum Managed Services LLC(3)(4)(5)(6) | IT Services | (L + 8.75%; 1.00% Floor) | 06/08/2023 | 1,800 | (44 | (45
+Continuum Managed Services LLC(3)(4)(5)(6) | IT Services | (L + 8.75%; 1.00% Floor) | 06/08/2022 | 2,220 | (54 | (56
+Dade Paper & Bag, LLC(3)(4) | Distributors | 8.93% (L + 7.50%; 1.00% Floor) | 06/10/2024 | 11,045 | 10,836 | 10,851
+Datto, Inc.(3) | IT Services | 9.41% (L + 8.00%; 1.00% Floor) | 12/07/2022 | 35,750 | 35,044 | 35,035
+Datto, Inc.(3)(5)(6) | IT Services | (L + 8.00%; 1.00% Floor) | 12/07/2022 | 2,406 | (48 | (48
+Elemica, Inc.(4) | Software | 9.57% (L + 8.00%; 1.00% Floor) | 07/07/2021 | 41,863 | 41,059 | 41,130
+Elemica, Inc.(4)(5)(6) | Software | (L + 8.00%; 1.00% Floor) | 07/07/2021 | 6,000 | (111 | (105
+Heligear Acquisition Co.(2)(4) | Aerospace & Defense | 10.25% | 10/15/2019 | 17,500 | 17,365 | 17,719
+Infinity Sales Group(4) | Media | 12.20% (L + 10.50%; 1.00% Floor) | 11/21/2018 | 28,277 | 28,137 | 27,146
+Iracore International Holdings, Inc.^(4) | Energy Equipment & Services | 10.63% (L + 9.00%; 1.00% Floor) | 04/12/2021 | 3,389 | 3,389 | 3,389
+Kawa Solar Holdings Limited^(4)(7) | Construction & Engineering | 9.69% PIK (L + 8.00%) | 07/02/2018 | 9,720 | 9,624 | 8,918
+Kawa Solar Holdings Limited^(4)(7)(8) | Construction & Engineering | 07/02/2018 | 4,229 | 1,711 | —
+Legacy Buyer Corp.(4) | Health Care Providers & Services | 9.70% (L + 8.00%; 1.00% Floor) | 10/24/2019 | 24,495 | 24,276 | 24,127
+Legacy Buyer Corp.(4)(5)(6) | Health Care Providers & Services | (L + 8.00%; 1.00% Floor) | 10/24/2019 | 2,500 | (22 | (37
+Lithium Technologies, Inc.(3) | Internet Software & Services | 9.39% (L + 8.00%; 1.00% Floor) | 10/03/2022 | 21,100 | 20,642 | 20,625
+Lithium Technologies, Inc.(3)(5)(6) | Internet Software & Services | (L + 8.00%; 1.00% Floor) | 10/03/2022 | 1,544 | (33 | (35
+Madison-Kipp Corporation(4) | Machinery | 10.57% (L + 9.00%; 1.00% Floor) | 05/26/2020 | 33,447 | 33,075 | 33,280
+Netvoyage Corporation(3)(4) | Software | 11.07% (L + 9.50%; 1.00% Floor) | 03/24/2022 | 7,849 | 7,710 | 7,711
+Netvoyage Corporation(3)(4)(5)(6) | Software | (L + 9.50%; 1.00% Floor) | 03/24/2022 | 654 | (11 | (11
+SF Home Décor, LLC(3)(4) | Household Products | 11.20% (L + 9.50%; 1.00% Floor) | 07/13/2022 | 20,865 | 20,281 | 20,239
+The Merit Distribution Group, LLC(4) | Distributors | 12.95% (L + 11.25%; 0.50% Floor) | 04/08/2021 | 23,875 | 23,433 | 23,875
+US Med Acquisition, Inc.(4) | Health Care Equipment & Supplies | 10.69% (L + 9.00%; 1.00% Floor) | 08/13/2021 | 30,264 | 29,850 | 28,448
+Vexos, Inc.(4) | Electronic Equipment, Instruments & Components | 10.84% (L + 9.50%; 1.00% Floor) | 10/09/2019 | 37,485 | 37,153 | 36,173
+Xactly Corporation(3)(4) | Internet Software & Services | 8.82% (L + 7.25%; 1.00% Floor) | 07/29/2022 | 19,800 | 19,430 | 19,404
+Xactly Corporation(3)(4)(5)(6) | Internet Software & Services | (L + 7.25%; 1.00% Floor) | 07/29/2022 | 1,697 | (31 | (34
+Yasso, Inc.(3)(4) | Food Products | 9.44% (L + 7.75%; 1.00% Floor) | 03/23/2022 | 9,032 | 8,874 | 8,761
+Total 1st Lien/Senior Secured Debt | 412,534 | 407,073
+1st Lien/Last-Out Unitranche (9) – 37.75%
+Associations, Inc.(4) | Real Estate Management & Development | 8.69% (L + 7.00%; 1.00% Floor) | 12/23/2019 | 57,541 | 57,019 | 57,253
+Avenue Stores, LLC(4) | Specialty Retail | 11.50% (P + 7.00%) | 09/19/2019 | 30,000 | 29,696 | 29,550
+Bolttech Mannings, Inc.^^(4) | Commercial Services & Supplies | 9.66% PIK (L + 8.00%; 1.00% Floor) | 12/22/2022 | 8,087 | 8,087 | 8,087
+Bolttech Mannings, Inc.^^ | Commercial Services & Supplies | 9.66% PIK (L + 8.00%; 1.00% Floor) | 12/22/2022 | 5,891 | 5,891 | 5,891
+Bolttech Mannings, Inc.^^(5) | Commercial Services & Supplies | (L + 8.00%; 1.00% Floor) | 12/21/2018 | 1,500 | – | –
+Intelligent Document Solutions, Inc.(3)(4) | Diversified Financial Services | 9.95% (L + 8.25%; 1.00% Floor) | 08/31/2022 | 11,900 | 11,618 | 11,722
+Mervin Manufacturing, Inc.(4) | Leisure Equipment & Products | 8.86% (L + 7.50%; 1.00% Floor) | 10/10/2019 | 11,165 | 11,066 | 10,327
+myON, LLC(3)(4) | Internet Software & Services | 10.07% (L + 8.50%; 1.00% Floor) | 02/17/2022 | 7,100 | 6,977 | 6,976
+NTS Communications, Inc.^(4) | Diversified Telecommunication Services | 10.70% PIK (L + 9.00%; 1.25% Floor) | 06/06/2019 | 58,400 | 55,818 | 51,538
+Pro-Pet, LLC(4) | Household Products | 8.88% (L + 7.25%; 0.75% Floor) | 11/21/2019 | 31,600 | 31,253 | 31,284
+The accompanying notes are part of these consolidated financial statements.
+95
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2017 (continued)
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | Interest(+) | Maturity | Par Amount | Cost | Fair Value
+Smarsh, Inc.(3) (4) | Software | 9.45% (L + 7.88%; 1.00% Floor) | 03/31/2021 | 17,711 | 17,437 | 17,445
+The Service Companies Inc.(4) | Professional Services | 11.95% (L + 10.25%; 1.00% Floor) | 03/26/2019 | 44,448 | 44,169 | 43,892
+Total 1st Lien/Last-Out Unitranche | 279,031 | 273,965
+2nd Lien/Senior Secured Debt – 61.25%
+American Dental Partners, Inc.(3)(4) | Health Care Providers & Services | 10.19% (L + 8.50%; 1.00% Floor) | 09/25/2023 | 8,500 | 8,306 | 8,309
+ASC Acquisition Holdings, LLC(4) | Distributors | 14.34% (L + 13.00%; 1.00% Floor) | 12/15/2022 | 30,000 | 29,275 | 29,700
+Country Fresh Holdings, LLC(3)(4) | Food Products | 10.11% (L + 8.75%; 1.00% Floor) | 10/02/2023 | 9,400 | 9,222 | 9,118
+DiscoverOrg, LLC(4) | Software | 10.07% (L + 8.50%; 1.00% Floor) | 02/23/2024 | 59,500 | 58,404 | 58,905
+DuBois Chemicals, Inc.(3)(4) | Chemicals | 9.49% (L + 8.00%; 1.00% Floor) | 03/15/2025 | 20,700 | 20,265 | 20,493
+ERC Finance, LLC(3)(4) | Health Care Providers & Services | 9.58% (L + 8.22%; 1.00% Floor) | 09/21/2025 | 19,800 | 19,365 | 19,354
+Global Tel*Link Corporation | Diversified Telecommunication Services | 9.94% (L + 8.25%; 1.25% Floor) | 11/23/2020 | 23,000 | 22,778 | 22,971
+ICP Industrial, Inc.(3) | Chemicals | 9.62% (L + 8.25%; 1.00% Floor) | 05/03/2024 | 16,600 | 16,193 | 16,185
+ICP Industrial, Inc.(3)(5)(6) | Chemicals | (L + 8.25%; 1.00% Floor) | 05/03/2024 | 3,800 | (93 | (95
+IHS Intermediate Inc.(4) | Health Care Providers & Services | 9.62% (L + 8.25%; 1.00% Floor) | 07/20/2022 | 10,000 | 9,853 | 9,550
+Institutional Shareholder Services Inc.(3) | Diversified Financial Services | 9.11% (L + 7.75%; 1.00% Floor) | 10/16/2025 | 5,100 | 5,075 | 5,113
+Market Track, LLC(3)(4) | Internet Catalog & Retail | 9.10% (L + 7.75%; 1.00% Floor) | 06/05/2025 | 22,200 | 21,567 | 21,534
+MedPlast Holdings, Inc.(4) | Health Care Equipment & Supplies | 10.23% (L + 8.75%; 1.00% Floor) | 06/06/2023 | 46,500 | 45,452 | 45,453
+MPI Products LLC(4) | Auto Components | 10.38% (L + 9.00%; 1.00% Floor) | 01/30/2020 | 20,000 | 19,860 | 19,900
+National Spine and Pain Centers, LLC(3)(4) | Health Care Providers & Services | 9.94% (L + 8.25%; 1.00% Floor) | 12/02/2024 | 19,100 | 18,558 | 18,575
+Oasis Outsourcing Holdings, Inc.(3)(4) | Diversified Financial Services | 8.82% (L + 7.25%; 1.00% Floor) | 07/01/2024 | 22,760 | 22,436 | 22,419
+Odyssey Logistics & Technology Corporation(3) | Road & Rail | 9.57% (L + 8.00%; 1.00% Floor) | 10/12/2025 | 13,500 | 13,168 | 13,433
+P2 Upstream Acquisition Co. | Software | 9.40% (L + 8.00%; 1.00% Floor) | 04/30/2021 | 5,000 | 4,973 | 4,550
+Pathway Partners Vet Management Company, LLC | Health Care Providers & Services | 9.57% (L + 8.00%; 1.00% Floor) | 10/10/2025 | 13,889 | 13,753 | 13,750
+Pathway Partners Vet Management Company, LLC(5)(6) | Health Care Providers & Services | (L + 8.00%; 1.00% Floor) | 10/10/2025 | 6,111 | (60 | (61
+PPC Industries Inc.(3) | Containers & Packaging | 9.33% (L + 8.00%; 1.00% Floor) | 05/08/2025 | 8,330 | 8,252 | 8,309
+SMB Shipping Logistics, LLC(3)(4) | Air Freight & Logistics | 10.20% (L + 8.75%; 1.00% Floor) | 02/03/2025 | 25,000 | 24,655 | 24,625
+SW Holdings, LLC(4) | Media | 10.44% (L + 8.75%; 1.00% Floor) | 12/30/2021 | 14,265 | 14,067 | 14,051
+Young Innovations, Inc.(3) | Health Care Equipment & Supplies | 9.44% (L + 7.75%; 1.00% Floor) | 11/07/2025 | 15,300 | 14,847 | 14,841
+Zep Inc.(3) | Chemicals | 9.63% (L + 8.25%; 1.00% Floor) | 08/11/2025 | 23,800 | 23,220 | 23,621
+Total 2nd Lien/Senior Secured Debt | 443,391 | 444,603
+Unsecured Debt – 0.54%
+CB-HDT Holdings, Inc.^(4) | Aerospace & Defense | 12.00% PIK | 12/15/2019 | 3,500 | 3,500 | 3,500
+Conergy Asia & ME Pte. LTD.^(7) | Construction & Engineering | 10.00% | 06/30/2018 | 400 | 400 | 400
+Total Unsecured Debt | 3,900 | 3,900
+Total Corporate Debt | 1,138,856 | 1,129,541
+Portfolio Company | Industry | Coupon | Shares | Cost | Fair Value
+Preferred Stock (1) – 1.77%
+CB-HDT Holdings, Inc.^(4)(8) | Aerospace & Defense | 1,108,333 | 10,185 | 12,236
+Conergy Asia Holdings, Ltd.^(4)(7)(8) | Construction & Engineering | 600,000 | 600 | 600
+Kawa Solar Holdings Limited^(4)(7)(10) | Construction & Engineering | 8.00% PIK | 53,968 | 778 | –
+NTS Communications, Inc.^(4)(8) | Diversified Telecommunication Services | 263 | 187 | –
+Total Preferred Stock | 11,750 | 12,836
+Common Stock (1) – 3.28%
+Bolttech Mannings, Inc.^^(4)(8) | Commercial Services & Supplies | 8,000 | 6,591 | 6,591
+CB-HDT Holdings, Inc.^(4)(8) | Aerospace & Defense | 453,383 | 2,393 | 3,609
+Conergy Asia Holdings, Ltd.^(4)(7)(8) | Construction & Engineering | 2,000 | 4,700 | 3,832
+Continuum Managed Services LLC - Class A(3)(4)(8) | IT Services | 733 | 733 | 733
+Continuum Managed Services LLC - Class B(3)(4)(8) | IT Services | 496,698 | 7 | 7
+Iracore International Holdings, Inc.^(4)(8) | Energy Equipment & Services | 28,898 | 7,003 | 6,213
+The accompanying notes are part of these consolidated financial statements.
+96
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2017 (continued)
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | Coupon | Shares | Cost | Fair Value
+Kawa Solar Holdings Limited^ (4) (7) (8) | Construction & Engineering | 1,399,556 | – | –
+myON, LLC(3) (4) (8) | Internet Software & Services | 16,087 | 600 | 600
+National Spine and Pain Centers, LLC(3) (4) (8) | Health Care Providers & Services | 600 | 600 | 510
+NTS Communications, Inc.^ (4) (8) | Diversified Telecommunication Services | 595,215 | 3 | –
+Prairie Provident Resources, Inc.^^^ (7) (8) | Oil, Gas & Consumable Fuels | 3,579,988 | 9,237 | 1,233
+Yasso, Inc.(3) (4) (8) | Food Products | 850 | 850 | 511
+Total Common Stock | 32,717 | 23,839
+Portfolio Company | LLC Interest | Cost | Fair Value
+Investment Funds & Vehicles (1) – 12.69%
+Senior Credit Fund, LLC^^ (7) | 94,342 | 94,342 | 92,097
+Total Investment Funds & Vehicles | 94,342 | 92,097
+Yield | Shares | Cost | Fair Value
+Investments in Affiliated Money Market Fund (1) – 1.59% #
+Goldman Sachs Financial Square Government Fund - Institutional Shares | 1.21%(11) | 11,539,321 | 11,539 | 11,539
+Total Investments in Affiliated Money Market Fund | 11,539 | 11,539
+TOTAL INVESTMENTS – 174.95% | 1,289,204 | 1,269,852
+LIABILITIES IN EXCESS OF OTHER ASSETS – (74.95%) | (544,022
+NET ASSETS – 100.00% | 725,830
+(+) | Variable rate loans bear interest at a rate that may be determined by reference to either LIBOR (“L”) or alternate base rate (commonly based on the Prime Rate (“P”)), at the borrower’s option. L loans are typically indexed to 12 month, 6 month, 3 month, 2 month, 1 month or 1 week L rates. The terms in the Schedule of Investments disclose the actual interest rate in effect as of the reporting date. For investments with multiple interest rate contracts, the interest rate shown is the weighted average interest rate in effect at December 31, 2017. As of December 31, 2017, rates for the 12 month, 6 month, 3 month, 2 month, 1 month or 1 week L were 2.11%, 1.84%, 1.69%, 1.62%, 1.56% and 1.48%, respectively. As of December 31, 2017, P was 4.50%.
+# | Percentages are based on net assets.
+^ | As defined in the Investment Company Act of 1940, the investment is deemed to be an “affiliated person” of the Company because the Company owns, either directly or indirectly, 5% or more of the portfolio company’s outstanding voting securities. See Note 3 “Significant Agreements and Related Party Transactions”.
+^^ | As defined in the Investment Company Act of 1940, the investment is deemed to be a “controlled affiliated person” of the Company because the Company owns, either directly or indirectly, 25% or more of the portfolio company’s outstanding voting securities or has the power to exercise control over management or policies of such portfolio company. See Note 3 “Significant Agreements and Related Party Transactions”.
+^^^ | The investment is deemed to be an “affiliated person” of the Company because it falls under the definition of “affiliated person” in the Investment Company Act of 1940 with respect to the Company.
+(1) | Assets are pledged as collateral for the Revolving Credit Facility. See Note 6 “Debt”.
+(2) | Security exempt from registration pursuant to Rule 144A under the Securities Act of 1933. These securities may be sold in certain transactions (normally to qualified institutional buyers) and remain exempt from registration. As of December 31, 2017, the aggregate fair value of these securities is $37,319 or 5.14% of the Company’s net assets.
+(3) | Represent co-investments made with the Company’s affiliates in accordance with the terms of the exemptive relief that the Company received from the U.S. Securities and Exchange Commission. See Note 3 “Significant Agreements and Related Party Transactions”.
+(4) | The fair value of the investment was determined using significant unobservable inputs. See Note 5 “Fair Value Measurement”.
+(5) | Position or portion thereof is an unfunded loan commitment, and no interest is being earned on the unfunded portion. The unfunded loan commitment may be subject to a commitment termination date, that may expire prior to the maturity date stated. See Note 7 “Commitments and Contingencies”.
+(6) | The negative cost is the result of the capitalized discount being greater than the principal amount outstanding on the loan. The negative fair value is the result of the capitalized discount on the loan.
+(7) | The investment is not a qualifying asset under Section 55(a) of the Investment Company Act of 1940. The Company may not acquire any non-qualifying asset unless, at the time of acquisition, qualifying assets represent at least 70% of the Company’s total assets. As of December 31, 2017 the aggregate fair value of non-qualifying assets was $107,080 or 8.25% of the Company’s total assets.
+(8) | Non-income producing security.
+(9) | In exchange for the greater risk of loss, the “last-out” portion of the Company’s unitranche loan investment generally earns a higher interest rate than the “first-out” portions.
+(10) | The investment was on non-accrual status as of December 31, 2017.
+(11) | The rate shown is the annualized seven-day yield as of December 31, 2017.
+PIK –
+Payment-In-Kind
+The accompanying notes are part of these consolidated financial statements.
+97
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2016
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | Interest | Maturity | Par Amount | Cost | Fair Value
+Investments at Fair Value – 175.50%#
+Corporate Debt (1) – 160.95%
+1st Lien/Senior Secured Debt – 63.30%
+Artesyn Embedded Technologies, Inc.(2) | Electronic Equipment, Instruments & Components | 9.75% | 10/15/2020 | 20,000 | 20,000 | 18,325
+Data Driven Delivery Systems, LLC(++) | Health Care Technology | L + 7.00% (1.00% Floor) | 05/30/2019 | 69,619 | 67,609 | 69,619
+Dispensing Dynamics International(2) | Building Products | 12.50% | 01/01/2018 | 24,000 | 24,359 | 23,520
+Elemica, Inc.(+) | Software | L + 8.00% (1.00% Floor) | 07/07/2021 | 42,288 | 41,308 | 41,336
+Elemica, Inc.(3)(4) | Software | L + 8.00% (1.00% Floor) | 07/07/2021 | 6,000 | (139 | (135
+Heligear Acquisition Co.(2) | Aerospace & Defense | 10.25% | 10/15/2019 | 17,500 | 17,289 | 17,894
+Infinity Sales Group(+) | Media | L + 10.50% (1.00% Floor) | 11/21/2018 | 30,803 | 30,518 | 28,724
+Iracore International Holdings, Inc.(2)(5)(6) | Energy Equipment & Services | 9.50% | 06/01/2018 | 24,250 | 21,321 | 6,911
+Kawa Solar Holdings Limited^(7) | Construction & Engineering | F + 8.20% and 3.50% PIK | 07/02/2018 | 12,767 | 12,727 | 12,767
+Kawa Solar Holdings Limited^(++)(7) | Construction & Engineering | L + 8.20% | 07/02/2018 | 2,400 | 2,392 | 2,400
+Legacy Buyer Corp.(++) | Health Care Providers & Services | L + 8.00% (1.00% Floor) | 10/24/2019 | 27,470 | 27,120 | 26,508
+Legacy Buyer Corp.(++)(3) | Health Care Providers & Services | L + 8.00% (1.00% Floor) | 10/24/2019 | 2,500 | 1,668 | 1,612
+Madison-Kipp Corporation(+) | Machinery | L + 9.00% (1.00% Floor) | 05/26/2020 | 36,696 | 36,153 | 36,420
+Perfect Commerce, LLC(++) | Internet Software & Services | L + 8.50% (1.00% Floor) | 06/30/2020 | 37,418 | 36,740 | 37,605
+The Merit Distribution Group, LLC(++) | Distributors | L + 11.25% (0.50% Floor) | 04/08/2021 | 30,000 | 29,329 | 29,775
+US Med Acquisition, Inc.(+) | Health Care Equipment & Supplies | L + 9.00% (1.00% Floor) | 08/13/2021 | 30,574 | 30,069 | 30,574
+Vexos, Inc.(++) | Electronic Equipment, Instruments & Components | L + 9.50% (1.00% Floor) | 10/09/2019 | 38,922 | 38,433 | 37,171
+Total 1st Lien/Senior Secured Debt | 436,896 | 421,026
+1st Lien/Last-Out Unitranche (8) – 46.64%
+Associations, Inc.(++) | Real Estate Management & Development | L + 7.00% (1.00% Floor) | 12/23/2019 | 58,136 | 57,324 | 57,700
+Avenue Stores, LLC(+) | Specialty Retail | L + 8.00% (1.00% Floor) | 09/19/2019 | 30,000 | 29,546 | 30,000
+Bolttech Mannings, Inc.(++) | Commercial Services & Supplies | L + 7.75% (1.00% Floor) | 12/21/2018 | 36,346 | 35,967 | 20,081
+Integrated Practice Solutions, Inc.(++) | Software | L + 9.10% (1.00% Floor) | 08/03/2020 | 25,781 | 25,240 | 25,781
+Mervin Manufacturing, Inc.(++) | Leisure Equipment & Products | L + 7.50% (1.00% Floor) | 10/10/2019 | 11,165 | 11,024 | 9,936
+NTS Communications, Inc.^(++) | Diversified Telecommunication Services | L + 9.00% (1.25% Floor) PIK | 06/06/2019 | 52,776 | 48,725 | 47,498
+Pro-Pet, LLC(+) | Household Products | L + 7.25% (0.75% Floor) | 11/21/2019 | 31,600 | 31,104 | 29,388
+The Service Companies Inc.(+) | Professional Services | L + 10.25% (1.00% Floor) | 03/26/2019 | 46,580 | 46,087 | 45,881
+United Road Services, Inc.(+) | Air Freight & Logistics | L + 7.50% (1.00% Floor) | 12/14/2017 | 44,658 | 44,438 | 43,989
+Total 1st Lien/Last-Out Unitranche | 329,455 | 310,254
+2nd Lien/Senior Secured Debt – 50.54%
+ASC Acquisition Holdings, LLC(++) | Distributors | L + 13.00% (1.00% Floor) | 12/15/2022 | 30,000 | 29,181 | 30,000
+DiscoverOrg, LLC(++) | Software | L + 9.00% (1.00% Floor) | 02/10/2022 | 39,500 | 38,798 | 38,809
+DiversiTech Corporation(++) | Building Products | L + 8.00% (1.00% Floor) | 11/18/2022 | 51,350 | 50,331 | 50,708
+Global Tel*Link Corporation(++) | Diversified Telecommunication Services | L + 7.75% (1.25% Floor) | 11/23/2020 | 28,000 | 27,656 | 27,125
+Highwinds Capital, Inc.(+) | Internet Software & Services | L + 12.25% (1.25% Floor) | 01/29/2019 | 59,050 | 58,591 | 59,641
+Hutchinson Technology, Inc. | Computers & Peripherals | 10.88% | 01/15/2017 | 12,200 | 12,189 | 12,200
+IHS Intermediate Inc.(++) | Health Care Providers & Services | L + 8.25% (1.00% Floor) | 07/20/2022 | 10,000 | 9,830 | 9,500
+MedPlast Holdings, Inc. | Health Care Equipment & Supplies | P + 7.75% (2.00% Floor) | 06/06/2023 | 25,000 | 24,380 | 24,375
+MPI Products LLC(++) | Auto Components | L + 9.00% (1.00% Floor) | 01/30/2020 | 20,000 | 19,808 | 19,850
+P2 Upstream Acquisition Co.(+++) | Software | L + 8.00% (1.00% Floor) | 04/30/2021 | 10,000 | 9,933 | 9,075
+The accompanying notes are part of these consolidated financial statements.
+98
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2016 (continued)
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | Interest | Maturity | Par Amount | Cost | Fair Value
+Reddy Ice Corporation(++) | Food Products | L + 9.50% (1.25% Floor) | 11/01/2019 | 13,500 | 13,168 | 11,610
+Securus Technologies Holdings, Inc.(++) | Diversified Telecommunication Services | L + 7.75% (1.25% Floor) | 04/30/2021 | 20,000 | 19,853 | 19,350
+SW Holdings, LLC(++) | Media | L + 8.75% (1.00% Floor) | 12/30/2021 | 14,265 | 14,029 | 14,015
+Washington Inventory Service(5) (6) | Professional Services | P + 8.00% | 06/20/2019 | 24,800 | 24,949 | 9,920
+Total 2nd Lien/Senior Secured Debt | 352,696 | 336,178
+Unsecured Debt – 0.47%
+CB-HDT Holdings, Inc.^ | Aerospace & Defense | 12.00% PIK | 12/15/2019 | 3,115 | 3,115 | 3,115
+Total Unsecured Debt | 3,115 | 3,115
+Total Corporate Debt | 1,122,162 | 1,070,573
+Portfolio Company | Industry | Coupon | Shares | Cost | Fair Value
+Preferred Stock(1) – 1.78%
+CB-HDT Holdings, Inc.^ (5) | Aerospace & Defense | 1,108,333 | 10,186 | 11,083
+Kawa Solar Holdings Limited^ (7) | Construction & Engineering | 8.00% PIK | 50,000 | 750 | 750
+NTS Communications, Inc.^ (5) | Diversified Telecommunication Services | 263 | 187 | –
+Total Preferred Stock | 11,123 | 11,833
+Common Stock(1) – 0.98%
+CB-HDT Holdings, Inc.^ (5) | Aerospace & Defense | 453,383 | 2,393 | 4,312
+Kawa Solar Holdings Limited^ (5) (7) | Construction & Engineering | 1,399,556 | – | –
+NTS Communications, Inc.^ (5) | Diversified Telecommunication Services | 595,215 | 3 | –
+Prairie Provident Resources, Inc.^ (5) (7) | Oil, Gas & Consumable Fuels | 3,579,989 | 9,237 | 2,178
+Total Common Stock | 11,633 | 6,490
+Portfolio Company | LLC Interest | Cost | Fair Value
+Investment Funds & Vehicles(1) – 11.79%
+Senior Credit Fund, LLC^^ (7) | 77,592 | 77,592 | 78,394
+Total Investment Funds & Vehicles | 77,592 | 78,394
+Yield | Shares | Cost | Fair Value
+Investments in Affiliated Money Market Fund(1) – 0.00%#
+Goldman Sachs Financial Square Government Fund | 0.45%(9) | 1,179 | 1 | 1
+Total Investments in Affiliated Money Market Fund | 1 | 1
+TOTAL INVESTMENTS – 175.50% | 1,222,511 | 1,167,291
+LIABILITIES IN EXCESS OF OTHER ASSETS – (75.50%) | (502,154
+NET ASSETS – 100.00% | 665,137
+# | Percentages are based on net assets.
+^ | As defined in the Investment Company Act of 1940, the investment is deemed to be an “affiliated person” of the Company because the Company owns, either directly or indirectly, 5% or more of the portfolio company’s outstanding voting securities. See Note 3 “Significant Agreements and Related Parties”.
+^^ | As defined in the Investment Company Act of 1940, the investment is deemed to be a “controlled affiliated person” of the Company because the Company owns, either directly or indirectly, 25% or more of the portfolio company’s outstanding voting securities or has the power to exercise control over management or policies of such portfolio company. See Note 3 “Significant Agreements and Related Parties”.
+(+) | The interest rate on these loans is subject to the greater of a LIBOR floor or 1 month LIBOR plus a base rate. The 1 month LIBOR as of December 31, 2016 was 0.77%.
+(++) | The interest rate on these loans is subject to the greater of a LIBOR floor or 3 month LIBOR plus a base rate. The 3 month LIBOR as of December 31, 2016 was 1.00%.
+(+++) | The interest rate on these loans is subject to the greater of a LIBOR floor or 6 month LIBOR plus a base rate. The 6 month LIBOR as of December 31, 2016 was 1.32%.
+(1) | Assets are pledged as collateral for the Revolving Credit Facility. See Note 6 “Debt”.
+(2) | Security exempt from registration pursuant to Rule 144A under the Securities Act of 1933. These securities may be sold in certain transactions (normally to qualified institutional buyers) and remain exempt from registration. As of December 31, 2016, the aggregate fair value of these securities is $66,650 or 10.02% of the Company’s net assets.
+(3) | Position or portion thereof is an unfunded loan commitment, and no interest is being earned on the unfunded portion. The unfunded loan commitment may be subject to a commitment termination date that may expire prior to the maturity date stated. See Note 7 “Commitments and Contingencies”.
+(4) | The negative cost is the result of the capitalized discount being greater than the principal amount outstanding on the loan. The negative fair value is the result of the capitalized discount on the loan.
+The accompanying notes are part of these consolidated financial statements.
+99
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2016 (continued)
+(in thousands, except share and per share amounts)
+(5) | Non-income producing security.
+(6) | The investment is on non-accrual status as of December 31, 2016. See Note 2 “Significant Accounting Policies”.
+(7) | The investment is not a qualifying asset under Section 55(a) of the Investment Company Act of 1940. The Company may not acquire any non-qualifying asset unless, at the time of acquisition, qualifying assets represent at least 70% of the Company’s total assets.
+(8) | In addition to the interest earned based on the stated rate of this loan, the Company may be entitled to receive additional interest as a result of its arrangement with other lenders in a syndication.
+(9) | The rate shown is the annualized seven-day yield as of December 31, 2016.
+F – Federal Funds Rate (which as of
+December 31, 2016 was 0.55%)
+L – LIBOR
+P – U.S. Prime Rate (which as of December 31, 2016 was 3.75%)
+PIK – Payment-In-Kind
+The accompanying notes are part of these consolidated financial
+statements.
+100
+Goldman Sachs BDC, Inc.
+Notes to the Consolidated Financial Statements
+(in thousands, except share and per share amounts)
+1. | ORGANIZATION
+Goldman Sachs BDC, Inc. (the “Company,” which term refers to
+either Goldman Sachs BDC, Inc. or Goldman Sachs BDC, Inc. together with its consolidated subsidiaries, as the context may require) was initially established as Goldman Sachs Liberty Harbor Capital, LLC, a single member Delaware limited liability
+company (“SMLLC”), on September 26, 2012 and commenced operations on November 15, 2012 with The Goldman Sachs Group, Inc. (“Group Inc.”) as its sole member. On March 29, 2013, the Company elected to be regulated as
+a business development company (“BDC”) under the Investment Company Act of 1940, as amended (the “Investment Company Act”). Effective April 1, 2013, the Company converted from a SMLLC to a Delaware corporation. In addition,
+the Company has elected to be treated as a regulated investment company (“RIC”) under Subchapter M of the Internal Revenue Code of 1986, as amended (the “Code”), commencing with its taxable year ended December 31, 2013.
+The Company’s investment objective is to generate current income and, to a lesser extent, capital appreciation primarily through direct
+originations of secured debt, including first lien, unitranche, including last-out portions of such loans, and second lien debt, and unsecured debt, including mezzanine debt, as well as through select equity
+investments.
+Goldman Sachs Asset Management, L.P. (“GSAM”), a Delaware limited partnership and an affiliate of Goldman
+Sachs & Co. LLC (including its predecessors, “GS & Co.”), is the investment adviser (the “Investment Adviser”) of the Company. The term “Goldman Sachs” refers to Group Inc., together with GS &
+Co., GSAM and its other subsidiaries.
+On March 23, 2015, the Company completed its initial public offering (“IPO”) and the
+Company’s common stock began trading on the New York Stock Exchange (“NYSE”) under the symbol “GSBD”.
+The
+Company has formed wholly owned subsidiaries, which are structured as Delaware limited liability companies, to hold certain equity or equity-like investments in portfolio companies.
+2. | SIGNIFICANT ACCOUNTING POLICIES
+Basis of Presentation
+The Company’s functional currency is U.S. dollars and these consolidated financial statements have been prepared in that currency. The
+accompanying consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) and pursuant to Regulation S-X.
+This requires the Company to make certain estimates and assumptions that may affect the amounts reported in the consolidated financial statements and accompanying notes. These consolidated financial statements reflect adjustments that in the opinion
+of the Company are necessary for the fair statement of the results for the periods presented. Actual results may differ from the estimates and assumptions included in the consolidated financial statements.
+Certain prior period information has been reclassified to conform to the current period presentation. The reclassification has no effect on
+the Company’s consolidated financial position or the consolidated results of operations as previously reported.
+As an investment
+company, the Company applies the accounting and reporting guidance in Accounting Standards Codification (“ASC”) Topic 946, Financial Services – Investment Companies (“ASC 946”) issued by the Financial Accounting
+Standards Board (“FASB”).
+Basis of Consolidation
+As provided under ASC 946, the Company will not consolidate its investment in a company other than an investment company subsidiary or a
+controlled operating company whose business consists of providing services to the Company. Accordingly, the Company consolidated the financial position and results of operations of its wholly owned subsidiaries,
+My-On BDC Blocker, LLC and, prior to its dissolution in February 2016, DDDS BL, LLC. All significant intercompany transactions and balances have been eliminated in consolidation.
+101
+The Company does not consolidate its equity interest in Senior Credit Fund, LLC (the
+“Senior Credit Fund”). For further description of the Company’s investment in the Senior Credit Fund, see Note 4 “Investments”.
+Revenue Recognition
+The Company records
+its investment transactions on a trade date basis. Realized gains and losses are based on the specific identification method.
+Interest
+income, adjusted for amortization of premium and accretion of discount, is recorded on an accrual basis. Discounts and premiums to par value on investments purchased are accreted and amortized, respectively, into interest income over the life of the
+respective investment using the effective interest method. Loan origination fees, original issue discount (“OID”) and market discounts or premiums are capitalized and amortized into interest income using the effective interest method or
+straight-line method, as applicable. Upon prepayment of a loan or debt security, any prepayment premiums, unamortized upfront loan origination fees and unamortized discounts are recorded as interest income. For the years ended December 31,
+2017, 2016 and 2015, the Company earned $2,538, $704 and $1,375, respectively, in prepayment premiums and $4,531, $1,252 and $1,229, respectively, in accelerated accretion of upfront loan origination fees and unamortized discounts.
+Fees received from portfolio companies (directors’ fees, consulting fees, administrative fees, tax advisory fees and other similar
+compensation) are paid to the Company, unless, to the extent required by applicable law or exemptive relief, if any, therefrom, the Company only receives its allocable portion of such fees when invested in the same portfolio company as another
+account managed by the Investment Adviser.
+Dividend income on preferred equity investments is recorded on an accrual basis to the extent
+that such amounts are payable by the portfolio company and are expected to be collected. Dividend income on common equity investments is recorded on the record date for private portfolio companies and on the
+ex-dividend date for publicly traded portfolio companies. Interest and dividend income are presented net of withholding tax, if any.
+Certain investments may have contractual payment-in-kind
+(“PIK”) interest or dividends. PIK represents accrued interest or accumulated dividends that are added to the principal amount or shares (if equity) of the investment on the respective interest or dividend payment dates rather than being
+paid in cash and generally becomes due at maturity or upon the investment being called by the issuer. PIK is recorded as interest or dividend income, as applicable. If at any point the Company believes PIK is not expected to be realized, the
+investment generating PIK will be placed on non-accrual status. When a PIK investment is placed on non-accrual status, the accrued, uncapitalized interest or dividends
+are generally reversed through interest or dividend income, respectively.
+Certain structuring fees, amendment fees and syndication fees
+are recorded as other income when earned. Administrative agent fees received by the Company are recorded as other income when the services are rendered over time.
+Non-Accrual Investments
+Loans or debt securities are placed on non-accrual status when it is probable that principal or
+interest will not be collected according to the contractual terms. Accrued interest generally is reversed when a loan or debt security is placed on non-accrual status. Interest payments received on non-accrual loans or debt securities may be recognized as income or applied to principal depending upon management’s judgment. Non-accrual loans and debt securities are
+restored to accrual status when past due principal and interest are paid and, in management’s judgment, principal and interest payments are likely to remain current. The Company may make exceptions to this treatment if a loan or debt security
+has sufficient collateral value and is in the process of collection. As of December 31, 2017, the Company had one investment on non-accrual status, which represented 0.1% and 0.0% of the total investments
+(excluding an investment in a money market fund managed by an affiliate of Group Inc. of $11,539) at amortized cost and at fair value, respectively. As of December 31, 2016, the Company had two investments on
+non-accrual status, which represented 3.8% and 1.4% of the total investments (excluding an investment in a money market fund managed by an affiliate of Group Inc. of $1) at amortized cost and at fair value,
+respectively.
+Investments
+The
+Company carries its investments in accordance with ASC Topic 820, Fair Value Measurements and Disclosures (“ASC 820”), issued by the FASB, which defines fair value, establishes a framework for measuring fair value and requires
+disclosures about fair value measurements. Fair value is generally based on quoted market prices provided by independent pricing services, broker or dealer quotations or alternative price sources. In the absence of quoted market prices, broker or
+dealer quotations or alternative price sources, investments are measured at fair value as determined by the board of directors (the “Board of Directors”) within the meaning of the Investment Company Act.
+102
+Due to the inherent uncertainties of valuation, certain estimated fair values may differ
+significantly from the values that would have been realized had a ready market for these investments existed, and these differences could be material. See Note 5 “Fair Value Measurement.”
+The Company generally invests in illiquid securities, including debt and equity investments, of middle-market companies. The Board of
+Directors has delegated to the Investment Adviser day-to-day responsibility for implementing and maintaining internal controls and procedures related to the valuation of
+the Company’s portfolio investments. Under valuation procedures adopted by the Board of Directors, market quotations are generally used to assess the value of the investments for which market quotations are readily available. The Investment
+Adviser obtains these market quotations from independent pricing services or at the bid prices obtained from at least two brokers or dealers, if available; otherwise from a principal market maker or a primary market dealer. To assess the continuing
+appropriateness of pricing sources and methodologies, the Investment Adviser regularly performs price verification procedures and issues challenges as necessary to independent pricing services or brokers, and any differences are reviewed in
+accordance with the valuation procedures. If the Board of Directors or Investment Adviser has a bona fide reason to believe any such market quotation does not reflect the fair value of an investment, it may independently value such investment in
+accordance with valuation procedures for investments for which market quotations are not readily available.
+With respect to investments
+for which market quotations are not readily available, or for which market quotations are deemed not reflective of the fair value, the valuation procedures adopted by the Board of Directors contemplate a multi-step valuation process each quarter, as
+described below:
+(1) | The quarterly valuation process begins with each portfolio company or investment being initially valued by the investment professionals of the Investment Adviser responsible for the portfolio investment;
+(2) | The Board of Directors also engages independent valuation firms (the “Independent Valuation Advisors”) to provide independent valuations of the investments for which market quotations are not readily available, or are readily available but deemed not reflective of the fair value of an investment. The Independent Valuation Advisors independently value such investments using quantitative and qualitative information provided by the investment professionals of the Investment Adviser and the portfolio companies as well as any market quotations obtained from independent pricing services, brokers, dealers or market dealers. The Independent Valuation Advisors also provide analyses to support their valuation methodology and calculations. The Independent Valuation Advisors provide an opinion on a final range of values on such investments to the Board of Directors or the Audit Committee. The Independent Valuation Advisors define fair value in accordance with ASC 820 and utilize valuation approaches including the market approach, the income approach or both. A portion of the portfolio is reviewed on a quarterly basis, and all investments in the portfolio for which market quotations are not readily available, or are readily available, but deemed not reflective of the fair value of an investment, are reviewed at least annually by an Independent Valuation Advisor;
+(3) | The Independent Valuation Advisors’ preliminary valuations are reviewed by the Investment Adviser and the Valuation Oversight Group (“VOG”), a team that is part of the Controllers Department within the Finance Division of Goldman Sachs. The Independent Valuation Advisors’ valuation ranges are compared to the Investment Adviser’s valuations to ensure the Investment Adviser’s valuations are reasonable. VOG presents the valuations to the Private Investment Valuation and Side Pocket Sub-Committee of the Investment Management Division Valuation Committee, which is comprised of representatives from GSAM who are independent of the investment decision making process;
+(4) | The Investment Management Division Valuation Committee ratifies fair valuations and makes recommendations to the Audit Committee of the Board of Directors;
+(5) | The Audit Committee of the Board of Directors reviews valuation information provided by the Investment Management Division Valuation Committee, the Investment Adviser and the Independent Valuation Advisors. The Audit Committee then assesses such valuation recommendations; and
+(6) | The Board of Directors discusses the valuations and, within the meaning of the Investment Company Act, determines the fair value of the investments in good faith, based on the inputs of the Investment Adviser, the Independent Valuation Advisors and the Audit Committee.
+Money Market Funds
+Investments in money
+market funds are valued at net asset value (“NAV”) per share. See Note 3 “Significant Agreements and Relate

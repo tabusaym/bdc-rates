@@ -1,0 +1,28 @@
+# MSIF 10-Q period 2024-03-31 filed 2024-05-15 acc 0001535778-24-000039
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates, and changes in interest rates may affect both our interest expense on the debt outstanding under our Credit Facilities and our interest income from portfolio investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks. Our investment income will be affected by changes in various interest rate indices, including SOFR and Prime rates, to the extent that any debt investments include floating interest rates. See Risk Factors — Risks Related to our Business and Structure — We are subject to risks associated with the interest rate environment and changes in interest rates will affect our cost of capital, net investment income and the value of our investments. and Risk Factors — Risks Related to Leverage — Because we borrow money, the potential for gain or loss on amounts invested in us is magnified and may increase the risk of investing in us. included in our Annual Report on Form 10-K for the fiscal year ended December 31, 2023 for more information regarding risks associated with our debt investments and borrowings that utilize SOFR or Prime as a reference rate.
+The majority of our debt investments are made with either fixed interest rates or floating rates that are subject to contractual minimum interest rates for the term of the investment. As of March 31, 2024, 78% of our debt Investment Portfolio (at cost) bore interest at floating rates, 95% of which were subject to contractual minimum interest rates. As of March 31, 2024, 30% of our debt obligations bore interest at fixed rates. Our interest expense will be affected by changes in the published SOFR rate in connection with our Credit Facilities; however, the interest rates on our outstanding Series A Notes are fixed for the life of such debt. As of March 31, 2024, we had not entered into any interest rate hedging arrangements. Due to our limited use of derivatives, we have claimed an exclusion from the definition of the term “commodity pool operator” under the Commodity Exchange Act and, therefore, are not subject to registration or regulation as a pool operator under such Act. The Company expects to operate as a “limited derivatives user” under Rule 18f-4 under the 1940 Act.
+The following table shows the approximate annualized increase or decrease in the components of net investment income due to hypothetical base rate changes in interest rates, assuming no changes in our investments and borrowings as of March 31, 2024.
+Basis Point Change | Increase(Decrease)in InterestIncome | (Increase)Decreasein InterestExpense | Increase(Decrease) in Pre Incentive Fee NetInvestmentIncome | (Increase) Decrease in Incentive Fee Expense | Increase (Decrease) in Net Investment Income | Increase(Decrease) in NetInvestmentIncome per Share
+(dollars in thousands, except per share amounts)
+(200) | (13,676) | 7,094 | (6,582) | 3,637 | (2,945) | (0.04)
+(175) | (11,967) | 6,207 | (5,760) | 3,637 | (2,123) | (0.03)
+(150) | (10,258) | 5,320 | (4,938) | 3,637 | (1,301) | (0.02)
+(125) | (8,506) | 4,434 | (4,072) | 3,637 | (435) | (0.01)
+(100) | (6,806) | 3,547 | (3,259) | 2,868 | (391) | —
+(75) | (5,105) | 2,660 | (2,445) | 2,054 | (391) | —
+(50) | (3,405) | 1,773 | (1,632) | 1,241 | (391) | —
+(25) | (1,704) | 887 | (817) | 426 | (391) | —
+25 | 1,704 | (887) | 817 | (163) | 654 | 0.01
+50 | 3,408 | (1,773) | 1,635 | (327) | 1,308 | 0.02
+75 | 5,111 | (2,660) | 2,451 | (490) | 1,961 | 0.02
+100 | 6,815 | (3,547) | 3,268 | (654) | 2,614 | 0.03
+125 | 8,519 | (4,434) | 4,085 | (817) | 3,268 | 0.04
+150 | 10,223 | (5,320) | 4,903 | (981) | 3,922 | 0.05
+175 | 11,926 | (6,207) | 5,719 | (1,144) | 4,575 | 0.06
+200 | 13,630 | (7,094) | 6,536 | (1,307) | 5,229 | 0.07
+Although we believe that this analysis is indicative of the impact of interest rate changes to our Net Investment Income as of March 31, 2024, the analysis does not take into consideration future changes in the credit market, credit quality, or other business or economic developments that could affect our Net Investment Income. Accordingly, we can offer no assurances that actual results would not differ materially from the analysis above. The hypothetical results assume that all SOFR and Prime rate changes would be effective on the first day of the period. However, the contractual SOFR and Prime rate reset dates would vary throughout the period. The majority of our investments are based on contracts which
+105
+Table of contents
+reset quarterly while our Corporate Facility and our SPV Facility reset on a monthly and quarterly basis, respectively. The hypothetical results would also be impacted by the changes in the amount of debt outstanding under our Credit Facilities (with an increase (decrease) in the debt outstanding under the Credit Facilities resulting in an (increase) decrease in the hypothetical interest expense).
+

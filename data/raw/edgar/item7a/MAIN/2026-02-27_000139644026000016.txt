@@ -1,0 +1,31 @@
+# MAIN 10-K period 2025-12-31 filed 2026-02-27 acc 0001396440-26-000016
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates, and changes in interest rates may affect both our interest expense on the debt outstanding under our Credit Facilities and our interest income from portfolio investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks. Our investment income will be affected by changes in various interest rate indices, including SOFR and Prime rates, to the extent that any debt investments include floating interest rates. See Item 1A. Risk Factors — Risks Related to Our Business and Structure — We are subject to risks associated with the interest rate environment and changes in interest rates will affect our cost of capital, net investment income and the value of our investments. and Item 1A. Risk Factors — Risks Related to Leverage — Because we borrow money, the potential for gain or loss on amounts invested in us is magnified and may increase the risk of investing in us. for more information regarding risks associated with our debt investments and borrowings that utilize SOFR or Prime as a reference rate.
+The majority of our debt investments are made with either fixed interest rates or floating rates that are subject to contractual minimum interest rates for the term of the investment. As of December 31, 2025, 62% of our debt Investment Portfolio (at cost) bore interest at floating rates, 96% of which were subject to contractual minimum interest rates. As of December 31, 2025, 79% of our debt obligations bore interest at fixed rates. Our interest expense will be affected by changes in the published SOFR in connection with our Credit Facilities; however, the interest rates on our outstanding July 2026 Notes, June 2027 Notes, August 2028 Notes, March 2029 Notes and SBIC debentures, which collectively comprise the majority of our outstanding debt, are fixed for the life of such debt. As of December 31, 2025, we had not entered into any interest rate hedging arrangements. Due to our limited use of derivatives, we have claimed an exclusion from the definition of the term “commodity pool operator” under the Commodity Exchange Act and, therefore, are not subject to registration or regulation as a pool operator thereunder. The Company operates, and expects to continue to operate, as a “limited derivatives user” under Rule 18f-4 under the 1940 Act. In addition, the investment management and other services provided by our External Investment Manager also involve floating rate debt investments and floating rate debt obligations, and as a result the incentive fees earned by our External Investment Manager, and the corresponding benefits to our net investment income contributions from our External Investment Manager, are subject to change based upon any changes in floating benchmark index interest rates.
+67
+Table of contents
+The approximate annualized increase or decrease in the components of net investment income due to hypothetical base rate changes in interest rates, assuming no changes in our investments and borrowings, or in the investments and borrowings related to the investment management and other services provided by our External Investment Manager, in both cases, as of December 31, 2025, is as follows:
+Basis Point Change | Increase(Decrease)in InterestIncome | (Increase)Decreasein InterestExpense | Increase (Decrease) in NetInvestment Income from theExternal InvestmentManager (1) | Increase(Decrease) in NetInvestmentIncome | Increase(Decrease) in NetInvestmentIncome per Share
+(dollars in thousands, except per share amounts)
+(200) | (44,687) | 10,360 | (956) | (35,283) | (0.39)
+(175) | (39,910) | 9,065 | (882) | (31,727) | (0.35)
+(150) | (34,411) | 7,770 | (769) | (27,410) | (0.31)
+(125) | (28,676) | 6,475 | (641) | (22,842) | (0.26)
+(100) | (22,941) | 5,180 | (513) | (18,274) | (0.20)
+(75) | (17,205) | 3,885 | (385) | (13,705) | (0.15)
+(50) | (11,470) | 2,590 | (256) | (9,136) | (0.10)
+(25) | (5,735) | 1,295 | (128) | (4,568) | (0.05)
+25 | 5,691 | (1,295) | 127 | 4,523 | 0.05
+50 | 11,231 | (2,590) | 250 | 8,891 | 0.10
+75 | 16,727 | (3,885) | 371 | 13,213 | 0.15
+100 | 22,223 | (5,180) | 645 | 17,688 | 0.20
+125 | 27,718 | (6,475) | 766 | 22,009 | 0.25
+150 | 33,214 | (7,770) | 887 | 26,331 | 0.29
+175 | 38,710 | (9,065) | 1,008 | 30,653 | 0.34
+200 | 44,205 | (10,360) | 1,129 | 34,974 | 0.39
+___________________________
+(1)Main Street’s total contribution from the External Investment Manager is based on the performance of assets managed by the External Investment Manager (see Note D — External Investment Manager in the notes to the consolidated financial statements included in Item 8. Consolidated Financial Statements and Supplementary Data of this Annual Report on Form 10-K), and any related cost of debt obligations related to such managed assets, which may fluctuate depending on changes in interest rates.
+Although we believe that this analysis is indicative of the impact of interest rate changes to our net investment income as of December 31, 2025, the analysis does not take into consideration future changes in the credit market, credit quality or other business or economic developments that could affect our net investment income. Accordingly, we can offer no assurances that actual results would not differ materially from the analysis above. The hypothetical results assume that all SOFR and Prime rate changes would be effective on the first day of the period. However, the contractual SOFR and Prime rate reset dates would vary throughout the period. The majority of our investments, and the investments managed by our External Investment Manager, are based on contracts which reset quarterly, while our Credit Facilities, and the debt obligations related to the assets managed by our External Investment Manager, reset monthly. The hypothetical results would also be impacted by the changes in the amount of outstanding debt under our Credit Facilities (with an increase (decrease) in the debt outstanding under the Credit Facilities resulting in an (increase) decrease in the hypothetical interest expense).
+68
+Table of Contents
+

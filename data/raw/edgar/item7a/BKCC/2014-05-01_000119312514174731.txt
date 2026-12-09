@@ -1,0 +1,12 @@
+# BKCC 10-Q period 2014-03-31 filed 2014-05-01 acc 0001193125-14-174731
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. At March 31, 2014, 40% of our debt investments bore
+interest based on floating rates, such as LIBOR, the Federal Funds Rate or the Prime Rate. The interest rates on such investments generally reset by reference to the current market index after one to
+47
+Table of Contents
+six months. At March 31, 2014, the percentage of our total debt investments that bore floating rate interest based on an interest rate floor was 37%. Floating rate investments subject to a
+floor generally reset by reference to the current market index after one to six months only if the index exceeds the floor.
+While hedging
+activities may help to insulate us against adverse changes in interest rates, they also may limit our ability to participate in the benefits of lower interest rates with respect to our portfolio of investments. During the three months ended
+March 31, 2014 and 2013, we did not engage in any interest rate hedging activity.
+

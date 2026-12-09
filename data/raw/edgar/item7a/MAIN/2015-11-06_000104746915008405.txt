@@ -1,0 +1,28 @@
+# MAIN 10-Q period 2015-09-30 filed 2015-11-06 acc 0001047469-15-008405
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of
+funding and our interest income from portfolio investments and Marketable securities and idle funds investments. Our risk management systems and procedures are designed to identify and analyze our
+risk, to set appropriate policies and limits and to continually monitor these risks. Our investment income will be affected by changes in various interest rates, including LIBOR and prime rates, to
+the extent of any debt investments that include floating interest rates. The majority of our debt investments are made with either fixed interest rates or floating rates that are subject to
+contractual minimum interest rates for the term of the investment. As of September 30, 2015, approximately 60% of our debt investment portfolio (at cost) bore interest at floating rates, 99% of
+which were subject to contractual minimum interest rates. As of September 30, 2015, none of our Marketable securities and idle funds investments (at cost) bore interest at floating rates. Our
+interest expense will be affected by changes in the published LIBOR rate in connection with our Credit Facility; however, the interest rates on our outstanding SBIC debentures and our 4.50% Notes and
+6.125% Notes, which comprise the majority of our outstanding debt, are fixed for the life of such debt. As of September 30, 2015, we had not entered into any interest rate hedging arrangements.
+The following table shows the approximate annualized increase (decrease) in the components of net
+131
+Table of Contents
+investment
+income due to hypothetical base rate changes in interest rates, assuming no changes in our investments and borrowings as of September 30, 2015.
+Basis Point Change | Increase in Interest Income | Increase in Interest Expense | Increase (Decrease) in Net Investment Income | Increase (Decrease) in Net Investment Income per Share
+(dollars in thousands)
+50 | 129 | (1,730 | (1,601 | (0.03
+100 | 2,430 | (3,460 | (1,030 | (0.02
+150 | 6,619 | (5,190 | 1,429 | 0.03
+200 | 10,949 | (6,920 | 4,029 | 0.08
+300 | 19,613 | (10,380 | 9,233 | 0.18
+400 | 28,287 | (13,840 | 14,447 | 0.29
+500 | 36,987 | (17,300 | 19,687 | 0.39
+The
+hypothetical results would also be impacted by the changes in the amount of debt outstanding under our Credit Facility (with an increase (decrease) in the debt outstanding under the
+Credit Facility resulting in an (increase) decrease in the hypothetical interest expense).
+

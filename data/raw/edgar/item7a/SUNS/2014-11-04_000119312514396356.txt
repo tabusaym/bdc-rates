@@ -1,0 +1,42 @@
+# SUNS 10-Q period 2014-09-30 filed 2014-11-04 acc 0001193125-14-396356
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. During the nine months ended September 30, 2014, all but two of the loans in our portfolio had floating interest rates.
+These loans were primarily based on floating LIBOR and typically have durations of one to three months after which they reset to current market interest rates. Most of our loans to portfolio companies have LIBOR floors. The Company also has a
+revolving credit facility that is based on floating LIBOR and commercial paper rates. Assuming no changes to our balance sheet as of September 30, 2014, a hypothetical one-quarter of one percent decrease in LIBOR on our floating rate assets and
+liabilities would increase our earnings by approximately one cent per average share over the next twelve months. Assuming no changes to our balance sheet as of September 30, 2014, a hypothetical one percent increase in LIBOR on our floating
+rate assets and liabilities would decrease our earnings by approximately three cents per average share over the next twelve months. However, we may hedge against interest rate fluctuations from time-to-time by using standard hedging instruments such
+as futures, options and forward contracts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower
+interest rates with respect to our portfolio of investments.
+Increase (Decrease) in LIBOR | (0.25%) | 1.00%
+Increase (Decrease) in Net Investment Income Per Share Per Year | $0.01 | $(0.03)
+Item | 4. Controls and Procedures
+(a)
+Evaluation of Disclosure Controls and Procedures
+As of September 30, 2014 (the end of the period covered by this
+report), we, including our Chief Executive Officer and Chief Financial Officer, evaluated the effectiveness of the design and operation of our disclosure controls and procedures (as defined in Rule 13a-15(e) of the 1934 Act). Based on that
+evaluation, our management, including the Chief Executive Officer and Chief Financial Officer, concluded that our disclosure controls and procedures were effective and provided reasonable assurance that information required to be disclosed in our
+periodic SEC filings is recorded, processed, summarized and reported within the time periods specified in the SEC’s rules and forms, and that such information is accumulated and communicated to our management, including our Chief Executive
+Officer and Chief Financial Officer, as appropriate, to allow timely decisions regarding required disclosure. However, in evaluating the disclosure controls and procedures, management recognized that any controls and procedures, no matter how well
+designed and operated can provide only reasonable assurance of achieving the desired control objectives, and management necessarily was required to apply its judgment in evaluating the cost-benefit relationship of such possible controls and
+procedures.
+(b) Changes in Internal Controls Over Financial Reporting
+Management has not identified any change in the Company’s internal control over financial reporting that occurred during the third
+quarter of 2014 that has materially affected, or is reasonably likely to materially affect, the Company’s internal control over financial reporting.
+42
+Table of Contents
+PART II. OTHER INFORMATION
+Item 1. | Legal Proceedings
+We,
+Solar Capital Management, LLC and Solar Capital Partners, LLC are not currently subject to any material pending legal proceedings threatened against us. From time to time, we may be a party to certain legal proceedings incidental to the normal
+course of our business including the enforcement of our rights under contracts with our portfolio companies. While the outcome of these legal proceedings cannot be predicted with certainty, we do not expect that these proceedings will have a
+material effect upon our business, financial condition or results of operations beyond what has been disclosed with these financial statements.
+Item 1A. | Risk Factors
+In addition
+to the other information set forth in this report, you should carefully consider the factors discussed in “Risk Factors” in the June 17, 2014 filing of our Registration Statement on Form N-2, which could materially affect our
+business, financial condition and/or operating results. The risks described in our Registration Statement on Form N-2 are not the only risks facing our company. Additional risks and uncertainties not currently known to us or that we currently deem
+to be immaterial also may materially and adversely affect our business, financial condition and/or operating results.
+Item 2. | Unregistered Sales of Equity Securities and Use of Proceeds
+We did not engage in unregistered sales of securities during the quarter ended September 30, 2014.
+Item 3. | Defaults Upon Senior Securities
+None.
+

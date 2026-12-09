@@ -1,0 +1,13 @@
+# BCSF 10-K period 2016-12-31 filed 2017-03-29 acc 0001104659-17-019987
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. We will generally invest in illiquid loans and securities including debt and equity securities of middle-market companies. Because we expect that there will not be a readily available market for many of the investments in our portfolio, we expect to value many of our portfolio investments at fair value as determined in good faith by the Board using a documented valuation policy and a consistently applied valuation process. Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may differ significantly from the values that would have been used had a readily available market value existed for such investments, and the differences could be material.
+Assuming that the statement of financial condition as of December 31, 2016 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following table shows the annualized impact of hypothetical base rate changes in interest rates.
+Increase (Decrease) in | Increase (Decrease) in | Net Increase in
+Change in Interest Rates | Interest Income | Interest Expense | Net Investment Income
+Down 25 basis points | (1,400 | (147,750 | 146,350
+Up 100 basis points | 1,086,342 | 591,000 | 495,342
+Up 200 basis points | 2,174,968 | 1,182,000 | 992,968
+Up 300 basis points | 3,263,595 | 1,773,000 | 1,490,595
+58
+Table of Contents
+

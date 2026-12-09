@@ -1,0 +1,36 @@
+# GAIN 10-K period 2017-03-31 filed 2017-05-15 acc 0001193125-17-170640
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market changes
+that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the general economy;
+overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The primary risk we believe
+we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment income is dependent upon the difference between the rates at which we borrow funds, such as under the Credit Facility (which is variable) and
+our mandatorily redeemable preferred stock (which are fixed), and the rates at which we invest those funds. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net
+investment income. We use a combination of debt and equity capital to finance our investing activities. We may use interest rate risk management techniques to limit our exposure to interest rate fluctuations. Such techniques may include various
+interest rate hedging activities to the extent permitted by the 1940 Act.
+We target to have approximately 10% of the loans in our portfolio at fixed
+rates, with approximately 90% at variable rates or variables rates with a floor mechanism. Currently, all of our variable-rate loans have rates associated with the current 30-day LIBOR rate. As of
+March 31, 2017, our portfolio consisted of the following breakdown based on the total principal balance of all outstanding debt investments:
+92.9% | Variable rates with a floor
+7.1 | Fixed rates
+100.0% | Total
+Advances under the Credit Facility generally bear interest at 30-day LIBOR, plus 3.15%
+per annum, and the Credit Facility includes an unused fee of 0.50% per annum on the portion of the total unused commitment amount that is less than or equal to 45.0% of the total commitment amount and 0.80% per annum on the total unused commitment
+amount that is greater than 45.0%. Once the revolving period ends, the interest rate margin increases to 3.40% for the period from November 15, 2019 to November 15, 2020, and further increases to 3.65% through maturity.
+To illustrate the potential impact of changes in interest rates, we have performed the following hypothetical analysis, which assumes that our balance sheet
+and interest rates remain constant as of March 31, 2017 and no further actions are taken to alter our existing interest rate sensitivity.
+Basis Point Change (A) | Increase inInterestIncome | Increase(Decrease)in InterestExpense | Net (Decrease)Increase in NetAssets Resultingfrom Operations
+Up 300 basis points | 6,645 | 2,091 | 4,554
+Up 200 basis points | 3,572 | 1,394 | 2,178
+Up 100 basis points | 766 | 697 | 69
+Down 98 basis points | (31 | (685 | 654
+(A) | As of March 31, 2017, our effective average LIBOR was 0.98%, therefore the largest decrease in basis points that could occur was 98 basis points.
+Although management believes that this analysis is indicative of our existing interest rate sensitivity, it does not adjust for potential changes in credit
+quality, size and composition of our loan portfolio on the balance sheet and other business developments that could affect net increase (decrease) in net assets resulting from operations. Accordingly, actual results could differ significantly from
+those in the hypothetical analysis in the table above.
+We may also experience risk associated with investing in securities of companies with foreign
+operations. Some of our portfolio companies have operations located outside the U.S. These risks include, but are not limited to, fluctuations in foreign currency exchange rates, imposition of foreign taxes, changes in exportation regulations and
+political and social instability.
+62
+Table of Contents
+

@@ -1,0 +1,29 @@
+# MRCC 10-Q period 2023-06-30 filed 2023-08-09 acc 0001410578-23-001641
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, including valuation risk, interest rate risk, currency risk and inflation and supply chain risk. The prices of securities held by us may decline in response to certain events, including those directly involving the companies we invest in; conditions affecting the general economy; overall market changes; legislative reform; local, regional, national or global political, social or economic instability, including related to and rising inflation; and interest rate fluctuations.
+Valuation Risk
+Our investments may not have readily available market quotations (as such term is defined in Rule 2a-5), and those investments which do not have readily available market quotations are valued at fair value as determined in good faith by our Valuation Designee in accordance with our valuation policy. There is no single standard for determining fair value in good faith. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may fluctuate from period to period. Because of the inherent uncertainty of valuation, these estimated values may differ significantly from the values that would have been used had a ready market for the investments existed, and it is possible that the difference could be material.
+91
+Table of Contents
+In accordance with Rule 2a-5, our Board periodically assesses and manages material risks associated with the determination of the fair value of our investments.
+Interest Rate Risk
+The majority of the loans in our portfolio have floating interest rates, and we expect that our loans in the future may also have floating interest rates. These loans are usually based on a floating LIBOR or SOFR and typically have interest rate re-set provisions that adjust applicable interest rates under such loans to current market rates on a monthly or quarterly basis. The majority of the loans in our current portfolio have interest rate floors which will effectively convert the loans to fixed rate loans in the event interest rates decrease. In addition, our revolving credit facility has a floating interest rate provision, whereas our 2026 Notes have fixed interest rates until maturity. We expect that other credit facilities into which we may enter in the future may also have floating interest rate provisions.
+Assuming that the consolidated statement of assets and liabilities as of June 30, 2023 was to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following table shows the annualized impact of hypothetical base rate changes in interest rates (in thousands):
+| | | | | | | | |
+| Increase | Increase | Net increase
+| | (decrease) in | | (decrease) in | | (decrease) in net
+Change in Interest Rates | | interest income | | interest expense | | investment income (1)
+Down 25 basis points | | (1,077) | | (493) | | (584)
+Up 100 basis points | | 4,201 | | 1,967 | | 2,234
+Up 200 basis points | | 8,528 | | 3,941 | | 4,587
+Up 300 basis points | | 12,856 | | 5,915 | | 6,941
+(1) | Excludes the impact of income based incentive fees. See Note 6 for more information on income based incentive fees.
+Although we believe that this analysis is indicative of our existing sensitivity to interest rate changes, it does not adjust for changes in the credit market, credit quality, the size and composition of the assets in our portfolio and other business developments, including borrowing under the credit facility or other borrowings that could affect net increase in net assets resulting from operations, or net income. Accordingly, we can offer no assurances that actual results would not differ materially from the analysis above.
+We may in the future hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts to the extent permitted under the 1940 Act and applicable commodities laws. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in our portfolio with fixed interest rates or interest rate floors.
+Currency Risk
+We may also have exposure to foreign currencies related to certain investments. Such investments are translated into U.S. dollars based on the spot rate at each balance sheet date, exposing us to movements in the exchange rate. In order to reduce our exposure to fluctuations in exchange rates, we may borrow in foreign currency under our revolving credit facility to finance such investments or we may enter into foreign currency forward contracts. As of June 30, 2023, we held no investments in foreign currencies or foreign currency forward contracts.
+Inflation and Supply Chain Risk
+Economic activity has continued to accelerate across sectors and regions. Nevertheless, due to global supply chain issues, geopolitical events, a rise in energy prices and strong consumer demand as economies continue to reopen, inflation is showing signs of acceleration in the U.S. and globally. Inflation is likely to continue in the near to medium-term, particularly in the U.S., with the possibility that monetary policy may tighten in response. Persistent inflationary pressures could affect our portfolio companies’ profit margins.
+92
+Table of Contents
+

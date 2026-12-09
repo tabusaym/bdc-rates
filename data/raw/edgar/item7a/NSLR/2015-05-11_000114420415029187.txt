@@ -1,0 +1,17 @@
+# NSLR 10-Q period 2015-03-31 filed 2015-05-11 acc 0001144204-15-029187
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, which could include; to the extent we utilize leverage with variable rate structures, changes in interest rates. As we invest primarily in equity rather than debt instruments, we would not expect fluctuations in interest rates to directly impact our return on our portfolio investments, although any significant change in market interest rates could potentially have an indirect effect on the business, financial condition and results of operations of the portfolio companies in which we invest.
+As of March 31, 2015, all of our debt investments bore a fixed rate of interest. As of March 31, 2015, all of our borrowings bear a fixed rate of interest with the exception of the Credit Facility which is indexed to the prime rate. We do not expect a significant impact on net investment income, due to changes in the prime rate, based on its historical stability. The table below, however, indicates the impact on our net investment income should the prime rate rise.
+50
+TABLE OF CONTENTS
+At March 31, 2015 we borrowed $16.0 million under the Credit Facility, which allows us to borrow a maximum of $18.0 million. The amount we borrow under the Credit Facility will vary based on our business needs throughout the year. As such we are not able to forecast our utilization under the Credit Facility, and thus have assumed full utilization of the Credit Facility, in order to present the worst-case scenario that rising interest rates could have on our net income. The table below assumes we had fully drawn on the Credit Facility, during the quarter ended March 31, 2015, and shows the impact on quarterly net income of
+changes in interest rates (assuming no other changes in our investment and borrowing structure):
+Basis Point Change | Interest Income | Interest Expense | Net Income
+Up 300 Basis points | — | 495,000 | (495,000
+Up 200 Basis points | — | 450,000 | (450,000
+Up 100 Basis points | — | 405,000 | (405,000
+Down 100 Basis points(1) | — | — | —
+Down 200 Basis points(1) | — | — | —
+Down 300 Basis points(1) | — | — | —
+(1) | The Credit Facility, bears interest at a per annum rate equal to the greater of (i) the prime rate plus 4.75% and (ii) 8.0%. As such the effective minimum interest rate we will incur on borrowings under the Credit Facility is 8%. As the prime rate was at 3.25% as of March 31, 2015, only increases in the prime rate will affect our net income.
+

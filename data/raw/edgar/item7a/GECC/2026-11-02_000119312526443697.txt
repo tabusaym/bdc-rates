@@ -1,0 +1,16 @@
+# GECC 10-Q period 2026-09-30 filed 2026-11-02 acc 0001193125-26-443697
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates. As of September 30, 2026, 10 debt investments in our portfolio bore interest at a fixed rate, and the remaining 40 debt investments were at variable rates, representing approximately $54.4 million and $121.1 million in principal debt, respectively. As of December 31, 2025, 12 debt investments in our portfolio bore interest at a fixed rate, and the remaining 46 debt investments were at variable rates, representing approximately $53.0 million and $159.8 million in principal debt, respectively. In addition, borrowings under our revolving credit facility bear interest at variable rates, which are generally based upon the SOFR or US prime rate.
+To illustrate the potential impact of a change in the underlying interest rate on our net investment income, we have assumed a 1%, 2%, and 3% increase and 1%, 2%, and 3% decrease in the underlying reference rate, and no other change in our portfolio and outstanding revolving credit facility borrowings as of September 30, 2026. See the following table for the effect the rate changes would have on net investment income. Interest income reflects interest generated from variable rate debt investments in our portfolio, while interest expense is calculated based on the terms of our outstanding revolving credit facility as of September 30, 2026.
+15
+Reference Rate Increase (Decrease) | Increase (decrease) of Interest Income(in thousands)(1) | Increase (decrease) of Interest Expense(in thousands) | Increase (decrease) of NetInvestment Income(in thousands)
+3.00% | 3,632 | (180 | 3,452
+2.00% | 2,421 | (120 | 2,301
+1.00% | 1,211 | (60 | 1,151
+(1.00)% | (1,211 | 60 | (1,151
+(2.00)% | (2,421 | 120 | (2,301
+(3.00)% | (3,632 | 180 | (3,452
+(1)Several of our debt investments with variable rates contain a reference rate floor. The actual increase (decrease) of net investment income reflected in the table above takes into account such floors to the extent applicable.
+Although we believe that this analysis is indicative of our existing interest rate sensitivity as of September 30, 2026, it does not adjust for changes in the credit quality, size and composition of our portfolio, and other business developments, including borrowing under a credit facility, that could affect the net increase (decrease) in net assets resulting from operations. Accordingly, no assurances can be given that actual results would not differ materially from the results under this hypothetical analysis.
+We may in the future hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in our portfolio with fixed interest rates.
+

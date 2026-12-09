@@ -1,0 +1,13 @@
+# NMFC 10-Q period 2011-09-30 filed 2011-11-14 acc 0001104659-11-064011
+Quantitative and Qualitative Disclosure about Market Risk
+We are subject to certain financial market risks, such as interest rate fluctuations. During the three months ended September 30, 2011, certain of the loans held in our portfolio had floating interest rates. Interest rates on the loans held within our portfolio of investments are typically based on floating LIBOR, with many of these assets also having a LIBOR floor. Additionally, our senior secured revolving credit facilities are also subject to floating interest rates and are currently paid based on 1-month floating LIBOR rates.
+The following table estimates the potential changes in net cash flow generated from interest income and expenses, should interest rates increase by 100, 200 or 300 basis points, or decrease by 25 basis points. Interest income is calculated as revenue from interest generated from our portfolio of investments held on September 30, 2011. Interest expense is calculated based on the terms of our two outstanding revolving credit facilities. For our floating rate credit facilities, we use the outstanding balance as of September 30, 2011. Interest expense on our floating rate credit facilities are calculated using the interest rate as of September 30, 2011, adjusted for the hypothetical changes in rates, as shown below. The base interest rate case assumes the rates on our portfolio investments remain unchanged from the actual effective interest rates as of September 30, 2011. These hypothetical calculations are based on a model of the investments in our portfolio, held as of September 30, 2011, and are only adjusted for assumed changes in the underlying base interest rates.
+Actual results could differ significantly from those estimated in the table.
+Change in Interest Rates | Estimated Percentage Change in Interest Income Net of Interest Expense (unaudited)
+-25 Basis Points | 1.1
+Base Interest Rate | 0.0
++100 Basis Points | (3.8 | )%
++200 Basis Points | 1.0
++300 Basis Points | 9.3
+We were not exposed to any foreign currency exchange risks as of September 30, 2011.
+

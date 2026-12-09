@@ -1,0 +1,36 @@
+# LRFC 10-Q period 2016-03-31 filed 2016-05-09 acc 0001144204-16-099965
+Quantitative and Qualitative
+Disclosures About Market Risk
+We are subject to financial market risks,
+including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from
+portfolio investments and cash and cash equivalents. Our investment income will generally not be affected by changes in various
+interest rates, including LIBOR, as assets and liabilities are fixed as of March 31, 2016. We may hedge against interest rate fluctuations
+by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act.
+For the three months ended March 31, 2016, we did not engage in hedging activities.
+As of March 31, 2016, we held 20 securities
+bearing a variable rate of interest. Our variable rate investments represent approximately 39.3% of the fair market value of total
+interest earning investments. All variable rate securities are London Interbank Offered Rate (“LIBOR”) based and are
+subject to interest rate floors, with the exception of a $2.0 million investment that does not have a floor. As of March 31, 2016,
+all variable rate securities were yielding interest at a rate equal to the established interest rate floor, with the exception
+of a $2.0 million investment that does not have a floor and a $24.0 million investment that is yielding above its existing floor.
+As of March 31, 2016, we had $73.0 million outstanding on our Credit Facility which has a variable rate of interest at LIBOR +
+300. As of March 31, 2016, all of our other interest paying liabilities, consisting of $182.2 million in SBA-guaranteed debentures
+and $113.4 million in notes payable, were bearing interest at a fixed rate.
+Interest rate sensitivity refers to the
+change in earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with
+borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we
+borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse
+effect on our net investment income.
+Based on our March 31, 2016 consolidated
+statements of assets and liabilities, the following table shows the annual impact on net income (excluding the potential related
+incentive fee impact) of base rate changes in interest rates (considering interest rate floors for variable rate securities) assuming
+no changes in our investment and borrowing structure (dollars in thousands):
+Basis Point Change | Increase (decrease) in interest income | Increase (decrease) in interest expense | Increase (decrease) in net income
+Up 300 basis points | 5,005 | 2,509 | 2,496
+Up 200 basis points | 3,049 | 1,779 | 1,270
+Up 100 basis points | 1,144 | 1,049 | 95
+Down 100 basis points | (44 | (324 | 280
+Down 200 basis points | — | — | —
+Down 300 basis points | — | — | —
+46
+

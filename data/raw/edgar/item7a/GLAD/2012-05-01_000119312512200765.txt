@@ -1,0 +1,21 @@
+# GLAD 10-Q period 2012-03-31 filed 2012-05-01 acc 0001193125-12-200765
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK.
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market
+changes that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the general
+economy; overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+Interest rate risk is the primary risk to which we believe we are exposed. Because we borrow money to make investments, our net investment is dependent
+upon the difference between the rate at which we borrow funds and the rate at which we invest those funds. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net
+investment income. We use a combination of debt and equity capital to finance our investing activities. We may use interest rate risk management techniques to limit our exposure to interest rate fluctuations. Such techniques may include various
+interest rate hedging activities to the extent permitted by the 1940 Act. We have analyzed the potential impact of changes in interest rates on interest income net of interest expense.
+We target to have approximately 10% of the loans in our portfolio at fixed rates, with approximately 90% made at variable rates. As of March 31, 2012, our portfolio consisted of the following at
+cost:
+87.6 | variable rates with a floor
+6.0 | variable rates without a floor or ceiling
+6.4 | fixed rates
+100.0 | total
+All of our variable-rate loans have rates associated with either the current LIBOR or prime rate.
+There have been no material changes in the quantitative and qualitative market risk disclosures for the six months ended March 31, 2012 from that
+disclosed in our Annual Report on Form 10-K for the fiscal year ended September 30, 2011, as filed with the SEC on November 14, 2011.
+56
+Table of Contents
+

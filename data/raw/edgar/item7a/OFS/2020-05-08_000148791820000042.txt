@@ -1,0 +1,19 @@
+# OFS 10-Q period 2020-03-31 filed 2020-05-08 acc 0001487918-20-000042
+Quantitative and Qualitative Disclosures About Market Risk
+Uncertainty with respect to the economic effects of the COVID-19 outbreak has introduced significant volatility in the financial markets, and the effect of the volatility could materially impact our market risks, including those listed below. We are subject to financial market risks, including changes in interest rates. As of March 31, 2020, 88% of our debt investments bore interest at floating interest rates, at fair value. The interest rates on our debt investments bearing floating interest rates are usually based on a floating LIBOR, and the debt investments typically contain interest rate re-set provisions that adjust applicable interest rates to current market rates on a periodic basis. A significant portion of our loans that are subject to the floating LIBOR rates are also subject to a minimum base rate, or floor, that we charge on our loans if the current market rates are below the respective floors. As of March 31, 2020, substantially all of our floating rate loans were based on a floating LIBOR (not subject to a floor).
+Our outstanding SBA debentures and Unsecured Notes bear interest at fixed rates. Our PWB Credit Facility and BNP Facility have floating interest rate provisions based on the Prime Rate and LIBOR, respectively, with effective interest rates of 5.63% and 4.79%, respectively, as of March 31, 2020.
+Assuming that the interim and unaudited consolidated balance sheet as of March 31, 2020 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical changes in interest rate indices (in thousands).
+Basis point increase | Interest income | Interest expense | Net increase
+25 | 1,144 | (42 | 1,102
+50 | 2,103 | (164 | 1,939
+75 | 3,137 | (285 | 2,852
+100 | 4,223 | (407 | 3,816
+125 | 5,308 | (528 | 4,780
+Basis point decrease | Interest income | Interest expense | Net decrease
+25 | (414 | 201 | (213
+50 | (896 | 322 | (574
+75 | (1,151 | 444 | (707
+100 | (1,407 | 566 | (841
+125 | (1,596 | 687 | (909
+72
+

@@ -1,0 +1,29 @@
+# OFS 10-Q period 2024-03-31 filed 2024-05-03 acc 0001487918-24-000043
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio. The economic effects of the ongoing war between Russia and Ukraine, the escalated armed conflict in the Middle East, elevated interest and inflation rates, ongoing supply chain and labor market disruptions, including those as a result of strikes, work stoppages or accidents, instability in the U.S. and international banking systems and the risk of recession or a shutdown of U.S. government services has introduced significant volatility in the financial markets, and the effects of this volatility has impacted and could continue to impact our market risks. For additional information concerning risks and their potential impact on our business and our operating results, see “Part I—Item 1A. Risk Factors” in our Annual Report on Form 10-K for the fiscal year ended December 31, 2023, filed on March 5, 2024.
+Investment Valuation Risk
+Because there is not a readily available market value for most of the investments in our portfolio, we value a significant portion of our portfolio investments at fair value as determined in good faith by OFS Advisor, as valuation designee, based, in part, on independent third-party valuation firms that have been engaged at the direction of OFS Advisor to assist in the valuation of each portfolio investment without a readily available market quotation. Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may fluctuate from period to period. Additionally, the fair value of our investments may differ significantly from the values that would have been used had a ready market existed for such investments and may differ materially from the values that we may ultimately realize. Further, some investments may be subject to legal and other restrictions on resale or otherwise are less liquid than publicly traded securities. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we could realize significantly less than its current fair value. See “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies and Significant Estimates” as well as Notes 2 and 5 to our consolidated financial statements for the three months ended March 31, 2024 for more information relating to our investment valuation.
+Interest Rate Risk
+Changes in interest rates, including any potential interest rate reductions approved by the U.S. Federal Reserve, may affect both our cost of funding and the valuation of our investment portfolio. As of March 31, 2024, 91% of our loan portfolio, at fair value, bore interest at floating interest rates and contain interest rate re-set provisions that adjust applicable interest rates to current rates on a periodic basis.
+Our Unsecured Notes bear interest at fixed rates. As of March 31, 2024, our Banc of California Credit Facility and BNP Facility have floating interest rate provisions based on the Prime Rate and SOFR, respectively.
+If interest rates are reduced by the U.S. Federal Reserve, the difference between the total interest income earned and the total interest expense incurred may be compressed, reducing our net income and potentially adversely affecting our operating results.
+Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates as of March 31, 2024. As of March 31, 2024, 1-month and 3-month SOFR were 5.33% and 5.30%, respectively, and certain loan contracts in our investment portfolio have not reset to the current market rate. Assuming that the interim and unaudited consolidated balance sheet as of March 31, 2024 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical changes in interest rate indices (in thousands).
+Basis point increase | Interest income | Interest expense | Net change
+25 | 608 | (196) | 412
+50 | 1,255 | (393) | 863
+75 | 1,902 | (589) | 1,313
+100 | 2,549 | (785) | 1,764
+125 | 3,196 | (981) | 2,215
+Basis point decrease | Interest income | Interest expense | Net change
+25 | (683) | 196 | (487)
+50 | (1,330) | 393 | (937)
+75 | (1,977) | 589 | (1,388)
+100 | (2,624) | 785 | (1,839)
+125 | (3,271) | 981 | (2,290)
+62
+Although we believe that the foregoing analysis is indicative of our net interest margin sensitivity to interest rate changes as of March 31, 2024, it does not adjust for potential changes in the credit market, credit quality, size and composition of the assets in our portfolio, and other business developments, including borrowings under our credit facilities, that could affect net increase in net assets resulting from operations, or net income. Accordingly, no assurances can be given that actual results would not differ materially from the statement above.
+Credit Risk
+We generally endeavor to minimize our risk of exposure by limiting the counterparties with whom we enter into financial transactions to reputable financial institutions. As of March 31, 2024 and December 31, 2023, we held our cash balances with third-party financial institutions, and such balances are in excess of the Federal Deposit Insurance Corporation insured limit. We seek to mitigate this exposure by monitoring the credit standing of these financial institutions.
+Inflation Risk
+Inflation is likely to continue in the near to medium-term, particularly in the U.S., with the possibility that monetary policy may continue to tighten in response. Persistent inflationary pressures could affect our portfolio companies’ profit margins and their ability to service their debt.
+

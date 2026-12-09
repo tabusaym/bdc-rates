@@ -1,0 +1,34 @@
+# MFIN 10-K period 2013-12-31 filed 2014-03-05 acc 0001193125-14-084781
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Our business activities contain elements of risk. We consider the principal types of risk to be fluctuations in interest rates and portfolio valuations. We consider the management of risk essential to
+conducting our businesses. Accordingly, our risk management systems and procedures are designed to identify and analyze our risks, to set appropriate policies and limits, and to continually monitor these risks and limits by means of reliable
+administrative and information systems and other policies and programs.
+We value our portfolio at fair value as determined in
+good faith by the Board of Directors in accordance with our valuation policy. Unlike certain lending institutions, we are not permitted to establish reserves for loan losses. Instead, we must value each individual investment and portfolio loan on a
+quarterly basis. We record unrealized depreciation on investments and loans when we believe that an asset has been impaired and full collection is unlikely. We record unrealized appreciation on equities if there is a clear indication that the
+underlying portfolio company has appreciated in value and, therefore, our equity investment has also appreciated in value. Without a readily ascertainable market value, the estimated value of our portfolio of investments and loans may differ
+significantly from the values that would be placed on the portfolio if there existed a ready market for the investments. We adjust the valuation of the portfolio quarterly to reflect our Board of Directors’ estimate of the current fair value of
+each investment in the portfolio. Any changes in estimated fair value are recorded in our statement of operations as net unrealized appreciation (depreciation) on investments. Our investment in Medallion Bank, as a wholly owned portfolio investment,
+is also subject to quarterly assessments of fair value. We conduct a thorough valuation analysis, and also receive an opinion regarding the valuation from an independent third party to assist the Board of Directors in its determination of the fair
+value of Medallion Bank. We determine whether any factors give rise to valuation different than recorded book value, including various regulatory restrictions that were established at Medallion Bank’s inception, by the FDIC and State of Utah,
+and also by additional regulatory restrictions, such as the prior moratorium imposed by the Dodd-Frank Act on the acquisition of control of an industrial bank by a “commercial firm” (a company whose gross revenues are primarily derived
+from non-financial activities) that expired in July 2013. As a result of this valuation process, we used Medallion Bank’s actual results of operations as the best estimate of changes in fair value, and recorded the results as a component of
+unrealized appreciation (depreciation) on investments, although changes in these restrictions and other applicable factors could change these conclusions in the future. For more information, see “Risk Factors – Risks Relating to Our
+Business and Structure” – Our investment portfolio is, and will continue to be, recorded at fair value as determined in good faith by our Board of Directors and, as a result, there is, and will continue to be, uncertainty as to the value
+of our portfolio investments which could adversely affect our net asset value”.
+In addition, the illiquidity of our loan
+portfolio and investments may adversely affect our ability to dispose of loans at times when it may be advantageous for us to liquidate such portfolio or investments. In addition, if we were required to liquidate some or all of the investments in
+the portfolio, the proceeds of such liquidation may be significantly less than the current value of such investments. Because we borrow money to make loans and investments, our net operating income is dependent upon the difference between the rate
+at which we borrow funds and the rate at which we invest these funds. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our interest income. In periods of sharply
+rising interest rates, our cost of funds would increase, which would reduce our net operating income before net realized and unrealized gains. We use a combination of long-term and short-term borrowings and equity capital to finance our investing
+activities. Our long-term fixed-rate investments are financed primarily with short-term floating-rate debt, and to a lesser extent by term fixed-rate debt. We may use interest rate risk management techniques in an effort to limit our exposure to
+interest rate fluctuations. Such techniques may
+55
+Table of Contents
+include various interest rate hedging activities to the extent permitted by the 1940 Act. We have analyzed the potential impact of changes in interest rates on net interest income. Assuming that
+the balance sheet were to remain constant and no actions were taken to alter the existing interest rate sensitivity, and including the impact on Medallion Bank, a hypothetical immediate 1% increase in interest rates would result in an increase to
+the line item “net increase in net assets resulting from operations” as of December 31, 2013 by $1,311,000 on an annualized basis, compared to a positive impact of $1,282,000 at December 31, 2012, and the impact of such an
+immediate increase of 1% over a one year period would have been ($2,007,000) at December 31, 2013, compared to ($2,880,000) at December 31, 2012. Although management believes that this measure is indicative of our sensitivity to interest
+rate changes, it does not adjust for potential changes in credit quality, size, and composition of the assets on the balance sheet, and other business developments that could affect net increase in net assets resulting from operations in a
+particular quarter or for the year taken as a whole. Accordingly, no assurances can be given that actual results would not differ materially from the potential outcome simulated by these estimates.
+

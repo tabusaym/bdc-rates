@@ -1,0 +1,26 @@
+# MCGC 10-K period 2014-12-31 filed 2015-03-02 acc 0001141299-15-000008
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, including changes in interest rates. In the event of financial downturns affecting the banking system and financial markets, the financial position and results of operations of certain of the middle-market companies in our portfolio could be affected adversely, which ultimately could lead to difficulty in their meeting debt service requirements and an increase in defaults.
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Our net interest income is affected by changes in various interest rates, including LIBOR, prime rates and commercial paper rates. As of December 31, 2014, approximately 85.8% of our loan portfolio, at fair value, bore interest at a spread to either the LIBOR or the prime rate, and 14.2% at a fixed interest rate. As of December 31, 2014, approximately 59.9% of our loan portfolio, at fair value, had LIBOR floors between 1.5% and 2.0% on a LIBOR-based index or prime floors between 2.75% and 4.50%. The three-month weighted-average LIBOR interest rate was 0.24% as of December 31, 2014. Thus, the LIBOR floors in these loan investments lessen the impact of such historically low LIBOR rates.
+We regularly measure exposure to interest rate risk. We assess interest rate risk and we manage our interest rate exposure on an ongoing basis by comparing our interest rate-sensitive assets to our interest rate-sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+62
+The following table shows a comparison of the interest rate base for our interest-bearing cash, outstanding commercial loans, at cost, and our outstanding borrowings as of December 31, 2014 and December 31, 2013:
+December 31, 2014 | December 31, 2013
+(in thousands) | Interest Bearing Cash and Commercial Loans | Borrowings | Interest Bearing Cash and Commercial Loans | Borrowings
+Money market rate | 77,392 | — | 56,685 | —
+Prime rate | — | — | — | —
+LIBOR
+30-day | — | — | 57,725 | —
+60-day | — | — | — | —
+90-day | 52,771 | — | 194,133 | 25,172
+180-day | — | — | — | —
+Fixed rate | 8,926 | — | 100,009 | 150,000
+Total | 139,089 | — | 408,552 | 175,172
+In addition, as of December 31, 2014, we had $29.8 million of non-interest-bearing cash and cash equivalents.
+Based on our December 31, 2014 balance sheet, the following table shows the impact to net income of hypothetical base rate increases in interest rates, assuming no changes in our investment and borrowing structure. The impact to net income of hypothetical base rate decreases in interest rates is not shown in the following table because as of December 31, 2014, the quarterly average LIBOR was 0.24% and a 100-basis point decrease could not occur:
+(dollars in thousands) Basis Point Change | Interest Income | Interest Expense | Net Income
+100 | 937 | — | 937
+200 | 1,996 | — | 1,996
+300 | 3,311 | — | 3,311
+63
+

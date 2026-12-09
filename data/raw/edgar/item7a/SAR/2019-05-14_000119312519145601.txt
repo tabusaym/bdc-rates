@@ -1,0 +1,38 @@
+# SAR 10-K period 2019-02-28 filed 2019-05-14 acc 0001193125-19-145601
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Our business activities contain elements of market risk. We consider our principal market risk to be the fluctuation in interest rates.
+Managing this risk is essential to our business. Accordingly, we have systems and procedures designed to identify and analyze our risks, to establish appropriate policies and thresholds and to continually monitor this risk and thresholds by means of
+administrative and information technology systems and other policies and processes.
+Interest rate risk is defined as the sensitivity of
+our current and future earnings to interest rate volatility, including relative changes in different interest rates, variability of spread relationships, the difference in re-pricing intervals between our
+assets and liabilities and the effect that interest rates may have on our cash flows. Changes in the general level of interest rates can affect our net interest income, which is the difference between the interest income earned on interest earning
+assets and our interest expense incurred in connection with our interest-bearing debt and liabilities. Changes in interest rates can also affect, among other things, our ability to acquire leveraged loans, high yield bonds and other debt investments
+and the value of our investment portfolio.
+Our investment income is affected by fluctuations in various interest rates, including LIBOR
+and the prime rate. A large portion of our portfolio is, and we expect will continue to be, comprised of floating rate investments that utilize LIBOR. Our interest expense is affected by fluctuations in LIBOR only on our revolving credit facility.
+At February 28, 2019, we had $284.5 million of borrowings outstanding. There were no borrowings outstanding under the revolving credit facility as of February 28, 2019.
+We have analyzed the potential impact of changes in interest rates on interest income from investments. Assuming that our investments as of
+February 28, 2019 were to remain constant for a full fiscal year and no actions were taken to alter the existing interest rate terms, a hypothetical change of a 1.0% increase in interest rates would cause a corresponding increase of
+approximately $2.8 million to our interest income. Conversely, a hypothetical change of a 1.0% decrease in interest rates would cause a corresponding decrease of approximately $2.7 million to our interest income.
+Although management believes that this measure is indicative of our sensitivity to interest rate changes, it does not adjust for potential
+changes in credit quality, size and composition of the assets on the statements of assets and liabilities and other business developments that could magnify or diminish our sensitivity to interest rate changes, nor does it account for divergences in
+LIBOR and the commercial paper rate, which have historically moved in tandem but, in times of unusual credit dislocations, have experienced periods of divergence. Accordingly, no assurances can be given that actual results would not materially
+differ from the potential outcome simulated by this estimate.
+95
+Table of Contents
+For further information, the following table shows the approximate annualized increase or
+decrease in the components of net investment income due to hypothetical base rate changes in interest rates, assuming no changes in our investments and borrowings as of February 28, 2019.
+Basis Point Change | Increase(Decrease) inInterest Income | (Increase)Decreasein Interest Expense | Increase(Decrease) in NetInvestmentIncome | Increase(Decrease) in NetInvestmentIncome per Share
+($ in thousands)
+-50 | (1,367 | — | (1,367 | (0.19
+-25 | (689 | — | (689 | (0.10
+25 | 706 | — | 706 | 0.10
+50 | 1,418 | — | 1,418 | 0.20
+100 | 2,842 | — | 2,842 | 0.40
+200 | 5,692 | — | 5,692 | 0.81
+300 | 8,541 | — | 8,541 | 1.21
+400 | 11,390 | — | 11,390 | 1.62
+The table above assumes no defaults or prepayments by portfolio companies over the next twelve months. The
+hypothetical results would also be impacted by the changes in the amount of debt outstanding under our Credit Facility (with an increase (decrease) in the debt outstanding under the Credit Facility resulting in an (increase) decrease in the
+hypothetical interest expense).
+

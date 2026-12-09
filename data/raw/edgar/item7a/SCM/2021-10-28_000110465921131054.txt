@@ -1,0 +1,33 @@
+# SCM 10-Q period 2021-09-30 filed 2021-10-28 acc 0001104659-21-131054
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including
+changes in interest rates. As of September 30, 2021 and December 31, 2020, 95% and 93% of the loans in our portfolio bore interest
+at floating rates, respectively. These floating rate loans typically bear interest in reference to LIBOR, and are indexed to 30-day, 90-day
+or 120-day LIBOR rates, subject to an interest rate floor. As of September 30, 2021 and December 31, 2020, the weighted average
+interest rate floor on our floating rate loans was 1.18% and 1.21%, respectively.
+75
+Assuming that the Statement of Assets and Liabilities
+as of September 30, 2021 were to remain constant and no actions were taken to alter the existing interest rate sensitivity, the following
+table shows the annual impact on net income of changes in interest rates:
+(dollars in millions)
+Change in Basis Points(2) | Interest Income | Interest Expense (3) | Net Interest Income (1)
+Up 200 basis points | 7.4 | (3.8 | 3.6
+Up 150 basis points | 4.1 | (2.8 | 1.3
+Up 100 basis points | 1.5 | (1.9 | (0.4
+Up 50 basis points | 0.5 | (0.9 | (0.4
+(1) Excludes
+the impact of incentive fees based on pre-incentive fee net investment income. See Note 2 to the Consolidated Financial Statements
+for more information on the incentive fee.
+(2)
+The three month LIBOR rate at September 30, 2021 was 13 basis points. This table assumes LIBOR would not fall below
+zero.
+(3) Includes the impact of the 25 basis points LIBOR floor in place on the Credit Facility.
+Although we believe that this measure is indicative
+of our sensitivity to interest rate changes, it does not adjust for potential changes in credit quality, size and composition of the assets
+on the balance sheet and other business developments that could affect net increase in net assets resulting from operations. Accordingly,
+no assurances can be given that actual results would not differ materially from the potential outcome simulated by this estimate. We may
+hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contacts subject to
+the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit
+our ability to participate in the benefits of lower interest rates with respect to our portfolio of investments. For the three and nine
+months ended September 30, 2021 and 2020, we did not engage in hedging activities.
+

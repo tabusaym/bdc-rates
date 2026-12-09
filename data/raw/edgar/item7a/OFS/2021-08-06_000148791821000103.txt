@@ -1,0 +1,17 @@
+# OFS 10-Q period 2021-06-30 filed 2021-08-06 acc 0001487918-21-000103
+Quantitative and Qualitative Disclosures About Market Risk
+The economic effects of the COVID-19 pandemic has introduced significant volatility in the financial markets. The U.S. Federal Reserve and other central banks have reduced certain interest rates and LIBOR has decreased. In addition, in a prolonged low interest rate environment, including a reduction of LIBOR to zero, our net interest margin will be compressed and adversely affect our operating results. For additional information concerning the COVID-19 pandemic and its potential impact on our business and our operating results, see "Part I, Item 1A. Risk Factors” in our Annual Report on Form 10-K for the fiscal year ended December 31, 2020.
+As of June 30, 2021, 97% of our debt investments bore interest at floating interest rates, at fair value. The interest rates on our debt investments bearing floating interest rates are usually based on a floating LIBOR, and the debt investments typically contain interest rate re-set provisions that adjust applicable interest rates to current market rates on a periodic basis. A significant portion of our loans that are subject to the floating LIBOR rates are also subject to a minimum base rate, or floor, that we charge on our loans if the current market rates are below the respective floors. As of June 30, 2021, a majority of our floating rate loans were based on a floating LIBOR, subject to its floor.
+Our outstanding SBA debentures and Unsecured Notes bear interest at fixed rates. Our PWB Credit Facility and BNP Facility have floating interest rate provisions based on the Prime Rate and LIBOR, respectively, with effective interest rates of 5.02% and 6.06%, respectively, as of June 30, 2021.
+Assuming that the interim and unaudited consolidated balance sheet as of June 30, 2021 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical changes in interest rate indices (in thousands).
+Basis point increase | Interest income | Interest expense | Net change
+25 | 48 | (64) | (16)
+50 | 121 | (125) | (4)
+75 | 231 | (186) | 45
+100 | 609 | (247) | 362
+125 | 1,254 | (308) | 946
+Basis point decrease(1) | Interest income | Interest expense | Net change
+25 | (65) | 41 | (24)
+(1) Decreases in LIBOR beyond that presented would not result in a change to interest income or interest expense due to current LIBOR rates and a minimum base rate, or floor, that our debt investments and the PWB Credit Facility contain.
+72
+

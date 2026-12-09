@@ -1,0 +1,19 @@
+# SLRC 10-Q period 2012-09-30 filed 2012-11-01 acc 0001193125-12-446976
+Quantitative and Qualitative Disclosure about Market Risk
+We are subject to financial market risks, including changes in interest rates. During the nine months ended September 30, 2012, certain of the loans in our portfolio had floating interest rates and
+our credit facilities also incur floating rate interest. Interest rates on these loans are typically based on floating LIBOR and reset to current market rates every one to six months. A moderate change in interest rates would not have a material
+effect on our net investment income. However, we may hedge against interest rate fluctuations from time-to-time by using standard hedging instruments such as futures, options, swaps, caps and forward contracts subject to the requirements of the 1940
+Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of higher interest rates with respect to our portfolio of investments. During 2011, we purchased
+two 1.00% LIBOR caps on a total of $150 million of notional for 3 years. If during the three year contract period LIBOR exceeds 1.00%, we will receive payments from the counterparty equal to the difference between LIBOR and 1.00% on $150 million.
+The cost of the caps was approximately $2.9 million.
+The following table quantifies the potential changes in interest income
+net of interest expense should interest rates increase by 100 or 200 basis points or decrease by 25 basis points. Investment income is calculated as revenue from loans and other lending investments held at September 30, 2012. Interest expense
+is calculated separately for each of our borrowings. For our credit facilities, we use the balance and interest rate as of September 30, 2012 and adjust the interest rate based on the hypothetical changes below. The base interest rate case
+assumes the rates on our portfolio investments remain as they were on September 30, 2012. All of the hypothetical calculations are based on a model of our portfolio for the twelve months subsequent to September 30, 2012 and assume no
+change to any input other than the underlying base interest rates. Actual results could differ significantly from those estimated in the table.
+Change in Interest Rates | Estimated PercentageChange in InterestIncome Net of InterestExpense(Unaudited)
+-25 Basis Points | 0.27
+Base Interest Rate | 0.00
++100 Basis Points | (0.73 | %)
++200 Basis Points | (0.82 | %)
+

@@ -1,0 +1,14 @@
+# FULL 10-Q period 2015-03-31 filed 2015-05-11 acc 0001144204-15-029260
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. As of March 31, 2015, 8 debt investments in our portfolio bore interest at a fixed rate, and the remaining 28 debt investments were at variable rates, representing approximately $25.4 million and $90.3 million in principal debt, respectively. The variable rates are based upon LIBOR.
+To illustrate the potential impact of a change in the underlying interest rate on our net investment income, we have assumed a 1%, 2%, and 3% increase and 1%, 2%, and 3% decrease in the underlying Prime Rate or LIBOR, and no other change in our portfolio as of March 31, 2015. We have also assumed outstanding floating rate borrowings by the Company of $27.2 million. See the below table for the effect the rate changes would have on net investment income.
+LIBOR or Prime Rate Increase (Decrease) | Increase (decrease) of Net Investment Income (in millions)
+3.00% | 1.5
+2.00% | 0.9
+1.00% | 0.3
+(1.00)% | 0.2
+(2.00)% | 0.3
+(3.00)% | 0.5
+Although management believes that this analysis is indicative of our existing interest rate sensitivity at March 31, 2015, it does not adjust for changes in the credit quality, size and composition of our portfolio, and other business developments, including borrowing under a credit facility, that could affect the net increase in net assets resulting from operations. Accordingly, no assurances can be given that actual results would not differ materially from the results under this hypothetical analysis.
+We may in the future hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in our portfolio with fixed interest rates.
+

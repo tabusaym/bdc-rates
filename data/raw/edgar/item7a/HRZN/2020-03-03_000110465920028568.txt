@@ -1,0 +1,45 @@
+# HRZN 10-K period 2019-12-31 filed 2020-03-03 acc 0001104659-20-028568
+Quantitative and Qualitative
+Disclosures About Market Risk
+We are subject to
+financial market risks, including changes in interest rates. During the periods covered by our financial statements, the interest
+rates on the debt investments within our portfolio were primarily at floating rates. We expect that our debt investments in the
+future will primarily have floating interest rates. As of December 31, 2019 and 2018, 99% of the outstanding principal amount of
+our debt investments bore interest at floating rates. The initial commitments to lend to our portfolio companies are usually based
+on a floating LIBOR index.
+Based on our December
+31, 2019 consolidated statement of assets and liabilities (without adjustment for potential changes in the credit market, credit
+quality, size and composition of assets on the consolidated statement of assets and liabilities or other business developments
+that could affect net income) and the base index rates at December 31, 2019, the following table shows the annual impact on the
+change in net assets resulting from operations of changes in interest rates, which assumes no changes in our investments and borrowings:
+Change in basis points | Investment Income | Interest Expense | Change in Net Assets(1)
+(In thousands)
+Up 300 basis points | 7,607 | 517 | 7,090
+Up 200 basis points | 4,663 | 345 | 4,318
+Up 100 basis points | 1,623 | 172 | 1,451
+Down 300 basis points | (298 | (162 | (136
+Down 200 basis points | (298 | (162 | (136
+Down 100 basis points | (284 | (162 | (122
+(1) | Excludes the impact of incentive fees based on pre-incentive fee net investment income.
+82
+While our 2022
+Notes and our Asset-Backed Notes bear interest at a fixed rate, our Key Facility has a floating interest rate provision,
+subject to a floor of 0.75% per annum, based on a LIBOR index which resets monthly, and any other credit facilities into
+which we enter in the future may have floating interest rate provisions. We have used hedging instruments in the past to
+protect us against interest rate fluctuations, and we may use them in the future. Such instruments may include caps, swaps,
+futures, options and forward contracts. While hedging activities may insulate us against adverse changes in interest rates,
+they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in our
+portfolio with fixed interest rates. Engaging in commodity interest transactions such as swap transactions or futures
+contracts for the Company may cause the Investment Adviser to fall within the definition of “commodity pool
+operator” under the Commodity Exchange Act (the “CEA”) and related Commodity Futures Trading Commission
+(the “CFTC”) regulations. On January 31, 2020, the Investment Adviser claimed an exclusion from the definition of
+the term “commodity pool operator” under the CEA and the CFTC regulations in connection with its management of
+the Company and, therefore, is not subject to CFTC registration or regulation under the CEA as a commodity pool operator with
+respect to its management of the Company.
+Because we currently
+fund, and expect to continue to fund, our investments with borrowings, our net income is dependent upon the difference between
+the rate at which we borrow funds and the rate at which we invest the funds borrowed. Accordingly, there can be no assurance that
+a significant change in market interest rates will not have a material adverse effect on our net income. In periods of rising interest
+rates, our cost of funds could increase, which would reduce our net investment income.
+83
+

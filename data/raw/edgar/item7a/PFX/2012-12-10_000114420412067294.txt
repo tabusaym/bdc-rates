@@ -1,0 +1,31 @@
+# PFX 10-K period 2012-09-30 filed 2012-12-10 acc 0001144204-12-067294
+Quantitative and Qualitative Disclosures About
+Market Risk.
+We are subject to financial market risks,
+including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from
+portfolio investments and cash and cash equivalents. Our investment income will be affected by changes in various interest rates,
+including LIBOR, to the extent our debt investments include floating interest rates. In the future, we expect other loans in our
+portfolio will have floating rates. We may hedge against interest rate fluctuations by using standard hedging instruments such
+as futures, options and forward contracts subject to the requirements of the 1940 Act. For the year ended September 30, 2012, we
+did not engage in hedging activities.
+As of September 30, 2012, 45.2% of our
+income-bearing investment portfolio bore interest based on floating rates. The composition of our floating rate debt investments
+by cash interest rate floor as of September 30, 2012 and 2011 was as follows:
+September 30, 2012 | September 30, 2011
+Fair Value (thousands) | % of Floating Rate Portfolio | Fair Value (thousands) | % of Floating Rate Portfolio
+Under 1% | 25,148 | 13.9 | 10,091 | 20.2
+1% to under 2% | 128,705 | 71.3 | 32,348 | 64.9
+2% to under 3% | 26,627 | 14.8 | 7,424 | 14.9
+Total | 180,480 | 100.0 | 49,863 | 100.0
+Based on our Consolidated Statement of
+Assets and Liabilities as of September 30, 2012, the following table shows the approximate increase (decrease) in components of
+net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes in our investment
+and capital structure.
+Basis point increase (1) | Interest Income (thousands) | Interest Expense (thousands) | Net Increase (Decrease) (thousands)
+100 | 333 | 7,000 | (6,667
+200 | 1,692 | 1,400 | 292
+300 | 3,496 | 2,100 | 1,396
+400 | 5,321 | 2,800 | 2,521
+500 | 7,146 | 3,500 | 3,646
+(1) | A hypothetical decline in interest rates would not have a material impact on our financial statements.
+

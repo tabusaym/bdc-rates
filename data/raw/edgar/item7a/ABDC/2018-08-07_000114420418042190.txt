@@ -1,0 +1,21 @@
+# ABDC 10-Q period 2018-06-30 filed 2018-08-07 acc 0001144204-18-042190
+Quantitative and Qualitative
+Disclosures About Market Risk
+We are subject to financial market risks, including
+changes in interest rates. For the six months ended June 30, 2018, 21 loans in the portfolio bore interest at floating rates,
+or 72.4% of the fair value of our portfolio. For the year ended December 31, 2017, 12 of the loans in the portfolio bore
+interest at floating rates, or 54% of the fair value of our portfolio. Assuming that the Statement of Assets and Liabilities
+as of June 30, 2018, were to remain constant and no actions were taken to alter the existing interest rate sensitivity, a
+hypothetical one or two percent increase in LIBOR would have less than a 2% effect on our portfolio. Although we believe that
+this measure is indicative of our sensitivity to interest rate changes, it does not adjust for potential changes in credit
+quality, size and composition of the assets on the balance sheet and other business developments that could affect net
+increase in net assets resulting from operations, or net income. Accordingly, no assurances can be given that actual results
+would not differ materially from the potential outcome simulated by this estimate. We may hedge against interest rate
+fluctuations by using standard hedging instruments such as futures, options and forward contacts subject to the requirements
+of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our
+ability to participate in the benefits of lower interest rates with respect to our portfolio of investments. We have not
+engaged in any hedging activities to date.
+Changes in interest rates will affect our cost of funding. Our
+interest expense will be affected by changes in certain published indices such as the LIBOR rate in connection with the Credit
+Facility.
+

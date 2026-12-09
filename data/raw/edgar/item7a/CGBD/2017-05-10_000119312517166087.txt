@@ -1,0 +1,37 @@
+# CGBD 10-Q period 2017-03-31 filed 2017-05-10 acc 0001193125-17-166087
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in the valuations of our investment portfolio and interest rates.
+Valuation Risk
+Our investments
+may not have a readily available market price, and we value these investments at fair value as determined in good faith by our Board of Directors in accordance with our valuation policy. There is no single standard for determining fair value in good
+faith. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. Due to
+the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may fluctuate from period to period. Because of the inherent uncertainty of valuation, these
+estimated values may differ significantly from the values that would have been used had a ready market for the investments existed, and it is possible that the difference could be material.
+86
+Table of Contents
+Interest Rate Risk
+As of March 31, 2017, on a fair value basis, approximately 1% of our debt investments bear interest at a fixed rate and approximately 99%
+of our debt investments bear interest at a floating rate, which primarily are subject to interest rate floors. Interest rates on the investments held within our portfolio of investments are typically based on floating LIBOR, with many of these
+investments also having a LIBOR floor. Additionally, our Facilities are also subject to floating interest rates and are currently paid based on floating LIBOR rates.
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. There can be no
+assurance that a significant change in market interest rates will not have a material adverse effect on our income in the future.
+The
+following table estimates the potential changes in net cash flow generated from interest income, should interest rates increase or decrease by 100, 200 or 300 basis points. Interest income is calculated as revenue from interest generated from our
+settled portfolio of investments held as of March 31, 2017 and December 31, 2016, excluding structured finance obligations and Credit Fund. These hypothetical calculations are based on a model of the settled investments in our portfolio,
+excluding structured finance obligations and Credit Fund, held as of March 31, 2017 and December 31, 2016, and are only adjusted for assumed changes in the underlying base interest rates and the impact of that change on interest income.
+Interest expense is calculated based on outstanding secured borrowings and 2015-1 Notes as of March 31, 2017 and December 31, 2016 and based on the terms of our Facilities and 2015-1 Notes. Interest expense on our Facilities and 2015-1 Notes is calculated using the interest rate as of March 31, 2017 and December 31, 2016, adjusted for the
+hypothetical changes in rates, as shown below. We intend to continue to finance a portion of our investments with borrowings and the interest rates paid on our borrowings may impact significantly our net interest income.
+We regularly measure exposure to interest rate risk. We assess interest rate risk and manage interest rate exposure on an ongoing basis by
+comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+Based on our Consolidated Statements of Assets and Liabilities as of March 31, 2017 and December 31, 2016, the following table shows
+the annual impact on net investment income of base rate changes in interest rates for our settled investments (considering interest rate floors for variable rate instruments), excluding structured finance obligations and Credit Fund, and outstanding
+secured borrowings and 2015-1 Notes assuming no changes in our investment and borrowing structure:
+As of March 31, 2017 | As of December 31, 2016
+Basis Point Change | InterestIncome | InterestExpense | NetInvestmentIncome | InterestIncome | InterestExpense | NetInvestmentIncome
+Up 300 basis points | 39,057 | (19,098 | 19,959 | 40,324 | (20,037 | 20,287
+Up 200 basis points | 26,484 | (12,732 | 13,752 | 26,848 | (13,358 | 13,490
+Up 100 basis points | 13,910 | (6,366 | 7,544 | 13,372 | (6,679 | 6,693
+Down 100 basis points | (1,495 | 6,333 | 4,838 | (132 | 6,282 | 6,150
+Down 200 basis points | (1,495 | 7,002 | 5,507 | (132 | 6,282 | 6,150
+Down 300 basis points | (1,495 | 7,002 | 5,507 | (132 | 6,282 | 6,150
+

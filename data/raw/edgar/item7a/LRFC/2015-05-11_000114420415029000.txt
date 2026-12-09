@@ -1,0 +1,21 @@
+# LRFC 10-Q period 2015-03-31 filed 2015-05-11 acc 0001144204-15-029000
+Quantitative and Qualitative Disclosures about Market Risk
+We
+are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost
+of funding and our interest income from portfolio investments and cash and cash equivalents. We may hedge against interest rate
+fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements
+of the 1940 Act. For the three months ended March 31, 2015, we did not engage in hedging activities.
+As
+of March 31, 2015, the Company held 10 securities at a cost of $96.9 million and a fair value of $96.7 million, bearing a variable
+rate of interest. The Company’s variable rate investments represent approximately 23.3% of the fair market value of total
+interest earning investments. All variable rate securities are London Interbank Offered Rate (“LIBOR”) based and are
+subject to interest rate floors. As of March 31, 2015, all variable rate securities were yielding interest at a rate equal to
+the established interest rate floor. As of March 31, 2015, the Company had $15.0 million outstanding on its revolving credit facility
+bearing interest at LIBOR + 3.0%. As of March 31, 2015, all of our other interest paying liabilities, consisting of $192.2 million
+in SBA-guaranteed debentures and $113.4 million in notes payable, were bearing interest at a fixed rate.
+Interest
+rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Because we fund
+a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which
+we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest
+rates will not have a material adverse effect on our net investment income.
+

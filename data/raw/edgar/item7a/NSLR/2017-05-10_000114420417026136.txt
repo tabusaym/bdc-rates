@@ -1,0 +1,9 @@
+# NSLR 10-Q period 2017-03-31 filed 2017-05-10 acc 0001144204-17-026136
+Quantitative and Qualitative Disclosures about Market Risk
+Market Risk
+Our equity investments are primarily in growth companies that in many cases have short operating histories and are generally illiquid. In addition to the risk that these companies may fail to achieve their objectives, the price we may receive for these companies in private transactions may be significantly impacted by periods of disruption and instability in the capital markets, such as the recent market volatility in China, geopolitical unrest in the Middle East and as a result of the referendum vote relating to the United Kingdom’s exit from the European Union While these periods of disruption generally have little
+actual impact on the operating results of our equity investments, these events may significantly impact the prices that market participants will pay for our equity investments in private transactions. This may have a significant impact on the valuation of our equity investments.
+Interest Rate Risk
+We are subject to financial market risks, which could include, to the extent we utilize leverage with variable rate structures, changes in interest rates. As we invest primarily in equity rather than debt instruments, we would not expect fluctuations in interest rates to directly impact the return on our portfolio investments, although any significant change in market interest rates could potentially have an indirect effect on the business, financial condition and results of operations of the portfolio companies in which we invest.
+As of March 31, 2017, all of our debt investments bore a fixed rate of interest. The Convertible Senior Notes bear a fixed rate of interest.
+

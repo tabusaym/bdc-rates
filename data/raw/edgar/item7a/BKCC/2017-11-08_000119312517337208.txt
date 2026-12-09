@@ -1,0 +1,24 @@
+# BKCC 10-Q period 2017-09-30 filed 2017-11-08 acc 0001193125-17-337208
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including
+changes in interest rates. At September 30, 2017, 74% of our debt investments bore interest based on floating rates, such as LIBOR, the Federal Funds Rate or the Prime Rate. The interest rates on such investments generally reset by reference to
+the current market index after one to six months. Of those floating rate debt investments, 96% contained an interest rate floor. Floating rate investments subject to a floor generally reset by reference to the current market index after one to six
+months only if the index exceeds the floor. Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Since we fund a portion of our investments with borrowings, our net investment
+income is affected by the difference between the rate at which we invest and the rate at which we borrow. The Company’s Credit Facility bears interest at variable rates with no interest rate floors, while our Convertible Notes and 2022
+Convertible Notes bear interest at fixed rates. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+65
+Table of Contents
+The following table shows the approximate annual impact on net investment income of base rate
+changes in interest rates (considering interest rate floors for variable rate instruments) to our debt portfolio and outstanding borrowings as of September 30, 2017, assuming no changes to our investment and borrowing structure:
+NetInvestmentIncome(1) | NetInvestmentIncomePer Share(1)
+Basis Point Change ($’s in millions, except per share data)
+Up 400 basis points | 16.7 | 0.23
+Up 300 basis points | 12.5 | 0.17
+Up 200 basis points | 8.3 | 0.11
+Up 100 basis points | 4.2 | 0.06
+Down 100 basis points | (1.0 | (0.01
+(1) | Excludes the impact of incentive management fees based on income
+While hedging activities may
+help to insulate us against adverse changes in interest rates, they also may limit our ability to participate in the benefits of lower interest rates with respect to our portfolio of investments. There can be no assurance that we will be able to
+effectively hedge our interest rate risk. During the nine months ended September 30, 2017 and 2016, we did not engage in any interest rate hedging activity.
+

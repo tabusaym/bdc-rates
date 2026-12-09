@@ -1,0 +1,39 @@
+# WHF 10-Q period 2014-03-31 filed 2014-05-12 acc 0001144204-14-029523
+Quantitative and Qualitative Disclosures About
+Market Risk
+We are subject to financial market
+risks, including changes in interest rates. During the period covered by our financial statements, many of the loans in our
+portfolio had floating interest rates, and we expect that many of our loans to portfolio companies in the future will also
+have floating interest rates. These loans are usually based on a floating rate based on LIBOR that resets quarterly to the
+applicable LIBOR. Interest rate fluctuations may have a substantial negative impact on our investments, the value of our
+common stock and our rate of return on invested capital. Since we plan to use debt to finance investments, our net investment
+income will depend, in part, upon the difference between the rate at which we borrow funds and the rate at which we invest
+those funds. As a result, we can offer no assurance that a significant change in market interest rates will not have a
+material adverse effect on our net investment income.
+Assuming that the consolidated
+statement of financial condition as of March 31, 2014 were to remain constant and that we took no actions to alter our
+existing interest rate sensitivity, the following table shows the annualized impact of hypothetical base rate changes in
+interest rates.
+Basis point increase | Increase in Interest Income | Increase in Interest Expense | Net Increase (Decrease)
+100 | 311 | 550 | (239
+200 | 2,442 | 1,100 | 1,342
+300 | 5,019 | 1,650 | 3,369
+400 | 7,595 | 2,200 | 5,395
+500 | 10,172 | 2,750 | 7,422
+As
+of March 31, 2014, all of the floating rate investments in our portfolio had an interest rate floor. Variable-rate investments
+subject to a floor generally reset periodically to the applicable floor and, in the case of investments in our portfolio, quarterly
+to a floor based on LIBOR, only if the floor exceeds the index. Under these loans, we do not benefit from increases in interest
+rates until such rates exceed the floor and thereafter benefit from market rates above any such floor.
+Although management believes that this
+analysis is indicative of our existing sensitivity to interest rate changes, it does not adjust for changes in the credit markets,
+the size, credit quality or composition of the assets in our portfolio and other business developments, including borrowing, that
+could affect net increase in net assets resulting from operations or net income. It also does not adjust for the effect of the
+time-lag between a change in the relevant interest rate index and the rate adjustment under the applicable loan. Accordingly, we
+can offer no assurances that actual results would not differ materially from the statement above.
+We may in the future hedge against interest
+rate fluctuations by using standard hedging instruments such as futures, options and forward contracts to the extent permitted
+under the 1940 Act and applicable commodities laws. While hedging activities may insulate us against adverse changes in interest
+rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in
+our portfolio with fixed interest rates.
+

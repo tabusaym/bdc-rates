@@ -1,0 +1,31 @@
+# TSLX 10-K period 2012-12-31 filed 2013-03-15 acc 0001193125-13-109751
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT
+MARKET RISK
+We are subject to financial market risks, including valuation risk and interest rate risk. We currently do not
+hedge our exposure to these risks.
+Valuation Risk
+We have invested, and plan to continue to invest, primarily in illiquid debt and equity securities of private companies. Most of our investments will not have a readily available market price, and we will
+value these investments at fair value as determined in good faith by our Board in accordance with our valuation policy. There is no single standard for determining fair value in good faith. As a result, determining fair value requires that judgment
+be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. If we were required to liquidate a portfolio investment in a forced or
+liquidation sale, we may realize amounts that are different from the amounts presented and such differences could be material. See Note 2 to our consolidated financial statements for the year ended December 31, 2012 included in this annual
+report on Form 10-K, for more details on estimates and judgments made by us in connection with the valuation of our investments.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. In the future, we
+may fund a portion of our investments with borrowings, and at such time, our net investment income will be affected by the difference between the rate at which we invest and the rate at which we borrow. Accordingly, there can be no assurance that a
+significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of
+December 31, 2012, the majority of the investments at fair value in our portfolio were at variable rates. Our credit facilities also bear interest at floating rates.
+We regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate-sensitive assets to our
+interest rate-sensitive liabilities. Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+Based on our balance sheet at December 31, 2012, the following table shows the impact on net income for the year ended
+December 31, 2012, of base rate changes in interest rates (considering interest rate floors and ceilings for variable rate instruments) assuming no changes in our investment and borrowing structure:
+($ in millions) Basis Point Change | Increase(Decrease) toInterestIncome | Increase(Decrease) toInterestExpense | Increase(Decrease) toNetIncome
+Up 300 basis points | 11.9 | 3.5 | 8.4
+Up 200 basis points | 7.9 | 2.3 | 5.6
+Up 100 basis points | 4.0 | 1.2 | 2.8
+Down 100 basis points | (0.7 | (0.5 | (0.2
+Down 200 basis points | (0.8 | (0.5 | (0.3
+Down 300 basis points | (0.9 | (0.5 | (0.4
+55
+Table of Contents
+

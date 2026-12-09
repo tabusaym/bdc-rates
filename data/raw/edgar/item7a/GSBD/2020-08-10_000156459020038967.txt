@@ -1,0 +1,23 @@
+# GSBD 10-Q period 2020-06-30 filed 2020-08-10 acc 0001564590-20-038967
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, most significantly changes in interest rates. Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Because we expect to fund a portion of our investments with borrowings, our net investment income is expected to be affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, we can offer no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+Uncertainty with respect to the economic effects of the COVID-19 outbreak has introduced significant volatility in the financial markets, and the effect of the volatility could materially impact our market risks, including those listed below.
+As of June 30, 2020 and December 31, 2019, on a fair value basis, approximately 1.3% and 0.6% of our performing debt investments bore interest at a fixed rate (including income producing preferred stock investments), and approximately 98.7% and 99.4% of our performing debt investments bore interest at a floating rate. Our borrowings under our Revolving Credit Facility bear interest at a floating rate and our Convertible Notes and our 2025 Notes bear interest at a fixed rate.
+We regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities.
+Based on our June 30, 2020 balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+As of June 30, 2020 Basis Point Change | Interest Income | Interest Expense | Net Income
+(in millions)
+Up 300 basis points | 24.91 | (11.23 | 13.68
+Up 200 basis points | 14.10 | (7.49 | 6.61
+Up 100 basis points | 3.34 | (3.74 | (0.40
+Up 75 basis points | 0.90 | (2.81 | (1.91
+Up 50 basis points | 0.34 | (1.87 | (1.53
+Up 25 basis points | 0.17 | (0.94 | (0.77
+Down 25 basis points | (0.13 | 0.61 | 0.48
+Down 50 basis points | (0.14 | 0.61 | 0.47
+Down 75 basis points | (0.14 | 0.61 | 0.47
+Down 100 basis points | (0.14 | 0.61 | 0.47
+Down 200 basis points | (0.14 | 0.61 | 0.47
+Down 300 basis points | (0.14 | 0.61 | 0.47
+We may, in the future, hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the Investment Company Act, applicable CFTC regulations and in a manner consistent with SEC guidance. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in benefits of lower interest rates with respect to our portfolio of investments with fixed interest rates.
+

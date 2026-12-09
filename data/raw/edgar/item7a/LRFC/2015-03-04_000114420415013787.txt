@@ -1,0 +1,20 @@
+# LRFC 10-K period 2014-12-31 filed 2015-03-04 acc 0001144204-15-013787
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments and cash and cash equivalents. Our investment income will generally not be affected by changes in various interest rates, including LIBOR, as assets and liabilities are fixed as of December 31, 2014. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act. For the year ended December 31, 2014, we did not engage in
+hedging activities.
+As of December 31, 2014, the Company held 9 securities at a cost of $77.9 million, bearing a variable rate of interest. The Company’s variable rate investments represent approximately 21.0% of the fair market value of total interest earning investments. All variable rate securities are London Interbank Offered Rate (“LIBOR”) based and are subject to interest rate floors. As of December 31, 2014, all variable rate securities were yielding interest at a rate equal to the established interest rate floor. As of December 31, 2014, all of our interest paying liabilities, consisting of $192.2 million in SBA-guaranteed
+debentures and $113.4 million in notes payable, were bearing interest at a fixed rate. While our credit facility bears a variable rate of interest based on LIBOR, no amount was outstanding during the year ended December 31, 2014.
+81
+TABLE OF CONTENTS
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+Based on our December 31, 2014 balance sheet, the following table shows the annual impact on net income (excluding the potential related incentive fee impact) of base rate changes in interest rates (considering interest rate floors for variable rate securities) assuming no changes in our investment and borrowing structure (dollars in thousands):
+Basis Point Change | Interest Income | Interest Expense | Net Income
+Up 300 basis points | 1,770 | — | 1,770
+Up 200 basis points | 962 | — | 962
+Up 100 basis points | 154 | — | 154
+Down 100 basis points | — | — | —
+Down 200 basis points | — | — | —
+Down 300 basis points | — | — | —
+82
+TABLE OF CONTENTS
+

@@ -1,0 +1,32 @@
+# MRCC 10-Q period 2014-06-30 filed 2014-08-11 acc 0001144204-14-048225
+QUANTITATIVE AND QUALITATIVE DISCLOSURES
+ABOUT MARKET RISK
+We are subject to financial market risks,
+including changes in interest rates. All of the loans in our portfolio have floating interest rates, and we expect that our loans
+in the future may also have floating interest rates. These loans are usually based on a floating LIBOR and typically have interest
+rate re-set provisions that adjust applicable interest rates under such loans to current market rates on a monthly or quarterly
+basis. The majority of the loans in our current portfolio have interest rate floors which have effectively converted the loans
+to fixed rate loans in the current interest rate environment. In addition, our revolving credit facility has a floating interest
+rate provision and we expect that other credit facilities into which we enter in the future may have floating interest rate provisions.
+Assuming that the consolidated statement
+of assets and liabilities as of June 30, 2014 was to remain constant and that we took no actions to alter our existing interest
+rate sensitivity, the following table shows the annualized impact of hypothetical base rate changes in interest rates.
+Change in | Increase (decrease) in | Increase (decrease) in | Net increase (decrease) in
+Interest Rates | interest income | interest expense | net investment income
+(in thousands)
+Down 25 basis points | — | (174.4 | 174.4
+Up 100 basis points | 302.6 | 996.7 | (694.1
+Up 200 basis points | 2,329.6 | 2,014.0 | 315.6
+Up 300 basis points | 4,703.2 | 3,035.5 | 1,667.7
+Although we believe that this analysis
+is indicative of our existing sensitivity to interest rate changes, it does not adjust for changes in the credit market, credit
+quality, the size and composition of the assets in our portfolio and other business developments, including borrowing under the
+revolving credit facility or other borrowings that could affect net increase in net assets resulting from operations, or net income.
+Accordingly, we can offer no assurances that actual results would not differ materially from the analysis above.
+We may in the future hedge against interest
+rate fluctuations by using standard hedging instruments such as futures, options and forward contracts to the extent permitted
+under the 1940 Act and applicable commodities laws. While hedging activities may insulate us against adverse changes in interest
+rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in
+our portfolio with fixed interest rates or interest rate floors.
+36
+

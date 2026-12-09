@@ -1,0 +1,41 @@
+# GAIN 10-K period 2016-03-31 filed 2016-05-17 acc 0001193125-16-593211
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market changes
+that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the general economy;
+overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The primary risk we believe
+we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment income is dependent upon the difference between the rate at which we borrow funds, such as under our Credit Facility, and the rate at which we
+invest those funds. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We use a combination of debt and equity capital to finance our
+investing activities. We may use interest rate risk management techniques to limit our exposure to interest rate fluctuations. Such techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act.
+We target to have approximately 10% of the loans in our portfolio at fixed rates, with approximately 90% at variable rates or variables rates with a floor
+mechanism. Currently, all of our variable-rate loans have rates associated with the current 30-day LIBOR rate. As of March 31, 2016, our portfolio consisted of the following breakdown based on total principal balance of all outstanding debt
+investments:
+85.9% | Variable rates with a floor
+14.1 | Fixed rates
+100.0% | Total
+Advances under our Credit Facility generally bear interest at 30-day LIBOR, plus 3.25% per annum, and our Credit Facility
+includes an unused fee of 0.50% on undrawn amounts. Once the revolving period ends, the interest rate margin increases to 3.75% for the period from June 26, 2017 to June 26, 2018, and further increases to 4.25% through maturity.
+Pursuant to the terms of our Credit Facility, in July 2013, we entered into an interest rate cap agreement, effective October 2013 for a notional amount of
+$45.0 million. The interest rate cap agreement expired in April 2016. We incurred a premium fee of $75 in conjunction with this agreement. Prior to its expiration in April 2016, the interest rate cap agreement effectively limited the interest rate
+on a portion of the borrowings pursuant to the terms of our Credit Facility, which mitigated our exposure to increases in interest rates on borrowings on our Credit Facility, which are at variable rates. As of March 31, 2016, the fair value of
+the interest rate cap agreement was $0.
+Prior to expiration in April 2016, the interest rate cap agreement entitled us to receive payments, if any, equal
+to the amount by which interest payments on the notional amount at the 30-day LIBOR exceed the payments on the notional amount at 6.0%.
+To illustrate the
+potential impact of changes in interest rates, we have performed the following hypothetical analysis, which assumes that our balance sheet and interest rates remain constant as of March 31, 2016 and no further actions are taken to alter our
+existing interest rate sensitivity.
+Basis Point Change (A) | Increase inInterestIncome | Increase(Decrease)in InterestExpense | Net (Decrease)Increase in NetAssets Resultingfrom Operations
+Up 300 basis points | 4,439 | 2,850 | 1,559
+Up 200 basis points | 1,721 | 1,900 | (179
+Up 100 basis points | 242 | 950 | (708
+Down 44 basis points | (7 | (413 | 407
+(A) | As of March 31, 2016, our effective average LIBOR was 0.44%, therefore the largest decrease in basis points that could occur was 44 basis points.
+Although management believes that this analysis is indicative of our existing interest rate sensitivity, it does not adjust for potential changes in credit
+quality, size and composition of our loan portfolio on the balance sheet and other business developments that could affect net increase (decrease) in net assets resulting from operations. Accordingly, actual results could differ significantly from
+those in the hypothetical analysis in the table above.
+We may also experience risk associated with investing in securities of companies with foreign
+operations. Some of our portfolio companies have operations located outside the U.S. These risks include, but are not limited to, fluctuations in foreign currency exchange rates, imposition of foreign taxes, changes in exportation regulations and
+political and social instability.
+64
+Table of Contents
+

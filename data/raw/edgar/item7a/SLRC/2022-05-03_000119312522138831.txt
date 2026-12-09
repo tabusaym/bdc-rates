@@ -1,0 +1,23 @@
+# SLRC 10-Q period 2022-03-31 filed 2022-05-03 acc 0001193125-22-138831
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. In addition, U.S. and global capital markets and credit markets
+have experienced a higher level of stress due to the global COVID-19 pandemic, which has resulted in an increase in the level of volatility across such markets and a general decline in value of the securities
+that we hold. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a
+significant change in market interest rates will not have a material adverse effect on our net investment income. In connection with the COVID-19 pandemic, the U.S. Federal Reserve and other central banks have
+reduced certain interest rates and LIBOR has decreased. In a prolonged low interest rate environment, including a reduction of LIBOR to zero, the difference between the total interest income earned on interest earning assets and the total interest
+expense incurred on interest bearing liabilities may be compressed, reducing our net interest income and potentially adversely affecting our operating results. Conversely, in a rising interest rate environment, such difference could potentially
+increase thereby increasing our net investment income. During the three months ended March 31, 2022, certain investments in our comprehensive investment portfolio had floating interest rates. These floating rate investments were primarily based
+on floating LIBOR and typically have durations of one to three months after which they reset to current market interest rates. Additionally, some of these investments have LIBOR floors. The Company also has revolving credit facilities that are
+generally based on floating LIBOR. Assuming no changes to our balance sheet as of March 31, 2022 and no new defaults by portfolio companies, a hypothetical one percent decrease in LIBOR on our comprehensive floating rate assets and liabilities
+would increase our net investment income by seven cents per average share over the next twelve months. Assuming no changes to our balance sheet as of March 31, 2022 and no new defaults by portfolio companies, a hypothetical one percent increase
+in LIBOR on our comprehensive floating rate assets and liabilities would increase our net investment income by approximately four cents per average share over the next twelve months. However, we may hedge against interest rate fluctuations from time-to-time by using standard hedging instruments such as futures, options, swaps and forward contracts subject to the requirements of the 1940 Act. While hedging activities
+may insulate us against adverse changes in interest rates, they may also limit our ability to participate in any benefits of certain changes in interest rates with respect to our portfolio of investments. At March 31, 2022, we have no interest
+rate hedging instruments outstanding on our balance sheet.
+Increase (Decrease) in LIBOR | (1.00 | %) | 1.00
+Increase in Net Investment Income Per Share Per Year | 0.07 | 0.04
+51
+Table of Contents
+We may also have exposure to foreign currencies through various investments. These
+investments are converted into U.S. dollars at the balance sheet date, exposing us to movements in foreign exchange rates. In order to reduce our exposure to fluctuations in foreign exchange rates, we may borrow from
+time-to-time in such currencies under our multi-currency revolving credit facility or enter into forward currency or similar contracts.
+

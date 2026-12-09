@@ -1,0 +1,31 @@
+# ARCC 10-Q period 2017-09-30 filed 2017-11-02 acc 0001287750-17-000017
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of September 30, 2017, 82% of the investments at fair value in our portfolio bore interest at variable rates, 8% bore interest at fixed rates, 9% were non-interest earning and 1% were on non-accrual status. Additionally, for the variable rate investments, 93% of these investments contained interest rate floors (representing 76% of total investments at fair value). Also, as of September 30, 2017, all the loans made through the SDLP contained interest rate floors. The Facilities all bear interest at variable rates with no interest rate floors, while the SBA Debentures, the Unsecured Notes and the Convertible Unsecured Notes bear interest at fixed rates.
+We regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+While hedging activities may mitigate our exposure to adverse fluctuations in interest rates, certain hedging transactions that we may enter into in the future, such as interest rate swap agreements, may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio investments. In addition, there can be no assurance that we will be able to effectively hedge our interest rate risk.
+Based on our September 30, 2017, balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+(in millions)Basis Point Change | InterestIncome | InterestExpense | NetIncome(1)
+Up 300 basis points | 280 | 25 | 255
+Up 200 basis points | 186 | 17 | 169
+Up 100 basis points | 92 | 8 | 84
+Down 100 basis points | (18 | (8 | (10
+Down 200 basis points | (14 | (10 | (4
+Down 300 basis points | (14 | (10 | (4
+________________________________________
+(1) | Excludes the impact of income based fees. See Note 3 to our consolidated financial statements for the three and nine months ended September 30, 2017 for more information on the income based fees.
+The above sensitivity analysis does not include our CLO equity investments. CLO equity investments are levered structures that are collateralized primarily with first lien floating rate loans that may have LIBOR floors and are levered primarily with floating rate debt that does not have a LIBOR floor. The residual cash flows available to the equity holders of the CLOs will decline as interest rates increase until interest rates surpass the LIBOR floors on the floating rate loans. However, the revenue recognized on our CLO equity investments is calculated using the effective interest method which incorporates a forward LIBOR curve in the projected cash flows. Any change to interest rates that is not in-line with the forward LIBOR curve used in the projections, in either the timing or magnitude of the change, will cause actual distributions to differ from the current projections and will impact the related revenue recognized from these investments.
+137
+Based on our December 31, 2016, balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+(in millions)Basis Point Change | InterestIncome | InterestExpense | NetIncome(1)
+Up 300 basis points | 205 | 25 | 180
+Up 200 basis points | 136 | 17 | 119
+Up 100 basis points | 67 | 9 | 58
+Down 100 basis points | 9 | (6 | 15
+Down 200 basis points | 8 | (6 | 14
+Down 300 basis points | 8 | (6 | 14
+_______________________________________________________________________________
+(1) | Excludes the impact of income based fees. See Note 3 to our consolidated financial statements for the three and nine months ended September 30, 2017 for more information on the income based fees.
+

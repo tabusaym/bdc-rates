@@ -1,0 +1,19 @@
+# GAIN 10-Q period 2019-09-30 filed 2019-11-04 acc 0001193125-19-283342
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other
+market changes that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the
+general economy; overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The primary
+risk we believe we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment income is dependent upon the difference between the rates at which we borrow funds, such as under the Credit Facility (which is
+variable) and our mandatorily redeemable preferred stock (which are fixed), and the rates at which we invest those funds. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse
+effect on our net investment income. We use a combination of debt and equity capital to finance our investing activities. We may use interest rate risk management techniques to limit our exposure to interest rate fluctuations. Such techniques may
+include various interest rate hedging activities to the extent permitted by the 1940 Act.
+We target to have approximately 10% of the loans in our
+portfolio at fixed rates, with approximately 90% at variable rates or variables rates with a floor mechanism. As of September 30, 2019 and March 31, 2019, all of our variable-rate loans have rates associated with the current 30-day LIBOR rate and our total debt investment portfolio consisted of the following breakdown based on the principal balance:
+Rates: | September 30, 2019 | March 31, 2019
+Variable rates with a floor | 97.4 | 97.4
+Fixed rates | 2.6 | 2.6
+Total | 100.0 | 100
+There have been no material changes in the quantitative and qualitative market risk disclosures during the six months ended
+September 30, 2019 from that disclosed in our Annual Report.
+

@@ -1,0 +1,15 @@
+# KBDC 10-K period 2020-12-31 filed 2021-02-26 acc 0001193125-21-059867
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Valuation Risk. The majority of our portfolio investments take the form of securities for which no market quotations are readily available. The
+fair value of securities and other investments that are not publicly traded may not be readily determinable, and we value these securities at fair value as determined in good faith by our Board of Directors, including to reflect significant events
+affecting the value of our securities. Most of our investments are classified as Level 3 under ASC Topic 820 which means that our portfolio valuations are based on unobservable inputs and our own assumptions about how market participants would
+price the asset or liability in question. Inputs into the determination of fair value of our portfolio investments require significant management judgment or estimation. Because such valuations are inherently uncertain, they may fluctuate over short
+periods of time and may be based on estimates. The determination of fair value may differ materially from the values that would have been used if a liquid trading market for these instruments existed. Our net asset value (“NAV”) could be
+adversely affected if the determinations regarding the fair value of our investments were materially higher than the values that we ultimately realize upon the disposal of such investments.
+Interest Rate Risk. We will be subject to financial market risks, including changes in interest rates. As a result, there can be no assurance that a
+significant change in market interest rates will not have a material adverse effect on our net investment income. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts
+subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in benefits of lower interest rates with respect to our portfolio of
+investments with fixed interest rates.
+78
+Table of Contents
+

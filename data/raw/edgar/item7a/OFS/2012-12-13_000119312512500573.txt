@@ -1,0 +1,7 @@
+# OFS 10-Q period 2012-09-30 filed 2012-12-13 acc 0001193125-12-500573
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates affect both our cost of funding
+and the valuation of our investment portfolio. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks and limits by means of reliable
+administrative and information systems and other policies and programs. Our investment portfolio and investment income may be affected by changes in various interest rates, including LIBOR and prime rates.
+As of September 30, 2012, all of our outstanding loan portfolio bore interest at floating rates.
+

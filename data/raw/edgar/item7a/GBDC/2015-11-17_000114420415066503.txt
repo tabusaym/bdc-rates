@@ -1,0 +1,19 @@
+# GBDC 10-K period 2015-09-30 filed 2015-11-17 acc 0001144204-15-066503
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Many of the loans in our portfolio have floating interest rates, and we expect that our loans in the future may also have floating interest rates. These loans are usually based on a floating LIBOR and typically have interest rate reset provisions that adjust applicable interest rates under such loans to current market rates on a quarterly basis. The loans that are subject to the floating LIBOR rates are also subject to a minimum base rate, or floor, that we charge on our loans if the current market rates are below the respective floors. As of
+September 30, 2015 and 2014, the weighted average LIBOR floor on the loans subject to floating interest rates was 1.08% and 1.15%, respectively. In addition, the Class A and B 2010 Notes issued as a part of the 2010 Debt Securitization; the Class A-1, A-2 and B 2014 Notes issued as part of the 2014 Debt Securitization, the Credit Facility and the Revolver have floating interest rate provisions based on LIBOR. As of September 30, 2015 and 2014, the weighted average LIBOR floor on the secured borrowings, which reset quarterly, was 1.00% and 1.00%, respectively. We expect that other credit facilities into which we enter in the future may have floating interest rate provisions.
+85
+TABLE OF CONTENTS
+Assuming that the consolidated statement of financial condition as of September 30, 2015 were to remain constant and that we took no actions to alter interest rate sensitivity as of such date, the following table shows the annualized impact of hypothetical base rate changes in interest rates.
+Change in interest rates | Increase (decrease) in interest income | Increase (decrease) in interest expense | Net increase (decrease) in investment income
+(in thousands)
+Down 25 basis points | (191 | (1,471 | 1,280
+Up 50 basis points | 383 | 2,941 | (2,558
+Up 100 basis points | 4,479 | 5,884 | (1,405
+Up 150 basis points | 11,576 | 8,827 | 2,749
+Up 200 basis points | 18,726 | 11,770 | 6,956
+Although we believe that this analysis is indicative of our sensitivity to interest rate changes as of September 30, 2015, it does not adjust for changes in the credit market, credit quality, the size and composition of the assets in our portfolio and other business developments, including borrowing under the Debt Securitizations, the Credit Facility or other borrowings, that could affect net increase in net assets resulting from operations, or net income. Accordingly, we can offer no assurances that actual results would not differ materially from the analysis above.
+We may in the future hedge against interest rate fluctuations by using standard hedging instruments such as interest rate swaps, futures, options and forward contracts to the limited extent permitted under the 1940 Act and applicable commodities laws. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in our portfolio with fixed interest rates.
+86
+TABLE OF CONTENTS
+

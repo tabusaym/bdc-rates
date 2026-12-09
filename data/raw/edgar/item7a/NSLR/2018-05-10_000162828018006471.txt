@@ -1,0 +1,19 @@
+# NSLR 10-Q period 2018-03-31 filed 2018-05-10 acc 0001628280-18-006471
+Quantitative and Qualitative Disclosures about Market Risk
+Market Risk
+Our equity investments are primarily in growth companies that in many cases have short operating histories and are generally illiquid. In addition to the risk that these companies may fail to achieve their objectives, the price we may receive for these companies in private transactions may be significantly impacted by periods of disruption and instability in the capital markets. While these periods of disruption generally have little actual impact on the operating results of our equity investments, these events may significantly impact the prices that market participants will pay for our equity investments in private transactions. This may have a significant impact on the valuation of our equity investments.
+Interest Rate Risk
+We are subject to financial market risks, which could include, to the extent we utilize leverage with variable rate structures, changes in interest rates. As we invest primarily in equity rather than debt instruments, we would not expect fluctuations in interest rates to directly impact the return on our portfolio investments, although any significant change in market interest rates could potentially have an adverse effect on the business, financial condition and results of operations of the portfolio companies in which we invest.
+As of March 31, 2018, all of our debt investments and outstanding borrowings bore a fixed rate of interest. The Credit Facility, however, is indexed to the prime rate. We do not expect a significant impact on our net investment income or loss due to changes in the prime rate; however, the table below indicates the impact on our net investment income or loss should the prime rate change. Based on our March 31, 2018 Condensed Consolidated Statement of Assets and Liabilities, the following table shows the various, incremental impact of changes in interest rates on our net income or loss related to the Credit Facility for the three months ended March 31, 2018, assuming no changes in our investment income and borrowing structure. Although we believe that this measure is indicative of our sensitivity to the below-referenced interest rate changes, it does not reflect potential changes in credit quality, size and composition of the assets on our statement of assets and liabilities and other BDCs that could affect net increase or decrease in net assets resulting from operations, or net income or loss.
+Basis Point Change(1) | InterestIncome | InterestExpense | NetIncome/(Loss)
+Up 300 Basis points | — | 90,000 | (90,000
+Up 200 Basis points | — | 60,000 | (60,000
+Up 100 Basis points | — | 30,000 | (30,000
+Down 100 Basis points | — | (30,000 | 30,000
+Down 200 Basis points | — | (60,000 | 60,000
+Down 300 Basis points | — | (90,000 | 90,000
+_______________________
+(1) | Assumes we have borrowed $12.0 million under the Credit Facility for the three months ended March 31, 2018. Our actual borrowings under the Credit Facility will vary based on our needs throughout the year. For the year ended December 31, 2017, our actual average borrowings under the Credit Facility were $460,274.
+60
+TABLE OF CONTENTS
+

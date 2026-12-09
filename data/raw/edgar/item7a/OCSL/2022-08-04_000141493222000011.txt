@@ -1,0 +1,54 @@
+# OCSL 10-Q period 2022-06-30 filed 2022-08-04 acc 0001414932-22-000011
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in the valuations of our investment portfolio and interest rates.
+Valuation Risk
+Our investments may not have a readily available market price, and we value these investments at fair value as determined in good faith by our Board of Directors, with the assistance of the Audit Committee and Oaktree. There is no single standard for determining fair value in good faith and valuation methodologies involve a significant degree of management judgment. In addition, our valuation methodology utilizes discount rates in part in valuing our investments, and changes in those discount rates may have an impact on the valuation of our investments. Accordingly, valuations by us do not necessarily represent the amounts which may eventually be realized from sales or other dispositions of investments. Estimated fair values may differ from the values that would have been used had a ready market for the investment existed, and the differences could be material to the financial statements.
+Interest Rate Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments, cash and cash equivalents and idle fund investments. Our risk management procedures are designed to identify and analyze our risk, to set appropriate policies and to continually monitor these risks. Our investment income will be affected by changes in various interest rates, including LIBOR, SOFR, SONIA and prime rates, to the extent our debt investments include floating interest rates.
+As of June 30, 2022, 87.8% of our debt investment portfolio (at fair value) and 87.6% of our debt investment portfolio (at cost) bore interest at floating rates. As of September 30, 2021, 91.5% of our debt investment portfolio (at fair value) and 91.8% of our debt investment portfolio (at cost) bore interest at floating rates. The composition of our floating rate debt investments by interest rate floor as of June 30, 2022 and September 30, 2021, was as follows:
+June 30, 2022 | September 30, 2021
+($ in thousands) | Fair Value | % of Floating Rate Portfolio | Fair Value | % of Floating Rate Portfolio
+0% | 256,910 | 11.9 | 322,222 | 14.6
+>0% and <1% | 362,178 | 17.0 | 283,065 | 12.8
+1% | 1,452,203 | 68.0 | 1,507,977 | 68.4
+>1% | 65,328 | 3.1 | 92,384 | 4.2
+Total Floating Rate Investments | 2,136,619 | 100.0 | 2,205,648 | 100.0
+Based on our Consolidated Statement of Assets and Liabilities as of June 30, 2022, the following table shows the approximate annualized net increase (decrease) in net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes in our investment and capital structure. However, there can be no assurances our portfolio companies will be able to meet their contractual obligations at any or all levels on increases in interest rates.
+($ in thousands) Basis point increase | Increase in Interest Income | (Increase) in Interest Expense | Net increase in net assets resulting from operations
+250 | 54,812 | (27,375) | 27,437
+200 | 43,780 | (21,900) | 21,880
+150 | 32,802 | (16,425) | 16,377
+100 | 21,866 | (10,950) | 10,916
+50 | 10,933 | (5,475) | 5,458
+102
+($ in thousands) Basis point decrease | (Decrease) in Interest Income | Decrease in Interest Expense | Net (decrease) in net assets resulting from operations
+50 | (10,789) | 5,475 | (5,314)
+100 | (19,446) | 10,950 | (8,496)
+150 | (24,552) | 12,892 | (11,660)
+200 | (26,628) | 13,742 | (12,886)
+We regularly measure exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. The following table shows a comparison of the interest rate base for our interest-bearing cash and outstanding investments, at principal, and our outstanding borrowings as of June 30, 2022 and September 30, 2021:
+June 30, 2022 | September 30, 2021
+($ in thousands) | Interest BearingCash andInvestments | Borrowings | Interest BearingCash andInvestments | Borrowings
+Money market rate | 8,657 | — | 23,600 | —
+Prime rate | 2,285 | — | 305 | 10,000
+LIBOR
+30 day | 797,277 | 575,000 | 674,613 | 485,000
+90 day (a) | 831,103 | 520,000 | 1,037,019 | 485,000
+180 day | 300,499 | — | 323,869 | —
+360 day | 33,861 | — | 96,095 | —
+EURIBOR
+30 day | 25,967 | — | 28,786 | —
+90 day | 17,680 | — | 19,599 | —
+180 day | 2,053 | — | 18,516 | —
+SOFR
+30 day | 82,763 | — | — | —
+90 day | 88,208 | — | — | —
+SONIA
+30 day | 26,112 | — | — | —
+180 day | 22,633 | — | — | —
+Fixed rate | 318,859 | 300,000 | 200,599 | 300,000
+Total | 2,557,957 | 1,395,000 | 2,423,001 | 1,280,000
+__________
+(a)Borrowings include the 2027 Notes, which pay interest at a floating rate under the terms of the interest rate swap.
+103
+

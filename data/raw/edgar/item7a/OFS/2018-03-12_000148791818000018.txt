@@ -1,0 +1,22 @@
+# OFS 10-K period 2017-12-31 filed 2018-03-12 acc 0001487918-18-000018
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates affect both our cost of funding and the valuation of our investment portfolio. As of December 31, 2017, 76% of our debt investments bore interest at floating interest rates and 24% of our debt investments bore fixed interest rates, at fair value. The interest rates on our debt investments bearing floating interest rates are usually based on a floating LIBOR, and the debt investments typically contain interest rate re-set provisions that adjust applicable interest rates to current rates on a periodic basis. A significant portion of our loans that are subject to the floating LIBOR rates are also subject to a minimum base rate, or floor, that we charge on our loans if the current market rates are below the respective floors. As of December 31, 2017, 93% of our floating rate loans were based on a floating LIBOR (not subject to a floor).
+Our outstanding SBA debentures bear interest at a fixed rate. Our PWB Credit Facility has a floating interest rate provision based on the Prime Rate, with a 5.0% interest rate floor, and was 5.25% as of December 31, 2017.
+Assuming that the consolidated balance sheet as of December 31, 2017, were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical base rate changes in interest rates (in thousands):
+Basis point increase | Interest income | Interest expense | Net increase(decrease)
+50 | 1,226 | 89 | 1,137
+100 | 2,213 | 178 | 2,035
+150 | 3,201 | 268 | 2,933
+200 | 4,188 | 357 | 3,831
+250 | 5,175 | 446 | 4,729
+Basis point decrease | Interest income | Interest expense (1) | Net increase(decrease)
+50 | (593 | — | (593
+100 | (952 | — | (952
+150 | (1,022 | — | (1,022
+200 | (1,031 | — | (1,031
+250 | (1,031 | — | (1,031
+(1) Our PWB Credit Facility contains a 5.0% interest rate floor, and therefore a decline in the Prime Rate would not materially impact interest expense.
+Although we believe that the foregoing analysis is indicative of our sensitivity to interest rate changes as of December 31, 2017, it does not adjust for potential changes in the credit market, credit quality, size and composition of the assets in our portfolio, and other business developments, including borrowings under our credit facility, that could affect net increase in net assets resulting from operations, or net income. Accordingly, no assurances can be given that actual results would not differ materially from the statement above.
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates affect both our cost of funding and the valuation of our investment portfolio. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks and limits by means of reliable administrative and information systems and other policies and programs. Our investment portfolio and investment income may be affected by changes in various interest rates, including LIBOR and the Prime Rate.
+71
+

@@ -1,0 +1,36 @@
+# TSLX 10-Q period 2014-06-30 filed 2014-08-04 acc 0001193125-14-293593
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, including valuation risk, interest rate risk and currency risk.
+Valuation Risk
+We have
+invested, and plan to continue to invest, primarily in illiquid debt and equity securities of private companies. Most of our investments will not have a readily available market price, and we value these investments at fair value as determined in
+good faith by our Board in accordance with our valuation policy. There is no single standard for determining fair value. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio
+investment while employing a consistently applied valuation process for the types of investments we make. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we may realize amounts that are different from the
+amounts presented and such differences could be material.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. We also fund
+portions of our investments with borrowings. Our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. Accordingly, we cannot assure you that a significant change in market interest
+rates will not have a material adverse effect on our net investment income.
+As of June 30, 2014, 98.3% of our debt
+investments bore interest at floating rates, subject to interest rate floors. Our credit facilities bear interest at floating rates, and in connection with our issuance of convertible notes, we entered into an interest rate swap to continue to align
+the interest rates of our liabilities with our investment portfolio.
+We regularly measure our exposure to interest rate risk.
+We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate-sensitive assets to our interest rate-sensitive liabilities. Based on that review, we determine whether or not any hedging
+transactions are necessary to mitigate exposure to changes in interest rates.
+52
+Table of Contents
+Assuming that our consolidated balance sheet as of June 30, 2014 were to remain
+constant and that we took no actions to alter our existing interest rate sensitivity, the following table shows the annualized impact of hypothetical base rate changes in interest rates (considering interest rate floors for floating rate
+instruments):
+($ in millions) Basis Point Change | InterestIncome | InterestExpense | NetIncome
+Up 300 basis points | 22.0 | 9.0 | 13.0
+Up 200 basis points | 11.0 | 6.0 | 5.0
+Up 100 basis points | 1.1 | 3.0 | (1.9
+Down 25 basis points | — | (0.7 | 0.7
+Although we believe that this analysis is indicative of our existing sensitivity to interest rate
+changes, it does not adjust for changes in the credit market, credit quality, the size and composition of the assets in our portfolio and other business developments that could affect our net income. Accordingly, we cannot assure you that actual
+results would not differ materially from the analysis above.
+We may in the future hedge against interest rate fluctuations by
+using hedging instruments such as interest rate swaps, futures, options and forward contracts. While hedging activities may mitigate our exposure to adverse fluctuations in interest rates, certain hedging transactions that we may enter into in the
+future, such as interest rate swap agreements, may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio investments.
+

@@ -1,0 +1,36 @@
+# MSIF 10-K period 2024-12-31 filed 2025-03-20 acc 0001535778-25-000073
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates, and changes in interest rates may affect both our interest expense on the debt outstanding under our Credit Facilities and our interest income from portfolio investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks. Our investment income will be affected by changes in various interest rate indices, including SOFR and Prime rates, to the extent that any debt investments include floating interest rates. See Risk Factors — Risks Related to our Business and Structure — We are subject to risks associated with the interest rate environment and changes in interest rates will affect our cost of capital, net investment income and the value of our investments and Risk Factors — Risks Related to Leverage — Because we borrow money, the potential for gain or loss on amounts invested in us is magnified and may increase the risk of investing in us. included in Item 1A. Risk Factors of this Annual Report on Form 10-K for more information regarding risks associated with our debt investments and borrowings that utilize SOFR or Prime as a reference rate.
+The majority of our debt investments are made with either fixed interest rates or floating rates that are subject to contractual minimum interest rates for the term of the investment. As of December 31, 2024, 78% of our debt Investment Portfolio (at cost) bore interest at floating rates, 96% of which were subject to contractual minimum interest rates. As of December 31, 2024, 26% of our debt obligations bore interest at fixed rates. Our interest expense will be affected by changes in the published SOFR rate in connection with our Credit Facilities; however, the interest rates on our outstanding
+59
+Table of contents
+Series A Notes are fixed for the life of such debt. As of December 31, 2024, we had not entered into any interest rate hedging arrangements. Due to our limited use of derivatives, we have claimed an exclusion from the definition of the term “commodity pool operator” under the Commodity Exchange Act and, therefore, are not subject to registration or regulation as a pool operator under such Act. The Company expects to operate as a “limited derivatives user” under Rule 18f-4 under the 1940 Act.
+The following table shows the approximate annualized increase or decrease in the components of net investment income due to hypothetical base rate changes in interest rates, assuming no changes in our investments and borrowings as of December 31, 2024. The pro forma changes in incentive fee expense are calculated based upon the actual incentive fee expense for the fourth quarter of 2024 on an annualized basis, as adjusted for (i) the pro forma changes in pre-incentive fee net investment income resulting from (a) the assumed interest income and interest expense changes noted in the table and (b) the revised base management fee included in the Advisory Agreement as detailed in footnote (1) below and (ii) the revised subordinated incentive fee on pre-incentive fee net investment income included in the Advisory Agreement.
+Basis Point Change | Increase(Decrease)in InterestIncome | (Increase)Decreasein InterestExpense | Increase(Decrease) in Pre- Incentive Fee NetInvestmentIncome(1) | (Increase) Decrease in Incentive Fee Expense(2) | Increase (Decrease) in Net Investment Income(2) | Increase(Decrease) in NetInvestmentIncome per Share(2)
+(dollars in thousands, except per share amounts)
+(200) | (14,457) | 8,314 | (3,024) | 529 | (2,494) | (0.06)
+(175) | (12,641) | 7,275 | (2,247) | 393 | (1,853) | (0.05)
+(150) | (10,824) | 6,235 | (1,470) | 257 | (1,212) | (0.03)
+(125) | (9,008) | 5,196 | (693) | 121 | (571) | (0.01)
+(100) | (7,191) | 4,157 | 85 | (15) | 70 | —
+(75) | (5,375) | 3,118 | 862 | (151) | 711 | 0.02
+(50) | (3,561) | 2,078 | 1,636 | (286) | 1,350 | 0.03
+(25) | (1,766) | 1,039 | 2,392 | (419) | 1,974 | 0.05
+25 | 1,763 | (1,039) | 3,843 | (673) | 3,171 | 0.08
+50 | 3,525 | (2,078) | 4,566 | (799) | 3,767 | 0.09
+75 | 5,288 | (3,118) | 5,289 | (926) | 4,364 | 0.11
+100 | 7,054 | (4,157) | 6,016 | (1,053) | 4,964 | 0.12
+125 | 8,820 | (5,196) | 6,743 | (1,180) | 5,563 | 0.14
+150 | 10,586 | (6,235) | 7,470 | (1,307) | 6,163 | 0.15
+175 | 12,352 | (7,275) | 8,196 | (1,434) | 6,762 | 0.17
+200 | 14,118 | (8,314) | 8,923 | (1,562) | 7,362 | 0.18
+_____________________________
+(1)The pro forma changes in pre-incentive fee net investment income include the impact of the reduction in base management fee percentage included in the Advisory Agreement from 1.75% of average total assets to 1.5% of average total assets. If such reduction in base management fee percentage had been in effect for the fourth quarter of 2024, the base management fee would have been $3.1 million lower and pre-incentive fee net investment income would have been $3.1 million higher, each on an annualized basis, in all base interest rate change scenarios presented above.
+(2)Based on the revised terms included in the Advisory Agreement.
+Although we believe that this analysis is indicative of the impact of interest rate changes to our net investment income as of December 31, 2024, the analysis does not take into consideration future changes in the credit market, credit quality, or other business or economic developments that could affect our net investment income. Accordingly, we can offer no assurances that actual results would not differ materially from the analysis above. The hypothetical results assume that all SOFR and Prime rate changes would be effective on the first day of the period. However, the contractual SOFR and Prime rate reset dates would vary throughout the period. The majority of our investments are based on contracts which reset quarterly while our Corporate Facility and our SPV Facility reset on a monthly and quarterly basis, respectively. The hypothetical results would also be impacted by the changes in the amount of outstanding debt under our Credit Facilities
+60
+Table of contents
+(with an increase (decrease) in the debt outstanding under the Credit Facilities resulting in an (increase) decrease in the hypothetical interest expense).
+61
+Table of contents
+

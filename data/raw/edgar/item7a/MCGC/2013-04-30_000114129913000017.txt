@@ -1,0 +1,25 @@
+# MCGC 10-Q period 2013-03-31 filed 2013-04-30 acc 0001141299-13-000017
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+There were a number of indicators of modest growth in the United States' economy during the first quarter of 2013. However, certain leading and lagging indicators suggest continuing risk. In the event of renewed financial turmoil affecting the banking system and financial markets, the financial position and results of operations of certain of the middle-market companies in our portfolio could be affected adversely, which ultimately could lead to difficulty in their meeting debt service requirements and an increase in defaults.
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Our net interest income is affected by changes in various interest rates, including LIBOR, prime rates and commercial paper rates. As of March 31, 2013, approximately 69.4% of our loan portfolio, at fair value, bore interest at a spread to either the LIBOR or the prime rate, and 30.6% at a fixed interest rate. As of March 31, 2013, approximately 59.4% of our loan portfolio, at fair value, had LIBOR floors between 1.0% and 3.0% on a LIBOR base index and prime floors between 2.5% and 6.0%. The three-month weighted-average LIBOR interest rate was 0.29% as of March 31, 2013. Thus, the LIBOR floors in these loan investments lessen the impact of such historically low LIBOR rates.
+We regularly measure exposure to interest rate risk. We assess interest rate risk and we manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+53
+The following table shows a comparison of the interest rate base for our interest-bearing cash, outstanding commercial loans, at cost, and our outstanding borrowings as of March 31, 2013 and December 31, 2012:
+March 31, 2013 | December 31, 2012
+(in thousands) | Interest Bearing Cash and Commercial Loans | Borrowings | Interest Bearing Cash and Commercial Loans | Borrowings
+Money market rate | 63,144 | — | 43,291 | —
+Prime rate | 13,616 | — | 13,603 | —
+LIBOR
+30-day | 24,330 | — | 18,635 | —
+60-day | — | — | — | —
+90-day | 214,020 | 83,015 | 294,774 | 98,053
+180-day | 9,305 | — | 9,301 | —
+Commercial paper | — | — | — | —
+Fixed rate | 122,011 | 150,000 | 115,091 | 150,000
+Total | 446,426 | 233,015 | 494,695 | 248,053
+Based on our March 31, 2013 balance sheet, the following table shows the impact to net income of hypothetical base rate increases in interest rates, assuming no changes in our investment and borrowing structure. The impact to net income of hypothetical base rate decreases in interest rates is not shown in the following table because as of March 31, 2013, the quarterly average LIBOR was 0.29% and a 100-basis point decrease could not occur:
+(dollars in thousands) Basis Point Change | Interest Income | Interest Expense | Net Income (Loss)
+100 | 1,200 | 830 | 370
+200 | 3,356 | 1,660 | 1,696
+300 | 6,350 | 2,490 | 3,860
+

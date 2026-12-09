@@ -1,0 +1,25 @@
+# MAIN 10-Q period 2015-03-31 filed 2015-05-08 acc 0001047469-15-004554
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of
+funding and our interest income from portfolio investments and Marketable securities and idle funds investments. Our risk management systems and procedures are designed to identify and analyze our
+risk, to set appropriate policies and limits and to continually monitor these risks. Our investment income will be affected by changes in various interest rates, including LIBOR and prime rates, to
+the extent of any debt investments that include floating interest rates. The majority of our debt investments are made with either fixed interest rates or floating rates that are subject to
+contractual minimum interest rates for the term of the investment. As of March 31, 2015, approximately 57% of our debt investment portfolio (at cost) bore interest at floating rates, all of
+which were subject to contractual minimum interest rates. As of March 31, 2015, none of our Marketable securities and idle funds investments (at cost) bore interest at floating rates. Our
+interest expense will be affected by changes in the published LIBOR rate in connection with our Credit Facility; however, the interest rates on our outstanding SBIC debentures and our 4.50% Notes and
+6.125% Notes, which comprise the majority of our outstanding debt, are fixed for the life of such debt. As of March 31, 2015, we had not entered into any interest rate hedging arrangements. The
+following table shows the approximate annualized increase (decrease) in the components of net investment income due to hypothetical base rate changes in interest rates, assuming no changes in our
+investments and borrowings as of March 31, 2015. The hypothetical results would also be impacted by the changes in
+121
+Table of Contents
+the
+amount of debt outstanding under our Credit Facility (with an increase (decrease) in the debt outstanding under the Credit Facility resulting in an increase (decrease) in the hypothetical interest
+expense).
+Basis Point Change in Interest Rate | Interest Income | Interest Expense | Net Investment Income
+(dollars in thousands)
+100 | 1,740 | (1,640 | 100
+200 | 9,247 | (3,280 | 5,967
+300 | 16,945 | (4,920 | 12,025
+400 | 24,651 | (6,560 | 18,091
+500 | 32,385 | (8,200 | 24,185
+

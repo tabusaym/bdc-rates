@@ -1,0 +1,10 @@
+# PFX 10-Q period 2011-12-31 filed 2012-02-06 acc 0001144204-12-006066
+Quantitative and Qualitative Disclosures About Market
+Risk.
+We are subject to financial market risks, including changes in interest
+rates. For the three months ended December 31, 2011, 65.8% of our income-bearing investment portfolio bore interest at fixed rates
+and 34.2% have a floating interest rate such as LIBOR. In the future, we expect other loans in our portfolio will have floating
+rates. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward
+contacts subject to the requirements of the 1940 Act. For the three months ended December 31, 2011, we did not engage in hedging
+activities.
+

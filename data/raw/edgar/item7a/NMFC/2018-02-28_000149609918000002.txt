@@ -1,0 +1,17 @@
+# NMFC 10-K period 2017-12-31 filed 2018-02-28 acc 0001496099-18-000002
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to certain financial market risks, such as interest rate fluctuations. During the year ended December 31, 2017, certain of the loans held in our portfolio had floating interest rates. As of December 31, 2017, approximately 86.5% of investments at fair value (excluding investments on non-accrual, unfunded debt investments and non-interest bearing equity investments) represent floating-rate investments with a LIBOR floor (includes investments bearing prime interest rate contracts) and approximately 13.5% of investments at fair value represent fixed-rate investments. Additionally, our senior secured revolving credit facilities are also subject to floating interest rates and are currently paid based on one-month floating LIBOR rates.
+The following table estimates the potential changes in net cash flow generated from interest income and expenses, should interest rates increase by 100, 200 or 300 basis points, or decrease by 25 basis points. Interest income is calculated as revenue from interest generated from our portfolio of investments held on December 31, 2017. Interest expense is calculated based on the terms of our outstanding revolving credit facilities, convertible notes and unsecured notes. For our floating rate credit facilities, we use the outstanding balance as of December 31, 2017. Interest expense on our floating rate credit facilities are calculated using the interest rate as of December 31, 2017, adjusted for the hypothetical changes in rates, as shown below. The base interest rate case assumes the rates on our portfolio investments remain unchanged from the actual effective interest rates as of December 31, 2017. These hypothetical calculations are based on a model of the investments in our portfolio, held as of December 31, 2017, and are only adjusted for assumed changes in the underlying base interest rates.
+Actual results could differ significantly from those estimated in the table.
+Change in Interest Rates | Estimated PercentageChange in InterestIncome Net ofInterest Expense(unaudited)
+–25 Basis Points | 0.08 | (1)
+Base Interest Rate | —
++100 Basis Points | 7.53
++200 Basis Points | 15.10
++300 Basis Points | 22.67
+_______________________________________________________________________________
+(1) | Limited to the lesser of the December 31, 2017 LIBOR rates or a decrease of 25 basis points.
+We were not exposed to any foreign currency exchange risks as of December 31, 2017.
+83
+Table of Contents
+

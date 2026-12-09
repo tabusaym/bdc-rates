@@ -1,0 +1,108 @@
+# CCT 10-Q period 2015-06-30 filed 2015-08-13 acc 0001193125-15-290167
+Quantitative and Qualitative Disclosures About Market Risk
+Interest Rate Risk
+We are subject to financial market risks, in particular changes in interest rates. Future changes in interest rates will likely have effects
+on the interest income we earn on our portfolio investments, the fair value of our fixed income investments, the interest rates and interest expense associated with the money we borrow and the fair value of loan balances.
+Subject to the requirements of the 1940 Act, we may hedge against interest rate fluctuations by using standard hedging instruments such as
+futures, options and forward contracts. Although hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates. During the six months ended
+June 30, 2015 and 2014, we did not engage in interest rate hedging activities.
+As of June 30, 2015, approximately 72.0% of our
+portfolio of debt investments (excluding TRS assets), or approximately $2.19 billion measured at par value, featured floating or variable interest rates. The variable interest rate debt investments usually provide for interest payments based on
+three-month LIBOR (the base rate) and typically have durations of three months after which the base rates are reset to then prevailing three-month LIBOR. At June 30, 2015, approximately 94.7% of our portfolio of variable interest rate debt
+investments, or approximately $2.08 billion measured at par value, featured minimum base rates, or base rate floors, and the weighted average base rate floor for such investments was 1.1%. Variable interest rate investments that feature a base rate
+floor generally reset to the then prevailing three-month LIBOR only if the reset base rate exceeds the base rate floor on the applicable interest rate reset date, in which cases, we may benefit through an increase in interest income from such
+interest rate adjustments. At June 30, 2015, we held an aggregate investment position of $117.08 million at par value in variable interest rate debt investments that featured variable interest rates without any minimum base rates, or
+approximately 5.3% of our portfolio of variable interest rate debt investments. In the case of these “no base rate floor” variable interest debt investments held in our portfolio, we may benefit from increases in the base rates that may
+subsequently result in an increase in interest income from such interest rate adjustments.
+Because we borrow money to make investments,
+our net investment income is partially dependent upon the difference between the interest rate at which we invest borrowed funds and the interest rate at which we borrow funds. In periods of rising interest rates, if we have borrowed capital with
+floating interest rates, our interest expense will increase, which will increase our financing costs and may reduce our net investment income, especially to the extent we continue to acquire and hold fixed-rate debt investments. As a result, there
+can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+Pursuant to the terms of our credit facilities and 2014 Senior Secured Term Loan, as discussed above (see “— Capital Resources and
+Liquidity — Borrowings — Credit Facilities and Term Loan”), all of our borrowing as of June 30, 2015 provide for floating base rates based on short-term LIBOR. Therefore, if we were to completely draw down (i) the unused
+commitment amounts in our Deutsche Bank Credit Facility, (ii) the maximum commitment amount in our BNP Credit Facility and (iii) the maximum commitment in our Senior Secured Revolving Credit Facility under an interest election of LIBOR
+plus 2.50%, we expect that our
+74
+Table of Contents
+weighted average stated interest rate would decrease by approximately 9 basis points (“bps”), as compared to our current weighted average direct interest cost for borrowed funds. We
+expect that any further expansion of our current revolving credit facilities, or any future credit facilities that we or any subsidiary may enter into, will also be based on a floating base rate. As a result, we are subject to continuous risks
+relating to changes in market interest rates.
+Under the terms of the TRS Agreements between Halifax Funding and BNS, Halifax Funding
+pays interest to BNS at a floating rate based on three-month LIBOR in exchange for the right to receive the economic benefits of a portfolio of TRS assets having a maximum aggregate notional amount of $500 million.
+Assuming the consolidated schedule of investments as of June 30, 2015 was to remain constant with regards to the Investment Portfolio
+and no actions were taken to alter the existing interest rate sensitivity or Investment Portfolio allocations, the upper section of the table below presents an estimated and hypothetical increase in interest income for a 12-month period due to an
+immediate and persistent increase in the base rates associated with our debt investments featuring variable interest rates.
+The middle
+section of the table below also presents sensitivity analysis for a 12-month period due to a persistent increase in the base interest rates that apply to our floating rate credit facilities and term loan and the associated increase in interest
+expense, as well as, the net effect of change in interest rates on the TRS unrealized appreciation (depreciation). For persistent LIBOR increases of less than approximately 200 basis points, the increase in interest expense exceeds the hypothetical
+increase in interest income associated with our floating rate debt investments due to the base rate floors on those investments; for a persistent LIBOR increase of approximately 200 basis points or more, the hypothetical increase in interest income
+associated with our floating rate debt investments begins to provide a positive contribution to net interest income, in both cases assuming that the consolidated schedule of investments as of June 30, 2015 was to remain constant with regards to
+the Investment Portfolio and no actions were taken to alter the existing interest rate sensitivity or Investment Portfolio allocations.
+Par | (in millions, except per share amounts)
+Amount | Weighted | Increases in LIBOR
+(in millions) | Avg. Floor | +50 bps | +100 bps | +150 bps | +200 bps
+No base rate floor | 117.08 | 0.509 | 1.017 | 1.526 | 2.035
+Base rate floor | 2,076.21 | 1.1 | 0.000 | 4.313 | 13.317 | 22.413
+Increase in Floating Rate Interest Income | 0.509 | 5.330 | 14.843 | 24.448
+Base Rate Spread
+BNP Credit Facility | 163.00 | 110 bps | (0.815 | (1.630 | (2.445 | (3.260
+Deutsche Bank Credit Facility | 150.00 | 185 bps | (0.750 | (1.500 | (2.250 | (3.000
+Senior Secured Revolving Credit Facility | 317.00 | 250 bps | (1.585 | (3.170 | (4.755 | (6.340
+2014 Senior Secured Term Loan | 395.00 | 325 bps | (0.131 | (2.106 | (4.081 | (6.056
+Increase to Floating Rate Interest Expense | (3.281 | (8.406 | (13.531 | (18.656
+Change in Floating Rate Net Interest Income, before TRS | (2.772 | (3.076 | 1.312 | 5.792
+Net change in TRS unrealized appreciation(depreciation) (1) | (1.944 | (3.037 | (3.342 | (3.625
+Overall Change in Floating Rate Net Interest Income, including TRS | (4.716 | (6.113 | (2.030 | 2.167
+Change in Floating Rate Net Interest Income Per Share Outstanding as of June 30, 2015 | (0.02 | (0.02 | (0.01 | 0.01
+(1) | Pursuant to the TRS Agreements, Halifax Funding receives from BNS all collected interest and fees derived from the TRS assets and pays to BNS interest at a rate equal to three-month LIBOR plus 80 bps per annum on the settled notional amount of TRS assets. As of June 30, 2015, 97.2% of the TRS assets, or approximately $382.97 million measured at par value, featured floating or variable interest rates. At June 30, 2015, 99.0% of the TRS assets with variable interest rates featured minimum base rate floors, or approximately $378.97 million measured at par value, and the weighted average base rate floor for such TRS assets was 1.0%. As of June 30, 2015, the total notional amount of the portfolio of TRS assets was $392.16 million, and the settled notional amount was $382.16 million. For the purpose of presenting the net interest sensitivity analysis above, we have assumed that all TRS assets are settled as of June 30, 2015 and that the TRS notional amount would equal $392.16 million upon which the financing payments to BNS are based.
+The interest
+rate sensitivity analysis presented above does not consider the potential impact of the changes in fair value of our debt investments and the net asset value of our common stock in the event of sudden increases in interest rates associated with high
+yield corporate bonds. Approximately 28.0% of our debt Investment Portfolio was invested in fixed interest rate, high yield corporate debt investments as of June 30, 2015. Rising market interest rates will most likely lead to fair value
+declines for high yield corporate bonds and a decline in the net asset value of our common stock, while declining market interest rates will most likely lead to an increase in bond values.
+75
+Table of Contents
+As of June 30, 2015, approximately 47.0% of our fixed interest rate debt investments, or
+approximately $372.31 million measured at fair value, had prices that are generally available from third party pricing services. We consider these debt investments to be one of the more liquid subsets of our Investment Portfolio since these types of
+assets are generally broadly syndicated and owned by a wide group of institutional investors, business development companies, mutual funds and other investment funds. Additionally, this group of assets is susceptible to revaluation, or changes in
+bid-ask values, in response to sudden changes in expected rates of return associated with these investments. We have other fixed interest rate investments in the less liquid subset of our Investment Portfolio that are not included in this analysis.
+We have computed duration of approximately 4.7 for this liquid/fixed subset of our total portfolio. This implies that a sudden increase
+in the market’s expected rate of return of 100 basis points for this subset of our Investment Portfolio may result in a reduction in fair value of approximately 4.7%, all other financial and market factors assuming to remain unchanged. A 4.7%
+decrease in the valuation of this Investment Portfolio subset equates to a decrease of $17.64 million, or a 0.7% decline in net assets relative to $9.67 net asset value per share as of June 30, 2015.
+Foreign Currency Risk
+From time
+to time, we may make investments that are denominated in a foreign currency that are subject to the effects of exchange rate movements between the foreign currency of each such investment and the U.S. dollar, which may affect future fair values and
+cash flows, as well as, amounts translated into U.S. dollars for inclusion in our consolidated financial statements.
+The table below
+presents the effect that a 10% immediate, unfavorable change in the foreign currency exchange rates (i.e. strengthening U.S. dollar) would have on the fair value of investments in our Investment Portfolio denominated in foreign currencies as of
+June 30, 2015, by foreign currency, all other valuation assumptions remaining constant. Our TRS Portfolio did not contain any investments denominated in foreign currencies as of June 30, 2015. In addition, the table below presents the par
+value of our investments denominated in foreign currencies and the notional amount of foreign currency forward contracts in local currency in place as of June 30, 2015, to hedge against foreign currency risks.
+Investments Denominated in Foreign Currencies | Hedges
+Reduction in Fair
+As of June 30, 2015 | Value as of | As of June 30, 2015
+June 30, | Foreign Currency | Foreign Currency
+Par Value/ | 2015 if 10% | Forward Contracts | Forward Contracts
+Cost in Local | Par Value/ | Adverse Change | Amount in | Amount in
+(in thousands) | Currency(1) | Cost in US$(1) | Fair Value | in Exchange Rate(2) | Local Currency | U.S. Dollars
+Euros | € | 294,040 | 335,543 | 291,378 | 29,138 | € | 301,110 | 375,224
+British Pound Sterling | £ | 92,438 | 135,451 | 145,752 | 14,575 | £ | 93,625 | 147,101
+Australian Dollars | A$ | 32,119 | 24,954 | 22,569 | 2,257 | A$ | 36,489 | 33,032
+Swedish Kronor | SEK | 97,249 | 15,145 | 7,272 | 727 | SEK | — | —
+Total | 511,093 | 466,971 | 46,697 | 555,357
+(1) | Amount represents the par value of debt investments and cost of equity investments denominated in foreign currencies.
+(2) | Excludes effect, if any, of any foreign currency hedges.
+As illustrated in the table above,
+we use derivative instruments from time to time, including foreign currency forward contracts, to manage the impact of fluctuations in foreign currency exchange rates. In addition, we have the ability to borrow in foreign currencies under our Senior
+Secured Revolving Credit Facility, which provides a natural hedge with regard to changes in exchange rates between the foreign currencies and the U.S. dollar and reduces our exposure to foreign exchange rate differences. We are typically a net
+receiver of these foreign currencies as related for our international investment positions, and, as a result, our investments denominated in foreign currencies, to the extent not hedged, benefit from a weaker U.S. dollar and are adversely affected
+by a stronger U.S. dollar.
+As of June 30, 2015, the net contractual amount of our foreign currency forward contracts totaled
+$555.36 million, all of which related to hedging of our foreign currency denominated debt investments. As of June 30, 2015, we did not have any amounts outstanding denominated in foreign currencies on our Senior Secured Revolving Credit
+Facility.
+During the three and six months ended June 30, 2015, our foreign currency transactions and foreign currency translation
+adjustment recorded in our condensed consolidated statements of operations resulted in a net realized and unrealized gains (losses) of $0.87 million and $(0.58) million, respectively. Our foreign currency forward contracts, employed for hedging
+purposes, generated net realized and unrealized gains (losses) of $(16.92) million and $26.02 million during the three and six months ended June 30, 2015, respectively. We do not isolate that portion of the results of operations resulting from
+changes in foreign exchange rates on investments from the fluctuations arising from changes in fair values of investments held; therefore, the fluctuations related to foreign exchange rate conversion are included with the net realized gain (loss)
+and unrealized appreciation (depreciation) on investments. See “Results of Operations — Net Change in Unrealized Appreciation or Depreciation” for additional information on the foreign currency exchange changes.
+76
+Table of Contents
+

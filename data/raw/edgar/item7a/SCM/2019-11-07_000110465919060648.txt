@@ -1,0 +1,33 @@
+# SCM 10-Q period 2019-09-30 filed 2019-11-07 acc 0001104659-19-060648
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks,
+including changes in interest rates. As of September 30, 2019 and December 31, 2018, 92% and 91% of the loans in our portfolio
+bore interest at floating rates, respectively. These floating rate loans typically bear interest in reference to LIBOR, which are
+indexed to 30-day or 90-day LIBOR rates, subject to an interest rate floor. As of September 30, 2019 and December 31, 2018, the
+weighted average interest rate floor on our floating rate loans was 1.08% and 0.94%, respectively.
+Assuming that the Statement of Assets and
+Liabilities as of September 30, 2019 were to remain constant and no actions were taken to alter the existing interest rate sensitivity,
+the following table shows the annual impact on net income of changes in interest rates:
+($ in millions)
+Change in Basis Points | Interest Income | Interest Expense | Net Interest Income (1)
+Up 200 basis points | 10.0 | (2.7 | 7.3
+Up 150 basis points | 7.5 | (2.0 | 5.5
+Up 100 basis points | 5.0 | (1.4 | 3.6
+Up 50 basis points | 2.5 | (0.7 | 1.8
+Down 50 basis points | (2.5 | 0.7 | (1.8
+Down 100 basis points | (4.7 | 1.4 | (3.3
+Down 150 basis points | (5.9 | 2.0 | (3.9
+Down 200 basis points | (6.7 | 2.7 | (4.0
+(1)Excludes the impact of incentive fees based on pre-incentive fee net investment
+income. See Note 2 for more information on the incentive fee.
+Although we believe that this measure is
+indicative of our sensitivity to interest rate changes, it does not adjust for potential changes in credit quality, size and composition
+of the assets on the balance sheet and other business developments that could affect net increase in net assets resulting from
+operations. Accordingly, no assurances can be given that actual results would not differ materially from the potential outcome
+simulated by this estimate. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures,
+options and forward contacts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse
+changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect
+to our portfolio of investments. For the three and nine months ended September 30, 2019 and 2018, we did not engage in hedging
+activities.
+76
+

@@ -1,0 +1,30 @@
+# FSK 10-Q period 2017-06-30 filed 2017-08-09 acc 0001193125-17-252827
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates. As of June 30, 2017, 66.5% of our portfolio
+investments (based on fair value) paid variable interest rates, 20.6% paid fixed interest rates, 2.5% were income producing equity or other investments, and the remaining 10.4% consisted of non-income
+producing equity or other investments. A rise in the general level of interest rates can be expected to lead to higher interest rates applicable to any variable rate investments we hold and to declines in the value of any fixed rate investments we
+hold. However, many of our variable rate investments provide for an interest rate floor, which may prevent our interest income from increasing until benchmark interest rates increase beyond a threshold amount. To the extent that a substantial
+portion of our investments may be in variable rate investments, an increase in interest rates beyond this threshold would make it easier for us to meet or exceed the hurdle rate applicable to the subordinated incentive fee on income, and may result
+in a substantial increase in our net investment income and to the amount of incentive fees payable to FB Advisor with respect to our increased pre-incentive fee net investment income.
+Pursuant to the terms of the Hamilton Street credit facility, ING credit facility, Locust Street credit facility and secured borrowing
+arrangement, we borrow at a floating rate based on a benchmark interest rate. Under the indenture governing the 4.000% notes, the 4.250% notes and the 4.750% notes, we pay interest to the holders of such notes at a fixed rate. To the extent that any
+present or future credit facilities or other financing arrangements that we or any of our subsidiaries enter into are based on a floating interest rate, we will be subject to risks relating to changes in market interest rates. In periods of rising
+interest rates when we or our subsidiaries have such debt outstanding, or financing arrangements in effect, our interest expense would increase, which could reduce our net investment income, especially to the extent we hold fixed rate investments.
+The following table shows the effect over a twelve month period of changes in interest rates on our interest income, interest expense and
+net interest income, assuming no changes in the composition of our investment portfolio, including the accrual status of our investments, and our financing arrangements in effect as of June 30, 2017 (dollar amounts are presented in thousands):
+Basis Point Change in Interest Rates | Increase(Decrease)in InterestIncome(1) | Increase(Decrease)in InterestExpense | Increase(Decrease) inNet InterestIncome | PercentageChange in NetInterest Income
+Down 100 basis points | (7,675 | (5,792 | (1,883 | (0.7 | )%
+No change | — | — | — | —
+Up 100 basis points | 24,758 | 5,792 | 18,966 | 6.6
+Up 300 basis points | 76,477 | 17,377 | 59,100 | 20.6
+Up 500 basis points | 128,214 | 28,962 | 99,252 | 34.6
+(1) | Assumes no defaults or prepayments by portfolio companies over the next twelve months.
+We
+expect that our long-term investments will be financed primarily with equity and debt. If deemed prudent, we may use interest rate risk management techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may
+include various interest rate hedging activities to the extent permitted by the 1940 Act. Adverse developments resulting from changes in interest rates or hedging transactions could have a material adverse effect on our business, financial condition
+and results of operations. During the six months ended June 30, 2017 and 2016, we did not engage in interest rate hedging activities.
+In addition, we may have risk regarding portfolio valuation. See “Item 2. Management’s Discussion and Analysis of Financial
+Condition and Results of Operations—Critical Accounting Policies—Valuation of Portfolio Investments.”
+83
+Table of Contents
+

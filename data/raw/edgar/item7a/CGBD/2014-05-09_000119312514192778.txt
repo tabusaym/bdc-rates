@@ -1,0 +1,39 @@
+# CGBD 10-Q period 2014-03-31 filed 2014-05-09 acc 0001193125-14-192778
+Quantitative and Qualitative Disclosures About
+Market Risk.
+We are subject to financial market risks, including changes in the valuations of our investment portfolio and interest
+rates.
+Valuation Risk
+Our
+investments may not have a readily available market price, and we value these investments at fair value as determined in good faith by our Board of Directors in accordance with our valuation policy. There is no single standard for determining fair
+value in good faith. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we
+make. Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of the Company’s investments may fluctuate from period to period. Because of the inherent
+uncertainty of valuation, these estimated values may differ significantly from the values that would have been reported had a ready market for the investments existed, and it is possible that the difference could be material.
+Interest Rate Risk
+During the
+three month period ended March 31, 2014, substantially all of the debt investments held in the Company’s portfolio had floating interest rates. Interest rates on the investments held within the Company’s portfolio of investments are
+typically based on floating LIBOR, with many of these investments also having a LIBOR floor. Additionally, the Company’s credit facilities are also subject to floating interest rates and are currently paid based on floating LIBOR rates.
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. There can be no
+assurance that a significant change in market interest rates will not have a material adverse effect on our income in the future.
+48
+Table of Contents
+The following table estimates the potential changes in net cash flow generated from interest
+income, should interest rates increase or decrease by 100, 200 or 300 basis points. Interest income is calculated as revenue from interest generated from the Company’s settled portfolio of investments held as of March 31, 2014, excluding
+structured finance obligations. These hypothetical calculations are based on a model of the settled investments in our portfolio, excluding structured finance obligations, held as of March 31, 2014, and are only adjusted for assumed changes in
+the underlying base interest rates and the impact of that change on interest income. Interest expense is calculated based on outstanding secured borrowings as of March 31, 2014 and based on the respective terms of the each of the Company’s
+credit facilities. Interest expense on the Company’s credit facilities is calculated using the interest rate as of March 31, 2014, adjusted for the hypothetical changes in rates, as shown below. We intend to continue to finance a portion
+of our investments with borrowings and the interest rates paid on our borrowings may impact significantly our net interest income.
+The
+Company regularly measures exposure to interest rate risk. The Company assesses interest rate risk and manages interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities.
+Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+Based on our Consolidated Statement of Assets and Liabilities as of March 31, 2014, the following table shows the annual impact on net
+investment income of base rate changes in interest rates for our settled investments (considering interest rate floors for variable rate instruments), excluding structured finance obligations, and outstanding secured borrowings assuming no changes
+in our investment and borrowing structure:
+Basis Point Change | InterestIncome | InterestExpense | NetInvestmentIncome
+Up 300 basis points | 5,955 | (2,278 | 3,677
+Up 200 basis points | 3,228 | (1,518 | 1,710
+Up 100 basis points | 510 | (759 | (249
+Down 100 basis points | — | 175 | 175
+Down 200 basis points | — | 175 | 175
+Down 300 basis points | — | 175 | 175
+

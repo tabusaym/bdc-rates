@@ -1,0 +1,23 @@
+# BXSL 10-K period 2024-12-31 filed 2025-02-26 acc 0001736035-25-000008
+Quantitative and Qualitative Disclosures About Market Risk.
+Uncertainty with respect to the economic conditions has introduced significant volatility in the financial markets, and the effect of the volatility could materially impact our market risks. We are subject to financial market risks, including valuation risk and interest rate risk.
+Valuation Risk
+We have invested, and plan to continue to invest, primarily in illiquid debt and equity securities of private companies. Most of our investments will not have a readily available market price, and we value these investments at fair value as determined in good faith by our Board, based on, among other things, the input of the Adviser, our Audit Committee and independent third-party valuation firms engaged at the direction of the Board, and in accordance with our valuation policy. There is no single standard for determining fair value. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we may realize amounts that are different from the amounts presented and such differences could be material.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. We intend to fund portions of our investments with borrowings, and at such time, our net investment income will be affected by the difference between the rate at which we invest and the rate at which we borrow. Accordingly, we cannot assure shareholders that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+In a declining interest rate environment, the difference between the total interest income earned on interest earning assets and the total interest expense incurred on interest bearing liabilities may be compressed, reducing our net income and potentially adversely affecting our operating results. Conversely, in a rising interest rate environment, such difference could potentially increase thereby increasing our net income as indicated per the table below.
+128
+Table of Contents
+As of December 31, 2024, 99.8% of our performing debt investments based on fair value in our portfolio were at floating rates. Based on our Consolidated Statement of Assets and Liabilities as of December 31, 2024, the following table shows the annualized impact on net income of hypothetical base rate changes in interest rates (considering interest rate floors and ceilings for floating rate instruments assuming no changes in our investment and borrowing structure) (dollar amounts in thousands):
+InterestIncome | InterestExpense | NetIncome (1)
+Up 300 basis points | 394,437 | (94,753) | 299,684
+Up 200 basis points | 262,959 | (63,169) | 199,790
+Up 100 basis points | 131,479 | (31,584) | 99,895
+Down 100 basis points | (131,479) | 31,584 | (99,895)
+Down 200 basis points | (262,496) | 63,169 | (199,327)
+Down 300 basis points | (391,904) | 94,753 | (297,151)
+(1)Excludes the impact of incentive fees. See “Item 8. Financial Statements and Supplementary Data—Notes to Consolidated Financial Statements—Note 3. Agreements and Related Party Transactions” for further information.
+We may in the future hedge against interest rate fluctuations by using hedging instruments such as additional interest rate swaps, futures, options and forward contracts. While hedging activities may mitigate our exposure to adverse fluctuations in interest rates, certain hedging transactions that we may enter into in the future, such as interest rate swap agreements, may also limit our ability to participate in the benefits of changes in interest rates with respect to our portfolio investments.
+129
+Table of Contents
+

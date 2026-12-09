@@ -1,0 +1,15 @@
+# TCPC 10-Q period 2017-03-31 filed 2017-05-09 acc 0001567619-17-000933
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. At March 31, 2017, 83.5% of debt investments in our portfolio bore interest based on floating rates, such as LIBOR, EURIBOR, the Federal Funds Rate or the Prime Rate. The interest rates on such investments generally reset by reference to the current market index after one to six months. At March 31, 2017, the percentage of floating rate debt investments in our portfolio that bore interest based on an interest rate floor was 74.6%. Floating rate investments subject to a floor generally reset by reference to the current market index after one to six months only if the index exceeds the floor.
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We assess our portfolio companies periodically to determine whether such companies will be able to continue making interest payments in the event that interest rates increase. There can be no assurances that the portfolio companies will be able to meet their contractual obligations at any or all levels of increases in interest rates.
+56
+Table of Contents
+Based on our March 31, 2017 balance sheet, the following table shows the annual impact on net investment income (excluding the related incentive compensation impact) of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+Basis Point Change | Interest income | Interest Expense | Net Investment Income
+Up 300 basis points | 36,089,022 | (11,175,000 | 24,914,022
+Up 200 basis points | 24,658,655 | (7,450,000 | 17,208,655
+Up 100 basis points | 13,228,288 | (3,725,000 | 9,503,288
+Down 100 basis points | (4,996,806 | 3,725,000 | (1,271,806
+Down 200 basis points | (5,409,097 | 4,226,758 | (1,182,339
+Down 300 basis points | (5,409,097 | 4,226,758 | (1,182,339
+

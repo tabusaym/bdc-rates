@@ -1,0 +1,11 @@
+# GAIN 10-Q period 2023-09-30 filed 2023-11-01 acc 0001321741-23-000026
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market changes that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the general economy, including public health emergencies; overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The primary risk we believe we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment income is dependent upon the difference between the rates at which we borrow funds, such as under the Credit Facility (which is variable) and our unsecured notes (which are fixed), and the rates at which we invest those funds. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We use a combination of debt and equity capital to finance our investing activities. We may use interest rate risk management techniques to limit our exposure to interest rate fluctuations. Such techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act.
+We target to have approximately 90% of the loans in our portfolio at variable rates or variable rates with a floor mechanism, and up to approximately 10% at fixed rates. As of September 30, 2023 and March 31, 2023, all of our variable-rate loans have rates associated with the current 30-day SOFR rate and 30-day LIBOR rate, respectively, and our total debt investment portfolio consisted of the following breakdown based on the principal balance:
+Rates: | September 30, 2023 | March 31, 2023
+Variable rates with a floor | 100.0 | 100.0
+Fixed rates | — | —
+Total | 100.0 | 100.0
+There have been no material changes in the quantitative and qualitative market risk disclosures during the six months ended September 30, 2023 from those included in our Annual Report.
+

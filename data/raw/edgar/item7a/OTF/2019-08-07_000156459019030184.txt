@@ -1,0 +1,21 @@
+# OTF 10-Q period 2019-06-30 filed 2019-08-07 acc 0001564590-19-030184
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including valuation risk and interest rate risk.
+Valuation Risk
+We have invested, and plan to continue to invest, primarily in illiquid debt and equity securities of private companies. Most of our investments will not have a readily available market price, and therefore, we will value these investments at fair value as determined in good faith by our Board, based on, among other things, the input of the Adviser, our Audit Committee and independent third-party valuation firm(s) engaged at the direction of the Board, and in accordance with our valuation policy. There is no single standard for determining fair value. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we may realize amounts that are different from the amounts presented and such differences could be material.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. We intend to fund portions of our investments with borrowings, and at such time, our net investment income will be affected by the difference between the rate at which we invest and the rate at which we borrow. Accordingly, we cannot assure you that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of June 30, 2019, 97.0% of our debt investments based on fair value in our portfolio were at floating rates.
+Based on our Consolidated Statements of Assets and Liabilities as of June 30, 2019, the following table shows the annualized impact on net income of hypothetical base rate changes in interest rates on our debt investments (considering interest rate floors for floating rate instruments) assuming each floating rate investment is subject to 3-month LIBOR and there are no changes in our investment and borrowing structure:
+($ in millions) | Interest Income | Interest Expense | Net Income
+Up 300 basis points | 31.6 | 19.5 | 12.1
+Up 200 basis points | 21.1 | 13.0 | 8.1
+Up 100 basis points | 10.5 | 6.5 | 4.0
+Down 100 basis points | (10.5 | (6.5 | (4.0
+Down 200 basis points | (14.4 | (13.0 | (1.4
+Down 300 basis points | (14.7 | (15.1 | 0.4
+We may in the future hedge against interest rate fluctuations by using hedging instruments such as interest rate swaps, futures, options, and forward contracts. While hedging activities may mitigate our exposure to adverse fluctuations in interest rates, certain hedging transactions that we may enter into in the future, such as interest rate swap agreements, may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio investments.
+47
+Currency Risk
+From time to time, we may make investments that are denominated in a foreign currency. These investments are translated into U.S. dollars at each balance sheet date, exposing us to movements in foreign exchange rates. We may employ hedging techniques to minimize these risks, but we cannot assure you that such strategies will be effective or without risk to us. We may seek to utilize instruments such as, but not limited to, forward contracts to seek to hedge against fluctuations in the relative values of our portfolio positions from changes in currency exchange rates. We also have the ability to borrow in certain foreign currencies under our credit facilities. Instead of entering into a foreign currency forward contract in connection with loans or other investments we have made that are denominated in a foreign currency, we may borrow in that currency to establish a natural hedge against our loan or investment. To the extent the loan or investment is based on a floating rate other than a rate under which we can borrow under our credit facilities, we may seek to utilize interest rate derivatives to hedge our exposure to changes in the associated rate.
+

@@ -1,0 +1,248 @@
+# FSK 10-Q period 2014-06-30 filed 2014-08-14 acc 0001193125-14-310264
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates. As of June 30, 2014, 71.2% of our portfolio investments (based on fair value) paid variable interest rates, 22.9% paid
+fixed interest rates, 2.5% were income producing equity or other investments, and the remaining 3.4% consisted of non-income producing equity or other investments. A rise in the general level of interest rates can be expected to lead to higher
+interest rates applicable to any variable rate investments we hold and to declines in the value of any fixed rate investments we hold. However, many of our variable rate investments provide for an interest rate floor, which may prevent our interest
+income from increasing until benchmark interest rates increase beyond a threshold amount. To the extent that a substantial portion of our investments may be in variable rate investments, an increase in interest rates beyond this threshold would make
+it easier for us to meet or exceed the hurdle rate applicable to the subordinated incentive fee on income, and may result in a substantial increase in our net investment income and to the amount of incentive fees payable to FB Advisor with respect
+to our increased pre-incentive fee net investment income.
+Pursuant to the terms of the Arch Street credit facility, the Broad
+Street credit facility, the ING credit facility and the Walnut Street credit facility, Arch Street, Broad Street, the Company and Walnut Street, respectively, borrow at a floating rate based on a benchmark interest rate. Under the terms of the JPM
+Facility, Race Street pays interest to JPM at a fixed rate. To the extent that any present or future credit facilities or other financing arrangements that we or any of our subsidiaries enter into are based on a floating interest rate, we will be
+subject to risks relating to changes in market interest rates. In periods of rising interest rates when we or our subsidiaries have such debt outstanding, or financing arrangements in effect, our interest expense would increase, which could reduce
+our net investment income, especially to the extent we hold fixed rate investments.
+The following table shows the effect over
+a twelve month period of changes in interest rates on our interest income, interest expense and net interest income, assuming no changes in the composition of our investment portfolio, including the accrual status of our investments, and our
+borrowing arrangements in effect as of June 30, 2014 (dollar amounts are presented in thousands):
+Basis Point Change in Interest Rates | Increase(Decrease)in InterestIncome | Increase(Decrease)in InterestExpense | Increase(Decrease) inNet InterestIncome | PercentageChange in NetInterest Income
+Down 25 basis points | (866 | (2,176 | 1,310 | 0.4
+No change | — | — | — | —
+Up 100 basis points | 5,000 | 8,702 | (3,702 | (1.0 | )%
+Up 300 basis points | 60,835 | 26,107 | 34,728 | 9.8
+Up 500 basis points | 119,784 | 43,512 | 76,272 | 21.6
+We expect that our long-term investments will be financed primarily with equity and debt. If deemed
+prudent, we may use interest rate risk management techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act. Adverse
+developments resulting from changes in interest rates or hedging transactions could have a material adverse effect on our business, financial condition and results of operations. During the six months ended June 30, 2014 and 2013, we did not
+engage in interest rate hedging activities.
+In addition, we may have risk regarding portfolio valuation. See “Item 2.
+Management’s Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies—Valuation of Portfolio Investments.”
+Item | 4. Controls and Procedures.
+As required by Rule 13a-15(b) under the Exchange Act, we carried out an evaluation, under the supervision and with the participation of our management, including the chief executive officer and chief
+financial officer, of
+83
+Table of Contents
+the effectiveness of the design and operation of our disclosure controls and procedures as of June 30, 2014. Based on the foregoing, our chief executive officer and chief financial officer
+concluded that our disclosure controls and procedures were effective to provide reasonable assurance that we would meet our disclosure obligations.
+There was no change in our internal control over financial reporting (as defined in Rules 13a-15(f) or 15d-15(f) of the Exchange Act) that occurred during the three month period ended June 30, 2014
+that has materially affected, or is reasonably likely to materially affect, our internal control over financial reporting.
+84
+Table of Contents
+PART II—OTHER INFORMATION
+Item | 1. Legal Proceedings.
+We
+are not currently subject to any material legal proceedings, and, to our knowledge, no material legal proceedings are threatened against us. From time to time, we may be party to certain legal proceedings in the ordinary course of business,
+including proceedings relating to the enforcement of our rights under contracts with our portfolio companies. While the outcome of any legal proceedings cannot be predicted with certainty, we do not expect that any such proceedings will have a
+material adverse effect upon our financial condition or results of operations.
+Item | 1A. Risk Factors.
+Investing in our common stock involves a number of significant risks. In addition to the other information contained in this quarterly
+report on Form 10-Q, investors should consider carefully the risk factors set forth in our annual report on Form 10-K for the year ended December 31, 2013 and our additional filings with the SEC before making an investment in our common stock.
+Risks Related to Our Business and Structure
+Pending legislation may allow us to incur additional leverage.
+As a
+BDC, we are generally not permitted to incur indebtedness unless immediately after such borrowing we have an asset coverage for total borrowings of at least 200% (i.e., the amount of debt may not exceed 50% of the value of our assets). Recent
+legislation introduced in the U.S. House of Representatives, if passed, would modify this section of the 1940 Act and increase the amount of debt that BDCs may incur by modifying the percentage from 200% to 150%. Even if this legislation does not
+pass, similar legislation may pass that permits us to incur additional leverage under the 1940 Act. As a result, we may be able to incur additional indebtedness in the future and therefore the risk of an investment in our common stock may increase.
+Risks Related to FB Advisor and Its Affiliates
+FB Advisor’s liability is limited under the July 2014 investment advisory agreement and the administration agreement, and we are required to indemnify it against certain liabilities, which may
+lead it to act in a riskier manner on our behalf than it would when acting for its own account.
+Pursuant to the July
+2014 investment advisory agreement and administration agreement, FB Advisor and its officers, managers, partners, members (and their members, including the owners of their members), agents, employees, controlling persons and any other person or
+entity affiliated with FB Advisor will not be liable to us for their acts under the July 2014 investment advisory agreement or the administration agreement, as applicable, absent willful misfeasance, bad faith or gross negligence in the performance
+of their duties. We have agreed to indemnify, defend and protect FB Advisor and its officers, managers, partners, members (and their members, including the owners of their members), agents, employees, controlling persons and any other person or
+entity affiliated with FB Advisor with respect to all damages, liabilities, costs and expenses resulting from acts of FB Advisor not arising out of willful misfeasance, bad faith or gross negligence in the performance of their duties under the July
+2014 investment advisory agreement or the administration agreement, as applicable. These protections may lead FB Advisor to act in a riskier manner when acting on our behalf than it would when acting for its own account.
+Risks Related to Our Investments
+There may be circumstances where our debt investments could be subordinated to claims of other creditors or we could be subject to lender liability
+claims.
+If one of our portfolio companies were to go bankrupt, depending on the facts and circumstances, including the
+extent to which we actually provided managerial assistance to that portfolio company, a bankruptcy court
+85
+Table of Contents
+might recharacterize our debt investment and subordinate all or a portion of our claim to that of other creditors. In situations where a bankruptcy carries a high degree of political
+significance, our legal rights may be subordinated to other creditors. We may also be subject to lender liability claims for actions taken by us with respect to a borrower’s business or in instances where we exercise control over the borrower
+or render significant managerial assistance.
+We may from time to time enter into total return swaps, credit default swaps or other
+derivative transactions which expose us to certain risks, including credit risk, market risk, liquidity risk and other risks similar to those associated with the use of leverage.
+We may from time to time enter into total return swaps, credit default swaps or other derivative transactions that seek to modify or
+replace the investment performance of a particular reference security or other asset. These transactions are typically individually negotiated, non-standardized agreements between two parties to exchange payments, with payments generally calculated
+by reference to a notional amount or quantity. Swap contracts and
+similar derivative contracts are not traded on exchanges; rather, banks and
+dealers act as principals in these markets. These investments may present risks in excess of those resulting from the referenced security or other asset. Because these transactions are not an acquisition of the referenced security or other asset
+itself, the investor has no right directly to enforce compliance with the terms of the referenced security or other asset and has no voting or other consensual rights of ownership with respect to the referenced security or other asset. In the event
+of insolvency of a counterparty, we will be treated as a general creditor of the counterparty and will have no claim of title with respect to the referenced security or other asset.
+A total return swap is a contract in which one party agrees to make periodic payments to another party based on the change in the market
+value of the referenced security or other assets underlying the total return swap during a specified period, in return for periodic payments based on a fixed or variable interest rate.
+A total return swap is subject to market risk, liquidity risk and risk of imperfect correlation between the value of the total return
+swap and the debt obligations underlying the total return swap. In addition, we may incur certain costs in connection with a total return swap that could in the aggregate be significant.
+A credit default swap is a contract in which one party buys or sells protection against a credit event with respect to an issuer, such as
+an issuer’s failure to make timely payments of interest or principal on its debt obligations, bankruptcy or restructuring during a specified period. Generally, if we sell credit protection using a credit default swap, we will receive fixed
+payments from the swap counterparty and if a credit event occurs with respect to the applicable issuer, we will pay the swap counterparty par for the issuer’s defaulted debt securities and the swap counterparty will deliver the defaulted debt
+securities to us. Generally, if we buy credit protection using a credit default swap, we will make fixed payments to the counterparty and if a credit event occurs with respect to the applicable issuer, we will deliver the issuer’s defaulted
+securities underlying the swap to the swap counterparty and the counterparty will pay us par for the defaulted securities. Alternatively, a credit default swap may be cash settled and the buyer of protection would receive the difference between the
+par value and the market value of the issuer’s defaulted debt securities from the seller of protection.
+Credit default
+swaps are subject to the credit risk of the underlying issuer. If we are selling credit protection, there is a risk that we will not properly assess the risk of the underlying issuer, a credit event will occur and we will have to pay the
+counterparty. If we are buying credit protection, there is a risk that we will not properly assess the risk of the underlying issuer, no credit event will occur and we will receive no benefit for the premium paid.
+A derivative transaction is also subject to the risk that a counterparty will default on its payment obligations thereunder or that we
+will not be able to meet our obligations to the counterparty. In some cases, we may post collateral to secure our obligations to the counterparty, and we may be required to post additional collateral upon the occurrence of certain events such as a
+decrease in the value of the reference security or other asset. In some cases, the counterparty may not collateralize any of its obligations to us.
+86
+Table of Contents
+Derivative investments effectively add leverage to a portfolio by providing investment
+exposure to a security or market without owning or taking physical custody of such security or investing directly in such market. In addition to the risks described above, such arrangements are subject to risks similar to those associated with the
+use of leverage. See “Item 1A. Risk Factors—Risks Related to Debt Financing” in our annual report on Form 10-K for the fiscal year ended December 31, 2013.
+Risks Related to Debt Financing
+We currently use borrowed funds to make investments
+and are exposed to the typical risks associated with leverage.
+Borrowings and other types of financing, also known as
+leverage, magnify the potential for gain or loss on amounts invested and, therefore, increase the risks associated with investing in our securities. Our and our special purpose financing subsidiaries’ lenders and debt holders have fixed dollar
+claims on our and their assets that are superior to the claims of our common stockholders or any preferred stockholders. If the value of our assets increases, then leverage would cause the net asset value to increase more sharply than it would have
+had we not leveraged. Conversely, if the value of our assets decreases, leverage would cause net asset value to decline more sharply than it otherwise would have had we not leveraged. Similarly, any increase in our income in excess of consolidated
+interest payable on the borrowed funds would cause our net income to increase more than it would without the leverage, while any decrease in our income would cause net income to decline more sharply than it would have had we not borrowed. Such a
+decline could negatively affect our ability to make distributions to holders of our common stock. Leverage is generally considered a speculative investment technique.
+The agreements governing certain of our and our special purpose financing subsidiaries’ debt instruments require us and our subsidiaries to comply with certain financial and operational covenants.
+These covenants require us and our subsidiaries to, among other things, maintain certain financial ratios, including asset coverage and minimum stockholders’ equity. As of June 30, 2014, we and our subsidiaries were in compliance with
+these covenants. However, our and their continued compliance with these covenants depends on many factors, some of which are beyond our and their control. In the event of deterioration in the capital markets and pricing levels subsequent to this
+period, net unrealized depreciation in our and our subsidiaries’ portfolio may increase in the future. Absent an amendment to our financing facilities, continued unrealized depreciation in our and our subsidiaries’ investment portfolio
+could result in non-compliance with certain covenants.
+Accordingly, there can be no assurance that we and our subsidiaries
+will continue to comply with these covenants. Failure to comply with these covenants would result in a default which, if we and our subsidiaries were unable to obtain a waiver from the debt holders, could accelerate repayment under any or all of our
+and their debt instruments and thereby have a material adverse impact on our liquidity, financial condition, results of operations and ability to pay distributions.
+Our and our subsidiaries’ current and future debt securities are and may be governed by indentures or other instruments containing covenants restricting our and their operating flexibility. We, and
+indirectly our stockholders, bear the cost of issuing and servicing such securities. Any convertible or exchangeable securities that we issue in the future may have rights, preferences and privileges more favorable than those of our common stock.
+87
+Table of Contents
+Risks Related to Investment in Our Common Stock
+We may again obtain the approval of our stockholders to issue shares of our common stock at prices below the then current net asset value per share
+of our common stock. If we receive such approval from stockholders in the future, we may issue shares of our common stock at a price below the then current net asset value per share of common stock. Any such issuance could materially dilute your
+interest in our common stock and reduce our net asset value per share.
+On July 17, 2014 we obtained the approval
+of our stockholders to issue shares of common stock at prices below the then current net asset value of our common stock. We may again obtain the approval of our stockholders to issue shares of our common stock at prices below the then current net
+asset value per share of our common stock in one or more offerings for a twelve-month period. Such approval may allow us to access the capital markets in a way that we typically are unable to do as a result of restrictions that, absent stockholder
+approval, apply to BDCs under the 1940 Act.
+Any sale or other issuance of shares of our common stock at a price below net
+asset value per share would result in an immediate dilution to your interest in our common stock and a reduction of our net asset value per share. This dilution would occur as a result of a proportionately greater decrease in a stockholder’s
+interest in our earnings and assets and voting interest in us than the increase in our assets resulting from such issuance. Because the number of future shares of common stock that may be issued below our net asset value per share and the price and
+timing of such issuances are not currently known, we cannot predict the actual dilutive effect of any such issuance. We also cannot determine the resulting reduction in our net asset value per share of any such issuance at this time. We caution you
+that such effects may be material, and we undertake to describe the material risks and dilutive effects of any offering that we make at a price below our then current net asset value in the future in a prospectus supplement issued in connection with
+any such offering.
+If we issue preferred stock, debt securities or convertible debt securities, the net asset value and market value of
+our common stock may become more volatile.
+We cannot assure you that the issuance of preferred stock, debt securities
+or convertible debt securities would result in a higher yield or return to the holders of our common stock. The issuance of preferred stock, debt securities or convertible debt securities would likely cause the net asset value and market value of
+our common stock to become more volatile. If the dividend rate on the preferred stock, or the interest rate on the debt securities, were to approach the net rate of return on our investment portfolio, the benefit of leverage to the holders of our
+common stock would be reduced. If the dividend rate on the preferred stock, or the interest rate on the debt securities, were to exceed the net rate of return on our portfolio, the use of leverage would result in a lower rate of return to the
+holders of common stock than if we had not issued the preferred stock or debt securities. Any decline in the net asset value of our investment would be borne entirely by the holders of our common stock. Therefore, if the market value of our
+portfolio were to decline, the leverage would result in a greater decrease in net asset value to the holders of our common stock than if we were not leveraged through the issuance of preferred stock. This decline in net asset value would also tend
+to cause a greater decline in the market price for our common stock.
+There is also a risk that, in the event of a sharp
+decline in the value of our net assets, we would be in danger of failing to maintain required asset coverage ratios which may be required by the preferred stock, debt securities, convertible debt or units or of a downgrade in the ratings of the
+preferred stock, debt securities, convertible debt or units or our current investment income might not be sufficient to meet the dividend requirements on the preferred stock or the interest payments on the debt securities. In order to counteract
+such an event, we might need to liquidate investments in order to fund redemption of some or all of the preferred stock, debt securities or convertible debt. In addition, we would pay (and the holders of our common stock would bear) all costs and
+expenses relating to the issuance and ongoing maintenance of the preferred stock, debt securities, convertible debt or any combination of these securities. Holders of preferred stock, debt securities or convertible debt may have different interests
+than holders of common stock and may at times have disproportionate influence over our affairs.
+88
+Table of Contents
+Item | 2. Unregistered Sales of Equity Securities and Use of Proceeds.
+The table below provides information concerning our repurchases of shares of our common stock during the three months ended June 30, 2014 pursuant to our listing tender offer.
+Period | Total Number ofShares Purchased | AveragePrice Paidper Share | Total Number ofShares Purchased asPart of PubliclyAnnounced Plans orPrograms | Maximum Number ofShares that May YetBe Purchased Underthe Plans or Programs
+April 1 to April 30, 2014 | — | — | — | —
+May 1 to May 31, 2014 | — | — | — | —
+June 1 to June 30, 2014 | 23,255,813 | 10.75 | 23,255,813 | (1
+Total | 23,255,813 | 10.75 | 23,255,813 | (1
+(1) | On April 16, 2014, we commenced the listing tender offer to purchase for cash up to $250,000 in value of our shares of common stock from stockholders. The listing tender offer expired at 5:00 p.m., New York City time, on May 28, 2014. On June 4, 2014, we accepted for purchase 23,255813 shares of common stock pursuant to the listing tender offer. See Note 3 to our unaudited consolidated financial statements contained in this quarterly report on Form 10-Q for a more detailed discussion of the terms of our listing tender offer.
+Item | 3. Defaults upon Senior Securities.
+Not applicable.
+Item | 4. Mine Safety Disclosures.
+Not applicable.
+Item | 5. Other Information.
+Not applicable.
+Item | 6. Exhibits.
+3.1 | Second Articles of Amendment and Restatement of FS Investment Corporation. (Incorporated by reference to Exhibit 3.1 to the Company’s Current Report on Form 8-K filed on April 16, 2014.)
+3.2 | Second Amended and Restated Bylaws of FS Investment Corporation. (Incorporated by reference to Exhibit 3.2 to the Company’s Current Report on Form 8-K filed on April 16, 2014.)
+4.1 | Distribution Reinvestment Plan, effective as of June 2, 2014. (Incorporated by reference to Exhibit 4.1 to the Company’s Current Report on Form 8-K filed on May 23, 2014.)
+4.2* | Indenture, dated as of July 14, 2014, by and between the Company and U.S. Bank National Association, as trustee.
+4.3 | First Supplemental Indenture, dated as of July 14, 2014, relating to the 4.000% Notes due 2019, by and between the Company and U.S. Bank National Association, as trustee. (Incorporated by reference to Exhibit 4.2 to the Company’s Current Report on Form 8-K filed on July 15, 2014.)
+4.4 | Form of 4.000% Notes due 2019. (Incorporated by reference to Exhibit 4.2 to the Company’s Current Report on Form 8-K filed on July 15, 2014.)
+89
+Table of Contents
+10.1 | Amended and Restated Investment Advisory Agreement, dated as of April 16, 2014, by and between FS Investment Corporation and FB Income Advisor, LLC. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on April 16, 2014.)
+10.2 | Amended and Restated Investment Advisory Agreement, dated as of July 17, 2014, by and between FS Investment Corporation and FB Income Advisor, LLC. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on July 22, 2014.)
+10.3 | Administration Agreement, dated as of April 16, 2014, by and between FS Investment Corporation and FB Income Advisor, LLC. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on April 16, 2014.)
+10.4 | Investment Sub-advisory Agreement, dated as of April 13, 2008, by and between FB Income Advisor, LLC and GSO / Blackstone Debt Funds Management LLC. (Incorporated by reference to Exhibit (g)(2) filed with Amendment No. 2 to the Company’s registration statement on Form N-2 (File No. 333-149374) filed on June 19, 2008.)
+10.5 | Investment Advisory and Administrative Services Agreement, dated as of February 12, 2008, by and between the Company and FB Income Advisor, LLC. (Incorporated by reference to Exhibit (g) filed with the Company’s registration statement on Form N-2 (File No. 333-149374) filed on February 25, 2008.)
+10.6 | Custodian Agreement, dated as of November 14, 2011, by and between the Company and State Street Bank and Trust Company. (Incorporated by reference to Exhibit 10.9 filed with the Company’s Quarterly Report on Form 10-Q for the quarterly period ended September 30, 2011 filed on November 14, 2011.)
+10.7 | Amended and Restated Credit Agreement, dated as of January 28, 2011, by and between Broad Street Funding LLC and Deutsche Bank AG, New York Branch. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on February 1, 2011.)
+10.8 | Fourth Amendment to Credit Agreement, dated as of March 23, 2012, by and between Broad Street Funding LLC and Deutsche Bank AG, New York Branch. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on March 27, 2012.)
+10.9 | Fifth Amendment to Credit Agreement, dated as of March 22, 2013, by and between Broad Street Funding LLC and Deutsche Bank AG, New York Branch. (Incorporated by reference to Exhibit 10.12 to the Company’s Annual Report on Form 10-K for the year ended December 31, 2012 filed on March 28, 2013.)
+10.10 | Sixth Amendment to Credit Agreement, dated as of December 20, 2013, by and between Broad Street Funding LLC and Deutsche Bank AG, New York Branch. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on December 24, 2013.)
+10.11 | Asset Contribution Agreement, dated as of March 10, 2010, by and between the Company and Broad Street Funding LLC. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on March 16, 2010.)
+10.12 | First Amendment to Asset Contribution Agreement, dated as of June 17, 2010, by and between the Company and Broad Street Funding LLC. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on July 19, 2010.)
+10.13 | Investment Management Agreement, dated as of March 10, 2010, by and between the Company and Broad Street Funding LLC. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on March 16, 2010.)
+10.14 | Amended and Restated Security Agreement, dated as of January 28, 2011, by and between Broad Street Funding LLC and Deutsche Bank AG, New York Branch. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on February 1, 2011.)
+90
+Table of Contents
+10.15 | Termination Acknowledgement (TRS), dated as of August 29, 2012, by and between Arch Street Funding LLC and Citibank, N.A. (Incorporated by reference to Exhibit 10.6 to the Company’s Current Report on Form 8-K filed on August 31, 2012.)
+10.16 | Amended and Restated Investment Management Agreement, dated as of August 29, 2012, by and between the Company and Arch Street Funding LLC. (Incorporated by reference to Exhibit 10.5 to the Company’s Current Report on Form 8-K filed on August 31, 2012.)
+10.17 | Asset Transfer Agreement, dated as of July 21, 2011, by and between the Company and Locust Street Funding LLC. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on July 27, 2011.)
+10.18 | Amendment No. 1 to Asset Transfer Agreement, dated as of February 15, 2012, by and between the Company and Locust Street Funding LLC. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on February 21, 2012.)
+10.19 | Amended and Restated Asset Transfer Agreement, dated as of September 26, 2012, by and between the Company and Locust Street Funding LLC. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.20 | Loan Agreement, dated as of August 29, 2012 and amended as of March 31, 2014, by and between Arch Street Funding LLC, the financial institutions and other lenders from time to time party thereto and Citibank, N.A., as administrative agent. (Incorporated by reference to Exhibit 10.4 to the Company’s Current Report on Form 8-K filed on April 4, 2014.)
+10.21 | Account Control Agreement, dated as of August 29, 2012, by and between Arch Street Funding LLC, Citibank, N.A. and Virtus Group, LP. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on August 31, 2012.)
+10.22 | Security Agreement, dated as of August 29, 2012, by and between Arch Street Funding LLC and Citibank, N.A. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on August 31, 2012.)
+10.23 | Agreement and Plan of Merger, dated as of August 29, 2012, by and among Arch Street Funding LLC, Benjamin Loan Funding LLC, Benjamin 2 Loan Funding LLC, Citibank, N.A. and Citibank Financial Products Inc. (Incorporated by reference to Exhibit 10.4 to the Company’s Current Report on Form 8-K filed on August 31, 2012.)
+10.24 | Indenture, dated as of July 21, 2011, by and between Locust Street Funding LLC and Citibank, N.A., as trustee. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on July 27, 2011.)
+10.25 | Supplemental Indenture No. 1, dated as of February 15, 2012, by and between Locust Street Funding LLC and Citibank, N.A. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on February 21, 2012.)
+10.26 | Amended and Restated Indenture, dated as of September 26, 2012, by and between Locust Street Funding LLC and Citibank, N.A., as trustee. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.27 | Supplemental Indenture No. 1, dated as of April 23, 2013, by and between Locust Street Funding LLC and Citibank, N.A., as trustee. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on April 26, 2013.)
+10.28 | Locust Street Funding LLC Class A Floating Rate Secured Note, due 2021. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on February 21, 2012.)
+10.29 | Locust Street Funding LLC Class A Floating Rate Secured Note, due 2023. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+91
+Table of Contents
+10.30 | Locust Street Funding LLC Class A Floating Rate Secured Note, due 2024. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on April 26, 2013.)
+10.31 | TBMA/ISMA 2000 Amended and Restated Global Master Repurchase Agreement by and between JPMorgan Chase Bank, N.A., London Branch and Race Street Funding LLC, together with the related Annex and Amended and Restated Confirmation thereto, each dated as of September 26, 2012. (Incorporated by reference to Exhibit 10.4 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.32 | TBMA/ISMA 2000 Amended and Restated Global Master Repurchase Agreement, by and between JPMorgan Chase Bank, N.A., London Branch and Race Street Funding LLC, together with the related Annex and Amended and Restated Confirmation thereto, each dated as of April 23, 2013. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on April 26, 2013.)
+10.33 | Amended and Restated Confirmation, dated as of February 15, 2012, by and between Race Street Funding LLC and JPMorgan Chase Bank, N.A., London Branch. (Incorporated by reference to Exhibit 10.4 to the Company’s Current Report on Form 8-K filed on February 21, 2012.)
+10.34 | Revolving Credit Agreement, dated as of July 21, 2011, by and between the Company and Race Street Funding LLC. (Incorporated by reference to Exhibit 10.5 to the Company’s Current Report on Form 8-K filed on July 27, 2011.)
+10.35 | Amendment to Credit Agreement, dated as of September 26, 2012, by and between Race Street Funding LLC and the Company. (Incorporated by reference to Exhibit 10.5 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.36 | Asset Transfer Amendment, dated as of September 26, 2012, by and between the Company and Race Street Funding LLC. (Incorporated by reference to Exhibit 10.6 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.37 | Amendment Agreement, dated as of October 24, 2013, by and between JPMorgan Chase Bank, N.A., London Branch and Race Street Funding LLC. (Incorporated by references to Exhibit 10.1 to the Company’s Current Report in Form 8-K filed on October 28, 2013.)
+10.38 | Amended and Restated Collateral Management Agreement, dated as of September 26, 2012, by and between Locust Street Funding LLC and the Company. (Incorporated by reference to Exhibit 10.7 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.39 | Amended and Restated Collateral Administration Agreement, dated as of September 26, 2012, by and among Locust Street Funding LLC, the Company and Virtus Group, LP. (Incorporated by reference to Exhibit 10.8 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.40 | Collateral Management Agreement, dated as of September 26, 2012, by and between Race Street Funding LLC and the Company. (Incorporated by reference to Exhibit 10.9 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.41 | Loan and Servicing Agreement, dated as of May 17, 2012, by and among Walnut Street Funding LLC, Wells Fargo Securities, LLC, Wells Fargo Bank, National Association, and the other lender parties thereto. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on May 18, 2012.)
+10.42 | Amendment No. 1 to Loan and Servicing Agreement, dated as of March 11, 2014, by and among Walnut Street Funding LLC, Wells Fargo Securities, LLC and Wells Fargo Bank, National Association. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on March 12, 2014).
+10.43 | Purchase and Sale Agreement, dated as of May 17, 2012, by and between the Company and Walnut Street Funding LLC. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on May 18, 2012.)
+92
+Table of Contents
+10.44 | Collateral Management Agreement, dated as of May 17, 2012, by and between the Company and Walnut Street Funding LLC. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on May 18, 2012.)
+10.45 | Securities Account Control Agreement, dated as of May 17, 2012, by and between Walnut Street Funding LLC and Wells Fargo Bank, National Association. (Incorporated by reference to Exhibit 10.4 to the Company’s Current Report on Form 8-K filed on May 18, 2012.)
+10.46 | Senior Secured Revolving Credit Agreement, dated as of April 3, 2014, by and among FS Investment Corporation, ING Capital LLC, as administrative agent, and the lenders party thereto. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on April 4, 2014.)
+10.47 | Guarantee, Pledge and Security Agreement, dated as of April 3, 2014, by and among FS Investment Corporation, ING Capital LLC, as revolving administrative agent and collateral agent, the subsidiary guarantors party thereto and each financing agent and designated indebtedness holder party thereto. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on April 4, 2014.)
+10.48 | Control Agreement, dated as of April 3, 2014, by and among FS Investment Corporation, ING Capital LLC, as collateral agent, and State Street Bank and Trust Company. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on April 4, 2014.)
+10.49 | Trademark License Agreement, dated as of April 16, 2014, by and between FS Investment Corporation and Franklin Square Holdings, L.P. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on April 16, 2014.)
+31.1* | Certification of Chief Executive Officer pursuant to Rule 13a-14 of the Securities Exchange Act of 1934, as amended.
+31.2* | Certification of Chief Financial Officer pursuant to Rule 13a-14 of the Securities Exchange Act of 1934, as amended.
+32.1* | Certification of Chief Executive Officer and Chief Financial Officer pursuant to Section 1350, Chapter 63 of Title 18, United States Code, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002.
+* | Filed herewith.
+93
+Table of Contents
+SIGNATURES
+Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its
+behalf by the undersigned thereunto duly authorized on August 14, 2014.
+FS INVESTMENT CORPORATION
+By: | /s/ Michael C. Forman
+Michael C. Forman Chief Executive Officer (Principal Executive Officer)
+By: | /s/ William Goebel
+William Goebel Chief Financial Officer (Principal Financial and Accounting Officer)
+94

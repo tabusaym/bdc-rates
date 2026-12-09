@@ -1,0 +1,17 @@
+# RAND 10-Q period 2018-03-31 filed 2018-05-02 acc 0001193125-18-147620
+Quantitative and Qualitative Disclosures about Market Risk
+Our investment activities
+contain elements of risk. Our investment portfolio consists of equity and debt securities in private companies and is subject to valuation risk. Because there is typically no public market for the equity and debt securities in which we invest, the
+valuation of the equity interests in the portfolio is stated at “fair value” as determined in good faith by our management and approved by our Board of Directors. This is in accordance with our investment valuation policy (see the
+discussion of valuation policy contained in “Note 3. Investments” in the consolidated financial statements contained in Item 1 of this report, which is hereby incorporated herein by reference.) In the absence of readily ascertainable
+market values, the estimated
+39
+value of the portfolio may differ significantly from the values that would be placed on the portfolio if a ready market for the investments existed. Any changes in valuation are recorded on the
+consolidated statement of operations as “Net change in unrealized depreciation on investments.”
+At times, a portion of our
+portfolio may include marketable securities traded in the over-the-counter market. In addition, there may be a portion of the portfolio for which no regular trading
+market exists. In order to realize the full value of a security, the market must trade in an orderly fashion or a willing purchaser must be available when a sale is to be made. Should an economic or other event occur that would not allow markets to
+trade in an orderly fashion, we may not be able to realize the fair value of our marketable investments or other investments in a timely manner.
+As of March 31, 2018 we did not have any off-balance sheet arrangements or hedging or similar
+derivative financial instrument investments.
+

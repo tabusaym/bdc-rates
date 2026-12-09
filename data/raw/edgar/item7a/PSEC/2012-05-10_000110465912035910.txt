@@ -1,0 +1,5 @@
+# PSEC 10-Q period 2012-03-31 filed 2012-05-10 acc 0001104659-12-035910
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates and equity price risk. Some of the loans in our portfolio have floating interest rates.
+We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of higher interest rates with respect to our portfolio of investments. During the three months ended March 31, 2012, we did not engage in hedging activities.
+

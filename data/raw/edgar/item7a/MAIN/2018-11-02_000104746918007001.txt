@@ -1,0 +1,28 @@
+# MAIN 10-Q period 2018-09-30 filed 2018-11-02 acc 0001047469-18-007001
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and
+our interest income from portfolio investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually
+monitor these risks. Our investment income will be affected by changes in various interest rates, including LIBOR and prime rates, to the extent that any debt investments include floating interest
+rates. The majority of our debt investments are made with either fixed interest rates or floating rates that are subject to contractual minimum interest rates for the term of the investment. As of
+September 30, 2018, approximately 72% of our debt investment portfolio (at cost) bore interest at floating rates, 93% of which were subject to contractual minimum interest rates. Our interest
+expense will be affected by changes in the published LIBOR rate in connection with our
+132
+Table of Contents
+Credit
+Facility; however, the interest rates on our outstanding SBIC debentures, 4.50% Notes due 2019 and 4.50% Notes due 2022, which comprise the majority of our outstanding debt, are fixed for the
+life of such debt. As of September 30, 2018, we had not entered into any interest rate hedging arrangements. The following table shows the approximate annualized increase or decrease in the
+components of net investment income due to hypothetical base rate changes in interest rates, assuming no changes in our investments and borrowings as of September 30, 2018.
+Basis Point Change | Increase (Decrease) in Interest Income | (Increase) Decrease in Interest Expense | Increase (Decrease) in Net Investment Income | Increase (Decrease) in Net Investment Income per Share
+(dollars in thousands)
+(50) | (6,301 | 1,250 | (5,051 | (0.08
+(25) | (3,172 | 625 | (2,547 | (0.04
+25 | 3,185 | (625 | 2,560 | 0.04
+50 | 6,370 | (1,250 | 5,120 | 0.08
+100 | 12,740 | (2,500 | 10,240 | 0.17
+200 | 25,480 | (5,000 | 20,480 | 0.34
+300 | 38,220 | (7,500 | 30,720 | 0.50
+400 | 50,960 | (10,000 | 40,960 | 0.67
+The
+hypothetical results would also be impacted by the changes in the amount of debt outstanding under our Credit Facility (with an increase (decrease) in the debt outstanding under the
+Credit Facility resulting in an (increase) decrease in the hypothetical interest expense).
+

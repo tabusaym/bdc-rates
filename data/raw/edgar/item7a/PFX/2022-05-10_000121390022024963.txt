@@ -1,0 +1,48 @@
+# PFX 10-Q period 2022-03-31 filed 2022-05-10 acc 0001213900-22-024963
+Quantitative and Qualitative Disclosures About Market Risk
+We
+are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding
+and our interest income from portfolio investments and cash and cash equivalents. Our investment income will be affected by changes in
+various interest rates, including LIBOR, to the extent our debt investments include floating interest rates. In the future, we expect
+other loans in our portfolio will have floating interest rates. In addition, U.S. and global capital markets and credit markets have
+experienced a higher level of stress due to the global COVID-19 pandemic, which has resulted in an increase in the level of volatility
+across such markets. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and
+forward contracts subject to the requirements of the 1940 Act. For six months ended March 31, 2022, we did not engage in hedging activities.
+65
+As
+of March 31, 2022, 70.4% of our income-bearing investment portfolio bore interest based on floating rates based upon fair
+value. A prolonged reduction in interest rates will reduce our gross investment income and could result in a decrease in our net investment
+income if such decreases in LIBOR or similar reference rates are not offset by a corresponding increase in the spread over LIBOR or similar
+reference rates that we earn on any portfolio investments, a decrease in our operating expenses, including with respect to any income
+incentive fee, or a decrease in the interest rate of our floating interest rate liabilities tied to LIBOR or similar reference rates.
+In contrast, a rise in the general level of interest rates can be expected to lead to higher interest rates applicable to any variable
+rate investments we hold and to declines in the value of any fixed rate investments we hold. In addition, a rise in interest rates may
+increase the likelihood that a portfolio company defaults on a loan. However, many of our variable rate investments provide for an interest
+rate floor, which may prevent our interest income from increasing until benchmark interest rates increase beyond a threshold amount.
+The composition of our floating rate debt investments by cash interest rate LIBOR floor as of March 31, 2022 was as follows (dollars
+in thousands):
+March 31, 2022
+LIBOR Floor | Fair Value | % of Floating Rate Portfolio
+Under 1% | 29,090 | 32.3
+1% to under 2% | 57,078 | 63.6
+2% to under 3% | - | -
+No Floor | 3,638 | 4.1
+Total | 89,806 | 100.0
+Based
+on our Consolidated Statements of Assets and Liabilities as of March 31, 2022, the following table (dollars in thousands) shows the approximate
+increase/(decrease) in components of net assets resulting from operations of hypothetical LIBOR base rate changes in interest rates,
+assuming no changes in our investment and capital structure.
+Change in Interest Rates | Increase (Decrease) Interest Income(1)(2) | (Increase) Decrease Interest Expense | Increase (Decrease) in Net Investment Income | Increase (Decrease) in Net Investment Income per Share
+($ in thousands)
+Down 100 basis points | (138 | - | (138 | (0.06
+Down 50 basis points | (108 | - | (108 | (0.04
+Down 25 basis points | (74 | - | (74 | (0.03
+Up 25 basis points | 315 | - | 315 | 0.13
+Up 50 basis points | 674 | - | 674 | 0.27
+Up 100 basis points | 1,393 | - | 1,393 | 0.57
+Up 200 basis points | 2,830 | - | 2,830 | 1.15
+Up 300 basis points | 4,267 | - | 4,267 | 1.74
+Up 400 basis points | 5,705 | - | 5,705 | 2.32
+(1) | Assumes no defaults or prepayments by portfolio companies during the three months ended March 31, 2022.
+(2) | Investments are assuming the March 31, 2022 ending 3 month LIBOR of 0.96%.
+

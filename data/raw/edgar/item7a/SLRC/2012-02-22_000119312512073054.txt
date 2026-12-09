@@ -1,0 +1,42 @@
+# SLRC 10-K period 2011-12-31 filed 2012-02-22 acc 0001193125-12-073054
+Quantitative and Qualitative Disclosure about Market Risk
+We are subject to financial market risks, including changes in interest rates. During the year ended December 31, 2011, certain of the loans in our portfolio had floating interest rates and our
+senior secured revolving credit facilities and Term Loan also bear floating rate interest. Interest rates on these loans are typically based on floating LIBOR and reset to current market rates every one to six months. A moderate change in interest
+rates would not have a material effect on our net investment income. However, we may hedge against interest rate fluctuations from time-to-time by using standard hedging instruments such as futures, options, swaps, caps and forward contracts subject
+to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of higher interest rates with respect to our portfolio of
+investments. During the year ended December 31, 2011, we purchased two 1.00% LIBOR caps on a total of $150 million of notional for 3 years. If during the three year contract period LIBOR exceeds 1.00%, we will receive payments from the
+counterparty equal to the difference between LIBOR and 1.00% on $150 million. The cost of the caps was $2.9 million.
+The
+following table quantifies the potential changes in interest income net of interest expense should interest rates increase by 100 or 200 basis points or decrease by 25 basis points. Investment income is calculated as revenue from loans and other
+lending investments held at December 31, 2011. Interest expense is calculated separately for each of our borrowings. For our floating rate $35 million Term Loan we use the balance and interest rate as of December 31, 2011 and adjust the
+interest rate based on the hypothetical changes below. For our floating rate credit facility we use the average balance for the year ended December 31, 2011 as it fluctuates with our periodic cash requirements and we calculate interest expense
+using the interest rate as of December 31, 2011 adjusted for the hypothetical changes in rates below. The base interest rate case assumes the rates on our portfolio investments remain as they were on December 31, 2011. All of the
+hypothetical calculations are based on a model of our portfolio for the twelve months subsequent to December 31, 2011 and assume no change to any input other than the underlying base interest rates. Actual results could differ significantly
+from those estimated in the table.
+Change in Interest Rates | Estimated PercentageChange in InterestIncome Net of InterestExpense(Unaudited)
+-25 Basis Points | 0.16
+Base Interest Rate | 0.00
++100 Basis Points | 0.05
++200 Basis Points | 0.59
+54
+Table of Contents
+We have exposure to foreign currencies (Euro, British Pound, Australian Dollar and Canadian
+Dollar) through various investments. These investments are converted into U.S. dollars at the balance sheet date, exposing us to movements in exchange rates. To limit our exposure to fluctuations in exchange rates, we enter into foreign exchange
+forward contracts or borrow in those currencies under our multi-currency revolving credit facility. Our foreign currency exchange contracts are short term contracts that are continuously rolled forward to hedge the longer term portfolio investments.
+The table below presents our exchange rate sensitive assets and liabilities as of December 31, 2011:
+Euro | British Pound | Australian Dollar | Canadian Dollar
+Portfolio Investments (Long)
+Par Amount, Fair Value for Equity (in Currency) | € | 16.3 | £ | 32.4 | 1.4 | 30.5
+Par Amount, Fair Value for Equity ($ in millions) | 21.1 | 50.3 | 1.5 | 30.0
+Fair Value ($ in millions) | 10.5 | 38.2 | 1.5 | 29.1
+Forward Contracts (Short)
+Notional Amount (in Currency) | € | 1.0 | £ | 13.0 | — | —
+Weighted Average Exchange Rate | 1.340 | 1.563 | — | —
+Contract Amount ($ in millions) | 1.3 | 20.3 | — | —
+Fair Value ($ in millions) | 0.0 | 0.1 | — | —
+Credit Facilities (Short)
+Par Amount (in Currency) | € | 16.0 | £ | 20.0 | — | 13.8
+Par Amount ($ in millions) | 20.7 | 31.1 | — | 13.6
+55
+Table of Contents
+

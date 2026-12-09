@@ -1,0 +1,18 @@
+# OXSQ 10-Q period 2011-09-30 filed 2011-11-09 acc 0001193125-11-304517
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, including changes in interest rates. As of September 30, 2011, three debt investments in our portfolio were at a fixed rate, and the remaining sixty-four
+debt investments were at variable rates, representing approximately $23.4 million and $336.0 million in principal debt, respectively. At September 30, 2011, $332.5 million of our variable rate investments were income producing. The variable
+rates are based upon the five-year Treasury note, the Prime rate or LIBOR, and, in the case of our bilateral investments, are generally reset annually, whereas our non-bilateral investments generally reset quarterly. We expect that future debt
+investments will generally be made at variable rates. Many of the variable rate investments contain floors.
+To illustrate the
+potential impact of a change in the underlying interest rate on our net increase in net assets resulting from operations, we have assumed a 1% increase or decrease in the underlying five-year Treasury note, the Prime rate or LIBOR, and no other
+change in our portfolio as of September 30, 2011. We have also assumed outstanding borrowings of $101,250,000. Under this analysis, net investment income would be essentially unchanged on an annual basis, due to the amount of investments in our
+portfolio which have implied floors that would be unaffected by a 1% change in the underlying interest rate. However, if the increase in rates was more significant, such as 5%, the net effect on the net increase in net assets resulting from
+operations would be an increase of approximately $7.0 million. To the extent that the rate underlying certain investments, as well as our borrowings, is at an historic low, it may not be possible for the underlying rate to decrease by 1% or 5%, and
+the impact of that reality is reflected in this analysis. Although management believes that this analysis is indicative of our existing interest rate sensitivity, it does not adjust for changes in the credit quality, size and composition of our
+portfolio, and other business developments, including a change in the level of our borrowings, that could affect the net increase in net assets resulting from operations. Accordingly, no assurances can be given that actual results would not differ
+materially from the results under this hypothetical analysis.
+We may in the future hedge against interest rate fluctuations
+by using standard hedging instruments such as futures, options and forward contracts. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower
+interest rates with respect to the investments in our portfolio with fixed interest rates.
+

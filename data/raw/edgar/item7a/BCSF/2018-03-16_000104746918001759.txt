@@ -1,0 +1,24 @@
+# BCSF 10-K period 2017-12-31 filed 2018-03-16 acc 0001047469-18-001759
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. We will generally invest in illiquid loans and securities
+including debt and equity securities of middle-market companies. Because we expect that there will not be a readily available market for many of the investments in our portfolio, we expect to value
+many of our portfolio investments at fair value as determined in good faith by the Board using a documented valuation policy and a consistently applied valuation process. Due to the inherent
+uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may differ significantly from the values that would have
+been used had a readily available market value existed for such investments, and the differences could be material.
+Assuming
+that the statement of financial condition as of December 31, 2017 were to remain constant and that we took no actions to alter our existing interest rate sensitivity,
+the following table shows the annualized impact of hypothetical base rate changes in interest rates.
+Change in Interest Rates | Increase (Decrease) in Interest Income | Increase (Decrease) in Interest Expense | Net Increase (Decrease) in Net Investment Income
+Down 25 basis points | (1,441,562 | (1,127,500 | (314,062
+Up 100 basis points | 5,797,903 | 4,510,000 | 1,287,903
+Up 200 basis points | 11,919,723 | 9,020,000 | 2,899,723
+Up 300 basis points | 18,092,192 | 13,530,000 | 4,562,192
+From
+time to time, we may make investments that are denominated in a foreign currency. These investments are translated into U.S. dollars at the balance sheet date, exposing us to
+movements in foreign exchange rates. We may employ hedging techniques to minimize these risks, but we cannot assure you that such strategies will be effective or without risk to us. We may seek to
+utilize instruments such as, but not limited to, forward contracts to seek to hedge against fluctuations in the relative values of our portfolio positions from changes in currency exchange rates. We
+also have the ability to borrow in certain foreign currencies under our Revolving Credit Agreement. Instead of entering into a foreign exchange forward contract in connection with loans or other
+investments we have made that are denominated in a foreign currency, we may borrow in that currency to establish a natural hedge against our loan or investment.
+99
+Table of Contents
+

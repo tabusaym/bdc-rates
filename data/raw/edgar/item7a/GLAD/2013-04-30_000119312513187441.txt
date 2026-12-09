@@ -1,0 +1,19 @@
+# GLAD 10-Q period 2013-03-31 filed 2013-04-30 acc 0001193125-13-187441
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK.
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and
+other market changes that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the
+general economy; overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The primary risk we believe we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment is dependent upon
+the difference between the rate at which we borrow funds and the rate at which we invest those funds. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net
+investment income. We use a combination of debt and equity capital to finance our investing activities. We may use interest rate risk management techniques from time to time to limit our exposure to interest rate fluctuations; however, we did not
+use any for the six months ended March 31, 2013 and 2012. Such techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act.
+Our target is to have approximately 10% of the debt investments in our portfolio at fixed rates, with approximately 90% made at variable rates. At March 31, 2013, our portfolio consisted of the
+following breakdown based on total principal balance of all outstanding debt investments:
+84.0% | variable rates with a floor
+4.8% | variable rates without a floor
+11.2% | fixed rates
+100.0% | total
+All of our variable-rate debt investments have rates generally associated with either the current LIBOR or prime rate.
+There have been no material changes in the quantitative and qualitative market risk disclosures for the six months ended March 31, 2013
+from that disclosed in our Annual Report on Form 10-K for the fiscal year ended September 30, 2012, as filed with the SEC on November 13, 2012.
+

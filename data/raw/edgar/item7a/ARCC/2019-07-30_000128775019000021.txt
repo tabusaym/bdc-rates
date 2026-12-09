@@ -1,0 +1,32 @@
+# ARCC 10-Q period 2019-06-30 filed 2019-07-30 acc 0001287750-19-000021
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of June 30, 2019, 84% of the total investments at fair value in our portfolio bore interest at variable rates (including our investment in the SDLP Certificates which accounted for 7% of the total investments at fair value), 6% bore interest at fixed rates, 10% were non-interest earning and 0% were on non-accrual status. Additionally, excluding our investment in the SDLP Certificates, 78% of the remaining variable rate investments at fair value contained interest rate floors. The Facilities all bear interest at variable rates with no interest rate floors, while the Unsecured Notes and the Convertible Unsecured Notes bear interest at fixed rates.
+We regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+In December 2017, in connection with $395 million of the term loan tranche of our Revolving Credit Facility, we entered into a three-year interest rate swap agreement for a total notional amount of $395 million. Under the interest rate swap agreement, we pay a fixed interest rate of 2.06% and receive a floating rate based on the prevailing one-month LIBOR. See Note 5 to our consolidated financial statements for the three and six months ended June 30, 2019 for more information on the Revolving Credit Facility and see Note 6 to our consolidated financial statements for the three and six months ended June 30, 2019 for more information on the interest rate swap.
+Based on our June 30, 2019, balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure and reflecting the effect of our interest rate swap agreement discussed in the paragraph above:
+(in millions)Basis Point Change | InterestIncome | InterestExpense(1) | NetIncome(2)
+Up 300 basis points | 334 | 45 | 289
+Up 200 basis points | 222 | 30 | 192
+Up 100 basis points | 111 | 15 | 96
+Down 100 basis points | (110 | (15 | (95
+Down 200 basis points | (161 | (30 | (131
+Down 300 basis points | (163 | (36 | (127
+________________________________________
+(1) | Includes the impact of the interest rate swap (discussed above) as a result of changes in interest rates.
+(2) | Excludes the impact of income based fees. See Note 3 to our consolidated financial statements for the three and six months ended June 30, 2019 for more information on the income based fees.
+Based on our December 31, 2018, balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure and reflecting the effect of our interest rate swap agreement discussed in the paragraph above:
+152
+(in millions)Basis Point Change | InterestIncome | InterestExpense(1) | NetIncome(2)
+Up 300 basis points | 316 | 43 | 273
+Up 200 basis points | 214 | 29 | 185
+Up 100 basis points | 107 | 14 | 93
+Down 100 basis points | (107 | (14 | (93
+Down 200 basis points | (196 | (29 | (167
+Down 300 basis points | (195 | (36 | (159
+________________________________________
+(1) | Includes the impact of the interest rate swap (discussed above) as a result of changes in interest rates.
+(2) | Excludes the impact of income based fees. See Note 3 to our consolidated financial statements for the three and six months ended June 30, 2019 for more information on the income based fees.
+

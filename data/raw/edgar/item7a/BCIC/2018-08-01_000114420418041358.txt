@@ -1,0 +1,78 @@
+# BCIC 10-Q period 2018-06-30 filed 2018-08-01 acc 0001144204-18-041358
+Quantitative and Qualitative Disclosures about Market Risk
+Our business activities contain elements
+of market risks. We consider our principal market risks to be fluctuations in interest rates and the valuations of our investment
+portfolio. Managing these risks is essential to our business. Accordingly, we have systems and procedures designed to identify
+and analyze our risks, to establish appropriate policies and thresholds and to continually monitor these risks and thresholds by
+means of administrative and information technology systems and other policies and processes.
+Interest Rate Risk
+Interest rate risk is defined as the sensitivity
+of our current and future earnings to interest rate volatility, variability of spread relationships, the difference in re-pricing
+intervals between our assets and liabilities and the effect that interest rates may have on our cash flows. Changes in the general
+level of interest rates can affect our net interest income, which is the difference between the interest income earned on interest
+earning assets and our interest expense incurred in connection with our interest bearing debt and liabilities. Changes in interest
+rates can also affect, among other things, our ability to acquire and originate loans and securities and the value of our investment
+portfolio.
+Our investment income is affected by fluctuations
+in various interest rates, including LIBOR and prime rates. As of June 30, 2018, approximately 83% of our Debt Securities Portfolio
+were floating rate with a spread to an interest rate index such as LIBOR or the prime rate. Most of these
+floating rate loans contain LIBOR floors ranging between 1.00% and 3.00%. We generally expect that future portfolio investments
+will predominately be floating rate investments. As of June 30, 2018, we had $105.6 million (par value) of borrowings outstanding
+at a current weighted average rate of 6.1%.
+Because we borrow money to make investments,
+our net investment income is dependent upon the difference between our borrowing rate and the rate we earn on the invested proceeds
+borrowed. In periods of rising or lowering interest rates, the cost of the portion of our debt associated with our 7.375% Notes
+Due 2019 and 6.125% Notes Due 2022 would remain the same, given that this debt is at a fixed rate, while the interest rate on borrowings
+under the KCAP Funding I, LLC Revolving Credit Facility would fluctuate with changes in interest rates.
+81
+Generally we would expect that an increase
+in the base rate index for our floating rate investment assets would increase our gross investment income and that a decrease in
+the base rate index for such assets would decrease our gross investment income (in either case, such increase/decrease may be limited
+by interest rate floors/minimums for certain investment assets).
+We have analyzed the potential impact of
+changes in interest rates on interest income net of interest expense. Assuming that our balance sheet at June 30, 2018 was to remain
+constant and no actions were taken to alter the existing interest rate sensitivity, the table below illustrates the impact on net
+investment income on our Debt Securities Portfolio for various hypothetical increases in interest rates:
+Impact on net investment income from a change in interest rates at:
+1% | 2% | 3%
+Increase in interest rate | 1,110,194 | 2,074,730 | 3,039,267
+Decrease in interest rate | (926,895 | (1,027,386 | (977,231
+As shown above, net investment income assuming
+a 1% increase in interest rates would increase by approximately $1.1 million on an annualized basis, reflecting the impact to investments
+in our portfolio that are either fixed rate or which have embedded floors that would be unaffected by a 1% change in the underlying
+interest rate while our interest expense would be increasing. However, if the increase in rates was more significant, such as 2%
+or 3%, the net effect on net investment income would be an increase of approximately $2.1 million and $3.0 million, respectively.
+On an annualized basis, a decrease in interest
+rates of 1%, 2% and 3% would result in a decrease in net investment income of approximately $927,000, $1,027,000 and $977,000,
+respectively. The negative impact of a 3% decline in interest rates is less severe than the impact of a 2% decline in interest
+rates due to the impact of interest rate floors on certain of our floating rate investments, as there is no floor on our floating
+rate debt facility.
+Although management believes that this measure
+is indicative of sensitivity to interest rate changes on our Debt Securities Portfolio, it does not adjust for potential changes
+in credit quality, size and composition of the assets on the balance sheet and other business developments that could affect a
+net change in assets resulting from operations or net income. Accordingly, no assurances can be given that actual results would
+not materially differ from the potential outcome simulated by this estimate.
+We did not hold any derivative financial
+instruments for hedging purposes as of June 30, 2018.
+Portfolio Valuation
+We carry our investments at
+fair value, as determined in good faith by our Board of Directors pursuant to a valuation methodology approved by our Board of
+Directors. Investments for which market quotations are generally readily available are generally valued at such market quotations.
+Investments for which there is not a readily available market value are valued at fair value as determined in good faith by our
+Board of Directors under a valuation policy and consistently applied valuation process. However, due to the inherent uncertainty
+of determining the fair value of investments that cannot be marked to market, the fair value of our investments may differ materially
+from the values that would have been used had a ready market existed for such investments. In addition, changes in the market environment
+and other events that may occur over the life of the investments may cause the value realized on these investments to be different
+than the valuations that are assigned. The types of factors that we may take into account in fair value pricing of our investments
+include, as relevant, the nature and realizable value of any collateral, third party valuations, the portfolio company’s
+ability to make payments and its earnings and discounted cash flow, the markets in which the portfolio company does business, comparison
+to publicly-traded securities, recent sales of or offers to buy comparable companies, and other relevant factors.
+The Company has engaged an independent
+valuation firm to provide third party valuation consulting services to the Company’s Board of Directors. Each quarter, the
+independent valuation firm will perform third party valuations on the Company’s material investments in illiquid securities
+such that they are reviewed at least once during a trailing 12-month period. These third party valuation estimates were considered
+as one of the relevant data inputs in the Company’s determination of fair value. The Company intends to continue to engage
+an independent valuation firm in the future to provide certain valuation services, including the review of certain portfolio assets,
+as part of the quarterly and annual year-end valuation process.
+82
+

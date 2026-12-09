@@ -1,0 +1,30 @@
+# HRZN 10-Q period 2013-03-31 filed 2013-05-07 acc 0001144204-13-026836
+Quantitative And Qualitative Disclosures
+About Market Risk
+We are subject to
+financial market risks, including changes in interest rates. During the periods covered by our financial statements, the interest
+rates on the loans within our portfolio were mostly at fixed rates and we expect that our loans in the future will also have primarily
+fixed interest rates. The initial commitments to lend to our portfolio companies are usually based on a floating LIBOR index and
+typically have interest rates that are fixed at the time of the loan funding and remain fixed for the term of the loan.
+Assuming that the
+consolidated statement of assets and liabilities as of March 31, 2013 was to remain constant and no actions were taken to alter
+the existing interest rate sensitivity, a hypothetical immediate 1% change in interest rates may affect net income by more than
+1% over a one-year horizon. Although management believes that this measure is indicative of our sensitivity to interest rate changes,
+it does not adjust for potential changes in the credit market, credit quality, size and composition of the assets on the consolidated
+statement of assets and liabilities and other business developments that could affect net increase in net assets resulting from
+operations, or net income. Accordingly, no assurances can be given that actual results would not differ materially from the statement
+above.
+While our Senior Notes
+bear interest at a fixed rate, our Credit Facilities have a floating interest rate provision based on a LIBOR index which resets
+daily, and we expect that any other credit facilities into which we enter in the future may have floating interest rate provisions.
+We have used hedging instruments in the past to protect us against interest rate fluctuations and we may use them in the future.
+Such instruments may include swaps, futures, options and forward contracts. While hedging activities may insulate us against adverse
+changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect
+to the investments in our portfolio with fixed interest rates.
+40
+Because we currently
+fund, and will continue to fund, our investments with borrowings, our net income is dependent upon the difference between the rate
+at which we borrow funds and the rate at which we invest the funds borrowed. Accordingly, there can be no assurance that a significant
+change in market interest rates will not have a material adverse effect on our net income. In periods of rising interest rates,
+our cost of funds would increase, which could reduce our net investment income.
+

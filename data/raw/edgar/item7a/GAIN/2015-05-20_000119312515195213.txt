@@ -1,0 +1,48 @@
+# GAIN 10-K period 2015-03-31 filed 2015-05-20 acc 0001193125-15-195213
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market changes
+that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the general economy;
+overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The primary risk we believe
+we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment is dependent upon the difference between the rate at which we borrow funds and the rate at which we invest those funds. As a result, there can
+be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We use a combination of debt and equity capital to finance our investing activities. We use interest rate risk
+management techniques to limit our exposure to interest rate fluctuations. Such techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act.
+We target to have approximately 10% of the loans in our portfolio at fixed rates, with approximately 90% at variable rates or variables rates with a floor
+mechanism. Currently, all of our variable-rate loans have rates associated with the current 30-day LIBOR rate. As of March 31, 2015, our portfolio consisted of the following breakdown based on total principal balance of all outstanding debt
+investments:
+79.9 | Variable rates with a floor
+20.1 | Fixed rates
+100.0 | Total
+On June 26, 2014, we, through our wholly-owned subsidiary, Business Investment, entered into Amendment No. 1 to the
+Fifth Amended and Restated Credit Agreement originally entered into on April 30, 2013, with KeyBank, as administrative agent, lead arranger and a lender; other lenders; and the Adviser, as servicer, to extend the revolving period and reduce the
+interest rate of our revolving line of credit. The revolving period was extended 14 months to June 26, 2017, and if not renewed or extended by June 26, 2017, all principal and interest will be due and payable on or before June 26,
+2019 (two years after the revolving period end date). In addition, we have retained the two one-year extension options, to be agreed upon by all parties, which may be exercised on or before June 26, 2015 and 2016, respectively, and upon
+exercise, the options would extend the revolving period to June 26, 2018 and 2019 and the maturity date to June 26, 2020 and 2021, respectively. Subject to certain terms and conditions, our Credit Facility can be expanded by up to $145.0
+million, to a total facility amount of $250.0 million, through additional commitments of existing or new committed lenders. On September 19, 2014, we further increased our borrowing capacity under our Credit Facility from $105.0 million to
+$185.0 million by entering into Joinder Agreements pursuant to our Credit Facility. Advances under our Credit Facility generally bear interest at 30-day LIBOR, plus 3.25% per annum, down from 3.75% prior to the amendment, and our Credit
+Facility includes a fee of 0.50% on undrawn amounts. Once the revolving period ends, the interest rate margin increases to 3.75% for the period from June 26, 2017 to June 26, 2018, and further increases to 4.25% through maturity.
+In connection with original closing date of our Credit Facility in July 2013, we entered into a forward interest rate cap agreement, effective October 2013
+and expiring in April 2016. As of March 31, 2015, the interest rate cap agreement had a minimal fair value.
+The current interest rate cap agreement
+entitles us to receive payments, if any, equal to the amount by which interest payments on the current notional amount at the 30-day LIBOR exceed the payments on the current notional amount at 6.0%. This agreement effectively caps our interest
+payments on our line of credit borrowings, up to the notional amount of the interest rate cap over the remaining term of the agreement. This mitigates our exposure to increases in interest rates on our borrowings on our line of credit, which are at
+variable rates.
+To illustrate the potential impact of changes in interest rates on our net increase (decrease) in net assets resulting from operations,
+we have performed the following hypothetical analysis, which assumes that our balance sheet and interest rates remain constant as of March 31, 2015 and no further actions are taken to alter our existing interest rate sensitivity.
+Basis Point Change (a) | Increase inInterest Income | Increase (Decrease) inInterest Expense | Net (Decrease) Increase inNet Assets Resulting fromOperations
+Up 300 basis points | 2,902 | 3,564 | (662
+Up 200 basis points | 766 | 2,376 | (1,610
+Up 100 basis points | 80 | 1,188 | (1,108
+Down 17 basis points | — | (204 | 204
+(a) | As of March 31, 2015, our effective average LIBOR was 0.17%, therefore the largest decrease in basis points that could occur was 17 basis points.
+Although management believes that this analysis is indicative of our existing interest rate sensitivity, it does not adjust for potential changes in credit
+quality, size and composition of our loan portfolio on the balance sheet and other business developments that could affect net increase (decrease) in net assets resulting from operations. Accordingly, actual results could differ significantly from
+those in the hypothetical analysis in the table above.
+63
+Table of Contents
+We may also experience risk associated with investing in securities of companies with foreign operations. Some of
+our portfolio companies have operations located outside the U.S. These risks include, but are not limited to, fluctuations in foreign currency exchange rates, imposition of foreign taxes, changes in exportation regulations and political and social
+instability.
+64
+Table of Contents
+

@@ -1,0 +1,5 @@
+# NSLR 10-Q period 2011-06-30 filed 2011-08-16 acc 0001144204-11-047649
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, which could include, to the extent we utilize leverage, changes in interest rates. As we invest primarily in equity rather than debt instruments, we would not expect fluctuations in interest rates to directly impact our return on our portfolio investments, although any significant change in market interest rates could potentially have an indirect effect on the business, financial condition and results of operations of the portfolio companies in which we invest.
+21
+

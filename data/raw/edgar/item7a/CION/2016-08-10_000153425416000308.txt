@@ -1,0 +1,62 @@
+# CION 10-Q period 2016-06-30 filed 2016-08-10 acc 0001534254-16-000308
+Quantitative and Qualitative
+Disclosures About Market Risk
+We are subject to financial market risks,
+including changes in interest rates. As of June 30, 2016, 93.2% of our
+portfolio investments and underlying loans subject to the TRS paid variable
+interest rates. A rise in the general level of interest rates can be expected
+to lead to higher interest rates applicable to our debt investments, especially
+to the extent that we hold variable rate investments, and to declines in the
+value of any fixed rate investments we may hold. To the extent that a majority
+of our investments may be in variable rate investments, an increase in interest
+rates could make it easier for us to meet or exceed our incentive fee hurdle
+rate, as defined in our investment advisory agreement, and may result in a
+substantial increase in our net investment income, and also to the amount of
+incentive fees payable to CIM with respect to our pre-incentive fee net
+investment income.
+Under the terms of the TRS with Citibank,
+we pay fees to Citibank at a floating rate based primarily on LIBOR (and in
+limited cases the prime rate) in exchange for the right to receive the economic
+benefit of a pool of loans. Pursuant to the terms of the EWB Credit Facility,
+borrowings are at a floating rate of 0.75% plus the greater of 3.25% or the
+variable rate of interest per year announced by EWB as its prime rate, which
+was 3.50% at June 30, 2016. In addition, in the future we may seek to
+borrow funds in order to make additional investments. Our net investment income
+will depend, in part, upon the difference between the rate at which we borrow
+funds and the rate at which we invest those funds. As a result, we would be
+subject to risks relating to changes in market interest rates. In periods of
+rising interest rates when we have debt outstanding, our cost of funds would
+increase, which could reduce our net investment income, especially to the
+extent we hold fixed rate investments. We expect that our long-term investments
+will be financed primarily with equity and long-term debt. Our interest rate
+risk management techniques may include various interest rate hedging activities
+to the extent permitted by the 1940 Act. Adverse developments resulting from
+changes in interest rates could have a material adverse effect on our business,
+financial condition and results of operations.
+The following table shows the effect over a
+twelve month period of changes in interest rates on our net interest income,
+excluding short term investments, assuming no changes in our investment portfolio,
+TRS Agreement, or the EWB Credit Facility in effect as of June 30, 2016:
+Change in Interest Rates | Increase in Net Interest Income(1) | Percentage Change in Net Interest Income
+Down 61 basis points | 3,959 | 4.2%
+Current base interest rate | - | -
+Up 100 basis points | 1,124 | 1.2%
+Up 200 basis points | 7,639 | 8.2%
+Up 300 basis points | 14,154 | 15.1%
+(1) | Pursuant to the TRS, we receive from Citibank all interest payable in respect of the loans subject to the TRS and pay to Citibank interest at a rate equal to the floating rate index specified for each loan (typically LIBOR of varying maturities), which will not be less than zero, plus 1.40% per year on the full notional amount of the loans subject to the TRS. As of June 30, 2016, all of the loans subject to the TRS paid variable interest rates. This table assumes no change in defaults or prepayments by portfolio companies over the next twelve months.
+The interest rate sensitivity analysis
+presented above does not consider the potential impact of the changes in fair
+value of our fixed rate debt investments and the net asset value of our common
+stock in the event of sudden increases in interest rates. Approximately 4.3% of
+our portfolio investments and underlying loans subject to the TRS paid fixed
+interest rates as of June 30, 2016. Rising market interest rates will most
+likely lead to fair value declines for fixed interest rate investments and a
+decline in the net asset value of our common stock, while declining market
+interest rates will most likely lead to an increase in the fair value of fixed
+interest rate investments and an increase in the net asset value of our common
+stock.
+In addition, we may have risk regarding
+portfolio valuation as discussed in Note 2 to our consolidated financial
+statements included in this report.
+61
+

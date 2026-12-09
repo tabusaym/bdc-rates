@@ -1,0 +1,22 @@
+# BXSL 10-Q period 2021-09-30 filed 2021-11-12 acc 0001736035-21-000014
+Quantitative and Qualitative Disclosures About Market Risk.
+Uncertainty with respect to the economic effects of the COVID-19 outbreak has introduced significant volatility in the financial markets, and the effect of the volatility could materially impact our market risks, including those listed below. We are subject to financial market risks, including valuation risk and interest rate risk.
+Valuation Risk
+We have invested, and plan to continue to invest, primarily in illiquid debt and equity securities of private companies. Most of our investments will not have a readily available market price, and we value these investments at fair value as determined in good faith by the Board, based on, among other things, the input of the Adviser, our Audit Committee and independent third-party valuation firms engaged at the direction of the Board, and in accordance with our valuation policy. There is no single standard for determining fair value. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we may realize amounts that are different from the amounts presented and such differences could be material.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. We intend to fund portions of our investments with borrowings, and at such time, our net investment income will be affected by the difference between the rate at which we invest and the rate at which we borrow. Accordingly, we cannot assure shareholders that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of September 30, 2021, 99.9% of our debt investments at fair value were at floating rates. Based on our Consolidated Statements of Assets and Liabilities as of September 30, 2021, the following table shows the annualized impact on net income of hypothetical base rate changes in interest rates (considering base rate floors and ceilings for floating rate
+65
+Table of Contents
+instruments assuming no changes in our investment and borrowing structure) (dollar amounts in thousands):
+InterestIncome | InterestExpense | NetIncome
+Up 300 basis points | 183,148 | (39,209) | 143,939
+Up 200 basis points | 101,207 | (26,139) | 75,068
+Up 100 basis points | 20,841 | (13,070) | 7,771
+Down 100 basis points | (751) | 1,699 | 948
+Down 200 basis points | (751) | 1,699 | 948
+Inflation and Supply Chain Risk
+Economic activity has continued to accelerate across sectors and regions. Nevertheless, due to global supply chain issues, a rise in energy prices and strong consumer demand as economies continue to reopen, inflation is showing signs of acceleration in the U.S. and globally. Inflation is likely to continue in the near to medium-term, particularly in the U.S., with the possibility that monetary policy may tighten in response. Persistent inflationary pressures could affect our portfolio companies profit margins.
+66
+Table of Contents
+

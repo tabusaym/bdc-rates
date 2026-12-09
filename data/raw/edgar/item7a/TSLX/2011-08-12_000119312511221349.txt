@@ -1,0 +1,6 @@
+# TSLX 10-Q period 2011-06-30 filed 2011-08-12 acc 0001193125-11-221349
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. We plan to invest primarily in illiquid debt and equity securities of private companies. Most of our investments will not
+have a readily available market price, and we will value these investments at fair value as determined in good faith by the Board of Directors in accordance with our valuation policy. There is no single standard for determining fair value in good
+faith. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make.
+

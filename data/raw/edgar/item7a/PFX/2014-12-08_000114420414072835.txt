@@ -1,0 +1,54 @@
+# PFX 10-K period 2014-09-30 filed 2014-12-08 acc 0001144204-14-072835
+Quantitative and Qualitative Disclosures About
+Market Risk.
+We are subject to financial market risks, including changes
+in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments
+and cash and cash equivalents. Our investment income will be affected by changes in various interest rates, including LIBOR, to
+the extent our debt investments include floating interest rates. In the future, we expect other loans in our portfolio will have
+floating rates. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options
+and forward contracts subject to the requirements of the 1940 Act. For the year ended September 30, 2014, we did not engage in
+hedging activities.
+As of September 30, 2014, 74.0% of our
+income-bearing investment portfolio bore interest based on floating rates. The composition of our floating rate debt investments
+by cash interest rate floor as of September 30, 2014 was as follows (dollars in thousands):
+September 30, 2014
+Fair Value | % of Floating Rate Portfolio
+Under 1% | 133,281 | 15.2
+1% to under 2% | 656,014 | 74.8
+2% to under 3% | 75,917 | 8.6
+3% | 12,317 | 1.4
+Total | 877,529 | 100.0
+Based on our Consolidated Statement
+of Assets and Liabilities as of September 30, 2014, the following table (dollars in thousands) shows the approximate
+increase (decrease) in components of net assets resulting from operations of hypothetical base rate changes in interest
+rates, assuming no changes in our investment and capital structure.
+Basis point increase (1) | Interest Income | Interest Expense | Net Increase (Decrease)
+100 | 2,300 | 4,200 | (1,900
+200 | 10,000 | 8,400 | 1,600
+300 | 18,500 | 12,500 | 6,000
+400 | 26,900 | 16,700 | 10,200
+500 | 35,200 | 20,900 | 14,300
+As of September 30, 2013, 53.1% of our
+income-bearing investment portfolio bore interest based on floating rates. The composition of our floating rate debt investments
+by cash interest rate floor as of September 30, 2013 was as follows (dollars in thousands):
+September 30, 2013
+Fair Value | % of Floating Rate Portfolio
+Under 1% | 54,113 | 13.7
+1% to under 2% | 319,630 | 80.8
+2% to under 3% | 22,008 | 5.5
+3% | - | -
+Total | 395,751 | 100.0
+Based on our Consolidated Statement
+of Assets and Liabilities as of September 30, 2013, the following table (dollars in thousands) shows the approximate increase
+(decrease) in components of net assets resulting from operations of hypothetical base rate changes in interest rates,
+assuming no changes in our investment and capital structure.
+Basis point increase (1) | Interest Income | Interest Expense | Net Increase (Decrease)
+100 | 800 | 1,500 | (700
+200 | 4,200 | 3,100 | 1,100
+300 | 7,900 | 4,600 | 3,300
+400 | 11,600 | 6,100 | 5,500
+500 | 15,200 | 7,600 | 7,600
+(1) A hypothetical decline in interest rates would not
+have a material impact on our financial statements.
+81
+

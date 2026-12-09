@@ -1,0 +1,40 @@
+# KBDC 10-Q period 2021-09-30 filed 2021-11-15 acc 0001213900-21-059234
+Quantitative and Qualitative Disclosures About Market Risk.
+We
+are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio. Uncertainty
+with respect to the economic effects of the COVID-19 pandemic introduced significant volatility in the financial markets, and the effects
+of this volatility has materially impacted and could continue to materially impact our market risks, including those listed below.
+Valuation
+Risk. The majority of our portfolio investments take the form of securities for which no market quotations are readily available.
+The fair value of securities and other investments that are not publicly traded may not be readily determinable, and we value these securities
+at fair value as determined in good faith by our Board of Directors, including to reflect significant events affecting the value of our
+securities. Most of our investments are classified as Level 3 under ASC Topic 820 which means that our portfolio valuations are
+based on unobservable inputs and our own assumptions about how market participants would price the asset or liability in question. Inputs
+into the determination of fair value of our portfolio investments require significant management judgment or estimation. Because such
+valuations are inherently uncertain, they may fluctuate over short periods of time and may be based on estimates. The determination of
+fair value may differ materially from the values that would have been used if a liquid trading market for these instruments existed.
+Our net asset value (“NAV”) could be adversely affected if the determinations regarding the fair value of our investments
+were materially higher than the values that we ultimately realize upon the disposal of such investments.
+Interest
+Rate Risk. We will be subject to financial market risks, including changes in interest rates. As a result, there can be no assurance
+that a significant change in market interest rates will not have a material adverse effect on our net investment income. We may hedge
+against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the
+requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit
+our ability to participate in benefits of lower interest rates with respect to our portfolio of investments with fixed interest rates.
+Assuming
+that the consolidated statement of assets and liabilities as of September 30, 2021 were to remain constant and that we took no actions
+to alter our existing interest rate sensitivity, the following table shows the annualized impact ($ in millions) of hypothetical base
+rate changes in interest rate (considering interest rate floors for floating rate instruments).
+Change in Interest Rates | Increase (Decrease) in Interest Income | Increase (Decrease) in Interest Expense | Net Increase (Decrease) in Net Investment Income
+Down 25 basis points | - | - | -
+Up 100 basis points | 0.5 | 0.2 | 0.3
+Up 200 basis points | 3.0 | 1.0 | 2.0
+Up 300 basis points | 5.7 | 1.7 | 4.0
+The
+data in the table is based on the Company’s current statement of assets and liabilities.
+We
+may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject
+to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also
+limit our ability to participate in benefits of lower interest rates with respect to our portfolio of investments with fixed interest
+rates.
+

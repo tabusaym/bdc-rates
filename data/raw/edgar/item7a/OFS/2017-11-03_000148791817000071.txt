@@ -1,0 +1,19 @@
+# OFS 10-Q period 2017-09-30 filed 2017-11-03 acc 0001487918-17-000071
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. As of September 30, 2017, 73% of our debt investments bore interest at floating interest rates, at fair value. The interest rates on our debt investments bearing floating interest rates are usually based on a floating LIBOR, and the debt investments typically contain interest rate re-set provisions that adjust applicable interest rates to current market rates on a periodic basis. A significant portion of our loans that are subject to the floating LIBOR rates are also subject to a minimum base rate, or floor, that we charge on our loans if the current market rates are below the respective floors. As of September 30, 2017, 89% of our floating rate loans were based on a floating LIBOR (not subject to a floor).
+Our outstanding SBA debentures bear interest at a fixed rate. Our PWB Credit Facility has a floating interest rate provision based on the Prime Rate with a 5.0% interest rate floor. We expect that other credit facilities into which we may enter in the future may have floating interest rate provisions.
+Assuming that the interim and unaudited consolidated balance sheet as of September 30, 2017 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical base rate changes in interest rates (in thousands).
+Basis point increase | Interest income | Interest expense | Net increase(decrease)
+50 | 959 | 87 | 872
+100 | 1,902 | 173 | 1,729
+150 | 2,885 | 260 | 2,625
+200 | 3,869 | 347 | 3,522
+250 | 4,852 | 433 | 4,419
+Basis point decrease | Interest income | Interest expense | Net increase(decrease)
+50 | (496 | — | (496
+100 | (565 | — | (565
+150 | (590 | — | (590
+200 | (590 | — | (590
+250 | (590 | — | (590
+(1) Our PWB Credit Facility contains a 5.0% interest rate floor, and therefore a decline in the Prime Rate would not impact interest expense.
+

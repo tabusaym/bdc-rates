@@ -1,0 +1,28 @@
+# OCSI 10-Q period 2014-06-30 filed 2014-08-13 acc 0001577791-14-000043
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments, cash and cash equivalents and idle funds investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks and limits by means of reliable administrative and information systems and other policies and programs. Our investment income will be affected by changes in various interest rates, including commercial paper, LIBOR and prime rates, to the extent our debt investments include floating interest rates. In accordance with applicable loan agreements, certain of our portfolio companies may elect benchmark indices with various tenors on which to base the floating interest rate accruals on their loans, either in whole or in part. For example, if a borrower elects to pay interest at a floating rate that is indexed to the 30-day or 90-day LIBOR rate, the interest rate on the borrowing would be locked at such interest rate for 30 days or 90 days, respectively, at which time the borrower would again elect a rate for the subsequent period. Further, certain of our portfolio companies may elect from time to time to split the total principal balances of their loans between multiple benchmark indices for a given period. In addition, our investments are carried at fair value as determined in good faith by our Board of Directors in accordance with the 1940 Act (See “Item 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations — Critical Accounting Policies — Investment Valuation”). Our valuation methodology utilizes discount rates in part in valuing our investments, and changes in those discount rates may have an impact on the valuation of our investments.
+As of June 30, 2014, 100.0% of our debt investment portfolio (at cost and fair value) bore interest at floating rates and had interest rate floors between 1% and 2%.
+Based on our Consolidated Statements of Assets and Liabilities as of June 30, 2014, the following table shows the approximate annualized change in components of net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes in our investment and capital structure. However, there can be no assurances our portfolio companies will be able to meet their contractual obligations at any or all levels of increases in interest rates.
+Basis point increase (1) | Interest Income | Interest Expense | Net Increase (Decrease)
+500 | 7,470,832 | (4,491,346 | 2,979,486
+400 | 5,555,591 | (3,593,076 | 1,962,515
+300 | 3,640,350 | (2,694,807 | 945,543
+200 | 1,725,109 | (1,796,538 | (71,429
+100 | — | (898,269 | (898,269
+__________________
+(1) | A decline in interest rates would not have a material impact on our Consolidated Financial Statements.
+We regularly measure exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. The following table shows a comparison of the interest rate base for our interest-bearing cash (excluding restricted cash) and outstanding investments, at principal as of June 30, 2014 and September 30, 2013:
+36
+June 30, 2014 | September 30, 2013
+Interest Bearing Cash & Investments | Borrowings | Interest Bearing Cash & Investments | Borrowings
+Money market rate | 5,104,352 | — | 52,346,831 | —
+Prime rate | 3,354,368 | — | — | —
+Commercial paper rate | — | 89,826,910 | — | —
+LIBOR:
+30 day | 15,629,688 | — | 9,449,153 | —
+90 day | 168,358,074 | — | 29,229,464 | —
+180 day | 4,962,500 | — | 9,975,000 | —
+Fixed rate | — | — | — | —
+Total | 197,408,982 | 89,826,910 | 101,000,448 | —
+37
+

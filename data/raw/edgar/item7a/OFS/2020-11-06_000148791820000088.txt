@@ -1,0 +1,20 @@
+# OFS 10-Q period 2020-09-30 filed 2020-11-06 acc 0001487918-20-000088
+Quantitative and Qualitative Disclosures About Market Risk
+The economic effects of the COVID-19 outbreak has introduced significant volatility in the financial markets. The U.S. Federal Reserve and other central banks have reduced certain interest rates and LIBOR has decreased. In addition, in a prolonged low interest rate environment, including a reduction of LIBOR to zero, our net interest margin will be compressed and adversely affect our operating results. For additional information concerning the COVID-19 outbreak and its potential impact on our business and our operating results, see Part II - Other information, Item 1A. Risk Factors.
+As of September 30, 2020, 88% of our debt investments bore interest at floating interest rates, at fair value. The interest rates on our debt investments bearing floating interest rates are usually based on a floating LIBOR, and the debt investments typically contain interest rate re-set provisions that adjust applicable interest rates to current market rates on a periodic basis. A significant portion of our loans that are subject to the floating LIBOR rates are also subject to a minimum base rate, or floor, that we charge on our loans if the current market rates are below the respective floors. As of September 30, 2020, a majority of our floating rate loans were based on a floating LIBOR, subject to its floor.
+Our outstanding SBA debentures and Unsecured Notes bear interest at fixed rates. Our PWB Credit Facility and BNP Facility have floating interest rate provisions based on the Prime Rate and LIBOR, respectively, with effective interest rates of 5.62% and 6.66%, respectively, as of September 30, 2020.
+Assuming that the interim and unaudited consolidated balance sheet as of September 30, 2020 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical changes in interest rate indices (in thousands).
+Basis point increase | Interest income | Interest expense | Net change
+25 | 16 | (58 | (42
+50 | 123 | (121 | 2
+75 | 262 | (183 | 79
+100 | 821 | (246 | 575
+125 | 1,476 | (308 | 1,168
+Basis point decrease | Interest income | Interest expense | Net change
+25 | (518 | 63 | (455
+50 | n/m (1) | n/m (1) | n/m (1)
+75 | n/m (1) | n/m (1) | n/m (1)
+100 | n/m (1) | n/m (1) | n/m (1)
+125 | n/m (1) | n/m (1) | n/m (1)
+(1) Not meaningful.
+

@@ -1,0 +1,27 @@
+# MSIF 10-Q period 2022-06-30 filed 2022-08-12 acc 0001558370-22-013536
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates, and changes in interest rates may affect both our interest expense on the debt outstanding under our Credit Facilities and our interest income from portfolio investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks. Our investment income will be affected by changes in various interest rates, including LIBOR, SOFR and prime rates, to the extent that any debt investments
+88
+Table of Contents
+include floating interest rates. See “Risk Factors — Risks Related to our Investments — Changes relating to the LIBOR calculation process, the phase-out of LIBOR and the use of replacement rates for LIBOR may adversely affect the value of our portfolio securities.”, “Risk Factors — Risks Related to our Investments — We are subject to risks associated with the current interest rate environment and changes in interest rates will affect our cost of capital, net investment income and the value of our investments.” and “Risk Factors — Risks Related to Leverage — Because we borrow money, the potential for gain or loss on amounts invested in us is magnified and may increase the risk of investing in us.” included in our Annual Report on Form 10-K for the fiscal year ended December 31, 2021 for more information regarding risks associated with our debt investments and borrowings that utilize LIBOR, SOFR or Prime as a reference rate.
+The majority of our debt investments are made with either fixed interest rates or floating rates that are subject to contractual minimum interest rates for the term of the investment. As of June 30, 2022, 85% of our debt investment portfolio (at cost) bore interest at floating rates, 93% of which were subject to contractual minimum interest rates. Our interest expense associated with our Credit Facilities will be affected by changes in the published LIBOR or SOFR rates, as applicable. However, the interest rates on our outstanding Series A Notes due 2026 (the “Series A Notes”) are fixed for the life of such debt. As of June 30, 2022, we had not entered into any interest rate hedging arrangements. Due to our limited use of derivatives, we have claimed an exclusion from the definition of the term “commodity pool operator” under the Commodity Exchange Act and, therefore, are not subject to registration or regulation as a pool operator under such Act. The following table shows the approximate annualized increase or decrease in the components of net investment income due to hypothetical base rate changes in interest rates, assuming no changes in our investments and borrowings as of June 30, 2022.
+| | | | | | | | | | | |
+| | Increase | | (Increase) | | Increase | | Increase
+| | (Decrease) | | Decrease | | (Decrease) in Net | | (Decrease) in Net
+| | in Interest | | in Interest | | Investment | | Investment
+Basis Point Change | | Income | | Expense | | Income | | Income per Share
+| | (dollars in thousands, except per share amounts)
+(150) | | (9,558) | | 3,716 | | (5,842) | | (0.07)
+(125) | | | (9,133) | | | 3,716 | | | (5,417) | | | (0.07)
+(100) | | | (7,631) | | | 3,517 | | | (4,114) | | | (0.05)
+(75) | | | (6,030) | | | 2,638 | | | (3,392) | | | (0.04)
+(50) | | | (4,062) | | | 1,758 | | | (2,304) | | | (0.03)
+(25) | | | (2,066) | | | 879 | | | (1,187) | | | (0.01)
+25 | | | 1,981 | | | (879) | | | 1,102 | | | 0.01
+50 | | | 4,036 | | | (1,758) | | | 2,278 | | | 0.03
+75 | | | 6,091 | | | (2,638) | | | 3,453 | | | 0.04
+100 | | | 8,147 | | | (3,517) | | | 4,630 | | | 0.06
+125 | | | 10,202 | | | (4,396) | | | 5,806 | | | 0.07
+150 | | | 12,257 | | | (5,275) | | | 6,982 | | | 0.09
+The hypothetical results assume that all LIBOR, SOFR and prime rate changes would be effective on the first day of the period. However, the contractual LIBOR, SOFR and prime rate reset dates would vary throughout the period, on either a monthly or quarterly basis, for both our investments and our Credit Facilities. The hypothetical results would also be impacted by the changes in the amount of debt outstanding under our Credit Facilities (with an increase (decrease) in the debt outstanding under the Credit Facilities resulting in an (increase) decrease in the hypothetical interest expense).
+

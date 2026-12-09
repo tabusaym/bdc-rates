@@ -1,0 +1,16 @@
+# CCT 10-Q period 2011-09-30 filed 2011-11-10 acc 0001193125-11-305069
+Quantitative and Qualitative Disclosures about Market Risks
+We commenced investment operations on July 1, 2011. We are subject to financial market risks, in particular changes in interest rates. At September 30, 2011, approximately 64% of our debt
+investments featured floating interest rates, specifically stated as LIBOR plus basis points spread. The contractual interest rates on such investments will generally reset periodically and reflect changes in LIBOR. At September 30, 2011,
+approximately 62% of our floating rate debt investments featured interest rate floors and the weighted average interest rate floor investments was 1.51%. Floating interest rate investments subject to an interest rate floor generally change only if
+the sum of LIBOR and the basis point spread exceeds the interest rate floor.
+At September 30, 2011, the investment
+portfolio was unleveraged and no funds had been borrowed from the credit facility. Therefore any periodic increase or decrease in LIBOR would increase or decrease the interest income on that portion of our investment portfolio that does not feature
+any interest rate floor, or approximately 24% excluding short term investments. Meanwhile, any fluctuations in prevailing interest rates may affect the fair value of our fixed rate debt instruments and result in changes in unrealized gains and
+losses. However, such changes in unrealized gains and losses will materialize into realized gains and losses if we are compelled to sell our investment before the debt maturities.
+In the future, we may be exposed to additional effects of interest rate changes, primarily as a result of the activation of our credit
+facility, which we will likely use to fund expansion of our investment portfolio. We will borrow at floating interest rates; accordingly, fluctuations in LIBOR will increase or decrease our interest expense and may cause fluctuations in net
+investment income.
+While hedging activities may help to insulate us against adverse changes in interest rates, they also may
+limit our ability to participate in the benefits of lower interest rates with respect to our portfolio investments. During the three months ended September 30, 2011, we did not engage in any interest rate hedging activity.
+

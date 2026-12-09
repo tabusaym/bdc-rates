@@ -1,0 +1,10 @@
+# MFIC 10-Q period 2012-09-30 filed 2012-11-08 acc 0001193125-12-458915
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. During the three months ended September 30, 2012, many of the loans in our portfolio had floating interest rates. These
+loans are usually based on floating LIBOR and typically have durations of one to six months after which they reset to current market interest rates. The Company also has a Senior Secured Facility that is based on floating LIBOR rates. Assuming no
+changes to our balance sheet as of September 30, 2012, a hypothetical one percent increase in LIBOR on our floating rate assets and liabilities would decrease our earnings by approximately one cent per average share over the next twelve months.
+Assuming no changes to our balance sheet as of September 30, 2012, a hypothetical one percent decrease in LIBOR on our floating rate assets and liabilities would increase our earnings by approximately one cent per average share over the next
+twelve months. However, we may hedge against interest rate fluctuations from time-to-time by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act and applicable commodities
+laws. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio of investments. During the three and six
+months ended September 30, 2012, we did not engage in interest rate hedging activities.
+

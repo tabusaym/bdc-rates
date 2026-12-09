@@ -1,0 +1,32 @@
+# FSK 10-K period 2011-12-31 filed 2012-03-30 acc 0001193125-12-143873
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. As of December 31, 2011, 23.5% of our portfolio investments (based on fair value) paid fixed interest rates and the
+remainder paid variable interest rates. A rise in the general level of interest rates can be expected to lead to higher interest rates applicable to our debt investments, especially to the extent that we predominantly hold variable rate investments,
+and to declines in the value of any fixed rate investments we hold. Accordingly, an increase in interest rates would make it easier for us to meet or exceed our incentive fee preferred return, as defined in the investment advisory and administrative
+services agreement we have entered into with FB Advisor, and may result in a substantial increase in our net investment income, and also to the amount of incentive fees payable to FB Advisor with respect to our increased pre-incentive fee net
+investment income.
+Pursuant to the terms of the credit facility which Broad Street maintains with Deutsche Bank, Broad Street
+borrows at a floating rate based on LIBOR. Under the terms of the TRS between Arch Street and Citibank, Arch Street pays fees to Citibank at a floating rate based on LIBOR in exchange for the right to receive the economic benefit of a pool of loans
+having a maximum notional amount of $515,000. Pursuant to the terms of the financing arrangement with JPM, borrowings under the Revolving Credit Agreement, pricing of repurchase transactions under the JPM Facility and interest on the Class A
+Notes are all subject to a floating rate based on LIBOR. We expect any future credit facilities, total return swap agreements or other financing arrangements that we or any of our subsidiaries may enter into will also be based on a floating interest
+rate. As a result, we are subject to risks relating to changes in market interest rates. In periods of rising interest rates when we or our subsidiaries have debt outstanding or swap agreements in effect, our interest expense would increase, which
+could reduce our net investment income, especially to the extent we hold fixed rate investments.
+88
+Table of Contents
+The following table shows the effect over a twelve month period of changes in interest rates
+on our interest income, interest expense and net interest income, assuming no changes in our investment portfolio and borrowing arrangements in effect as of December 31, 2011:
+LIBOR Basis Point Change | InterestIncome(1) | InterestExpense | Net InterestIncome
+Down 55 basis points | 202,167 | (17,925 | 184,242
+Up 100 basis points | 204,645 | (23,412 | 181,233
+Up 200 basis points | 219,503 | (28,899 | 190,604
+Up 300 basis points | 235,655 | (34,387 | 201,268
+(1) | Includes the net effect of the change in interest rates on the unrealized appreciation (depreciation) on the TRS. Assumes no defaults or prepayments by portfolio companies over the next twelve months.
+We expect that our long-term investments will be financed primarily with
+equity and long-term debt. If deemed prudent, we may use interest rate risk management techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may include various interest rate hedging activities to the
+extent permitted by the 1940 Act. Adverse developments resulting from changes in interest rates or hedging transactions could have a material adverse effect on our business, financial condition and results of operations. During the years ended
+December 31, 2011, 2010 and 2009, we did not engage in interest rate hedging activities.
+In addition, we may have risk
+regarding portfolio valuation. See “Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies—Valuation of Portfolio Investments.”
+89
+Table of Contents
+

@@ -1,0 +1,16 @@
+# GARS 10-Q period 2014-06-30 filed 2014-08-06 acc 0001144204-14-047422
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. During the period covered by our financial statements, the majority of the loans in our portfolio had floating interest rates, and we expect that our loans in the future will also have floating interest rates. These loans are usually based on a floating LIBOR and typically have interest rate re-set provisions that adjust applicable LIBOR under such loans to current market rates on a regular basis. In addition, each of the CLO and the GLC Trust 2013-2 Revolver has a floating interest rate provision based on a cost of funds that approximates LIBOR and
+we expect that any other credit facilities into which we enter in the future may have floating interest rate provisions.
+Assuming that the interim and unaudited consolidated statement of financial condition as of June 30, 2014 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following table shows the annualized impact of hypothetical base rate changes in interest rates.
+Change in interest rates | Increase(decrease) ininterest income | Increase (decrease) in interest expense | Net increase(decrease) ininvestment income
+(dollars in thousands)
+Down 25 basis points | 8 | (620 | 628
+Up 50 basis points | 58 | 952 | (894
+Up 100 basis points | 489 | 2,078 | (1,589
+Up 200 basis points | 3,352 | 4,332 | (980
+Up 300 basis points | 6,716 | 6,585 | 131
+Although management believes that this analysis is indicative of our existing sensitivity to interest rate changes, it does not adjust for changes in the credit markets, the size, credit quality or composition of the assets in our portfolio and other business developments, including indebtedness under the CLO or other borrowings, that could affect net increase in net assets resulting from operations, or net income. Accordingly, we cannot assure you that actual results would not differ materially from the statement above.
+We may in the future hedge against currency and interest rate fluctuations by using standard hedging instruments such as futures, forward contracts, currency options and interest rate swaps, caps, collars and floors, and the collateral manager may engage in similar hedging activities with respect to the obligations of the CLO, to the extent permitted under the 1940 Act and applicable commodities laws. While hedging activities may insulate us against adverse changes in currency exchange and interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in
+our portfolio with fixed interest rates. We, our Investment Adviser and the collateral manager have not hedged any of the obligations of the CLO.
+

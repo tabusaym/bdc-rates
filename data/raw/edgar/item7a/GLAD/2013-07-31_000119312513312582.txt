@@ -1,0 +1,27 @@
+# GLAD 10-Q period 2013-06-30 filed 2013-07-31 acc 0001193125-13-312582
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK.
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market
+changes that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the general
+economy; overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+We
+believe that interest rate risk is the primary risk to which we are exposed. Because we borrow money to make investments, our net investment is dependent upon the difference between the rate at which we borrow funds and the rate at which we invest
+those funds. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We use a combination of debt and equity capital to finance our investing
+activities. We use interest rate risk management techniques from time to time to limit our exposure to interest rate fluctuations; however, we did not use any for the nine months ended June 30, 2013 and 2012. Such techniques may include various
+interest rate hedging activities to the extent permitted by the 1940 Act.
+In July 2013, we, through our wholly-owned subsidiary, Business
+Loan, entered into an interest rate cap agreement with Keybank, effective July 9, 2013 and expiring January 19, 2016, for a notional amount of $35.0 million that effectively limits the interest rate on a portion of our borrowings under our
+line of credit pursuant to the terms of our Credit Facility. This agreement will entitle us to receive payments, if any, equal to the amount by which interest payments on the current notational amount at the one month LIBOR exceed the payments on
+the current notional amount at 5.0%. See “Management’s Discussion and Analysis of Financial Condition and Results of Operations —Recent Developments – Interest Rate Cap Agreement” for further discussion.
+61
+Table of Contents
+Our target is to have approximately 10% of the debt investments in our portfolio at fixed rates and
+approximately 90% at variable rates. At June 30, 2013, our portfolio consisted of the following breakdown based on total principal balance of all outstanding debt investments:
+83.5% | variable rates with a LIBOR or prime rate floor
+11.5% | fixed rates
+5.0% | variable rates without a floor
+100.0% | total
+All of our variable-rate debt investments have rates generally associated with either the current LIBOR or prime rate.
+There have been no material changes in the quantitative and qualitative market risk disclosures for the nine months ended June 30, 2013
+from that disclosed in our Annual Report on Form 10-K for the fiscal year ended September 30, 2012, as filed with the SEC on November 13, 2012. See above and in “Recent Developments – Interest Rate Cap Agreement” for
+further discussion of a subsequent hedging transaction.
+
