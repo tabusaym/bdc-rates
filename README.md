@@ -39,7 +39,8 @@ so, can the lag be traded after costs?
 | M4-M6 | Done (rates, controls, rate sensitivity). See reports/m4_m5_notes.md, reports/m6_rate_sensitivity.md |
 | M7 Stages 1-2 (H1-H3) | Done: small same-week rate effect, no sensitivity interaction, no lag. See [reports/m7_gate.md](reports/m7_gate.md) |
 | M8-M9 Event studies, predictive tests (H4, H5) | Done: cut reactions consistent with efficient pricing; coverage does not predict hedged returns. See [reports/m8_m9_gate.md](reports/m8_m9_gate.md) |
-| M10-M11 | Not started; gate decision pending |
+| M10 Backtest + holdout | Done: no signal earns alpha after costs; all negative in the 2025-26 holdout. See [reports/m10_backtest.md](reports/m10_backtest.md) |
+| M11 | Write-up |
 
 ## Rules for this codebase
 
