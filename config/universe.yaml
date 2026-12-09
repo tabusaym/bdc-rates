@@ -62,13 +62,13 @@ companies:
   - {cik: 1747777, name: Blue Owl Technology Finance, tickers: [{ticker: OTF, start: 2025-06-12, end: null}], listed: 2025-06-12, delisted: null, fate: active, approx: true}
   - {cik: 1535778, name: MSC Income Fund, tickers: [{ticker: MSIF, start: 2025-01-29, end: null}], listed: 2025-01-29, delisted: null, fate: active, approx: true}
   - {cik: 17313, name: Capital Southwest, tickers: [{ticker: CSWC, start: 1990-01-01, end: null}], listed: 1990-01-01, delisted: null, fate: active, approx: true}
-  - {cik: 878932, name: Equus Total Return, tickers: [{ticker: EQS, start: 1992-01-01, end: null}], listed: 1992-01-01, delisted: null, fate: active, approx: true}
-  - {cik: 81955, name: Rand Capital, tickers: [{ticker: RAND, start: 1971-01-01, end: null}], listed: 1971-01-01, delisted: null, fate: active, approx: true}
+  - {cik: 878932, category: venture, name: Equus Total Return, tickers: [{ticker: EQS, start: 1992-01-01, end: null}], listed: 1992-01-01, delisted: null, fate: active, approx: true}
+  - {cik: 81955, category: venture, name: Rand Capital, tickers: [{ticker: RAND, start: 1971-01-01, end: null}], listed: 1971-01-01, delisted: null, fate: active, approx: true}
   - {cik: 1377936, name: Saratoga Investment (fka GSC Investment), tickers: [{ticker: SAR, start: 2010-08-01, end: null}], listed: 2007-03-23, delisted: null, fate: active, approx: true}
-  - {cik: 1495584, name: Firsthand Technology Value Fund, tickers: [{ticker: SVVC, start: 2011-04-19, end: null}], listed: 2011-04-19, delisted: null, fate: active, verify: "moved from Nasdaq to OTC; find delisting date (25-NSE on file)"}
+  - {cik: 1495584, category: venture, name: Firsthand Technology Value Fund, tickers: [{ticker: SVVC, start: 2011-04-19, end: null}], listed: 2011-04-19, delisted: null, fate: active, verify: "moved from Nasdaq to OTC; find delisting date (25-NSE on file)"}
   - {cik: 1843162, name: Chicago Atlantic BDC (fka Silver Spike Investment), tickers: [{ticker: SSIC, start: 2022-02-04, end: 2024-10-01}, {ticker: LIEN, start: 2024-10-01, end: null}], listed: 2022-02-04, delisted: null, fate: active, verify: "exact SSIC->LIEN ticker change date"}
   - {cik: 1822523, name: Advanced Flower Capital (fka AFC Gamma), tickers: [{ticker: AFCG, start: 2021-03-19, end: null}], listed: 2021-03-19, delisted: null, bdc_start: 2025-12-31, fate: active, note: "REIT until it elected BDC status on 2025-12-31; only the BDC window is in the universe"}
-  - {cik: 2131040, name: Robinhood Ventures Fund II, tickers: [{ticker: RVII, start: 2026-09-01, end: null}], listed: 2026-09-01, delisted: null, fate: active, approx: true, note: "venture-style BDC listed 2026; exclude from credit-BDC analyses"}
+  - {cik: 2131040, category: venture, name: Robinhood Ventures Fund II, tickers: [{ticker: RVII, start: 2026-09-01, end: null}], listed: 2026-09-01, delisted: null, fate: active, approx: true, note: "venture-style BDC listed 2026; exclude from credit-BDC analyses"}
 
   # ---------------- active, renamed / ticker changed ----------------
   - cik: 1422183
@@ -120,6 +120,7 @@ companies:
     fate: active
     corporate_actions: ["2020-07-24 1:20 reverse split", "2021-01-01 internalized"]
   - cik: 1509470
+    category: venture
     name: Neostellar Capital (fka GSV Capital, SuRo Capital)
     tickers: [{ticker: GSVC, start: 2011-05-02, end: 2019-07-24}, {ticker: SSSS, start: 2019-07-24, end: 2026-06-26}, {ticker: NSLR, start: 2026-06-26, end: null}]
     listed: 2011-05-02
@@ -144,7 +145,7 @@ companies:
   # ---------------- BDC status changed while listed ----------------
   - {cik: 1000209, name: Medallion Financial, tickers: [{ticker: TAXI, start: 1996-05-23, end: 2018-04-02}, {ticker: MFIN, start: 2018-04-02, end: null}], listed: 1996-05-23, delisted: null, bdc_end: 2018-04-02, fate: converted, note: "withdrew BDC election 2018-04-02; only the BDC window is in the universe"}
   - {cik: 1587987, name: Newtek Business Services / NewtekOne, tickers: [{ticker: NEWT, start: 2014-11-12, end: null}], listed: 2014-11-12, delisted: null, bdc_start: 2014-11-12, bdc_end: 2023-01-06, fate: converted, note: "converted to BDC 2014-11-12 and to a bank holding company 2023-01-06"}
-  - {cik: 893739, name: Harris & Harris Group (now 180 Degree Capital), tickers: [{ticker: TINY, start: 1990-01-01, end: 2017-03-30}], listed: 1990-01-01, delisted: null, bdc_end: 2017-03-30, fate: converted, approx: true, note: "venture-equity BDC; became a registered CEF (TURN) 2017-03-30"}
+  - {cik: 893739, category: venture, name: Harris & Harris Group (now 180 Degree Capital), tickers: [{ticker: TINY, start: 1990-01-01, end: 2017-03-30}], listed: 1990-01-01, delisted: null, bdc_end: 2017-03-30, fate: converted, approx: true, note: "venture-equity BDC; became a registered CEF (TURN) 2017-03-30"}
 
   # ---------------- dead: merged / acquired / delisted ----------------
   - {cik: 817473, name: American Capital, tickers: [{ticker: ACAS, start: 1997-08-29, end: 2017-01-03}], listed: 1997-08-29, delisted: 2017-01-03, fate: acquired, successor: ARCC, note: "cash + ARCC stock"}
@@ -165,7 +166,7 @@ companies:
   - {cik: 1581934, name: American Capital Senior Floating, tickers: [{ticker: ACSF, start: 2014-01-16, end: 2018-08-16}], listed: 2014-01-16, delisted: 2018-08-16, fate: acquired, successor: null, verify: "2018 sale terms (cash sale to Ivy Hill / Ares affiliate?)"}
   - {cik: 1807427, name: Blue Owl Capital Corp III, tickers: [{ticker: OBDE, start: 2024-01-25, end: 2025-01-13}], listed: 2024-01-25, delisted: 2025-01-13, fate: merged, successor: OBDC}
   - {cik: 1464963, name: First Eagle Alternative Capital BDC (fka THL Credit), tickers: [{ticker: TCRD, start: 2010-04-22, end: 2020-07-28}, {ticker: FCRD, start: 2020-07-28, end: 2023-03-09}], listed: 2010-04-22, delisted: 2023-03-09, fate: acquired, successor: CCAP}
-  - {cik: 1444706, name: Crossroads Capital (fka Keating Capital, BDCA Venture), tickers: [{ticker: KIPO, start: 2011-12-12, end: 2014-06-24}, {ticker: BDCV, start: 2014-06-24, end: 2015-11-16}, {ticker: XRDC, start: 2015-11-16, end: 2017-06-23}], listed: 2011-12-12, delisted: 2017-06-23, fate: delisted, note: "venture-equity BDC; liquidated", verify: "ticker change dates approximated from EDGAR name changes"}
+  - {cik: 1444706, category: venture, name: Crossroads Capital (fka Keating Capital, BDCA Venture), tickers: [{ticker: KIPO, start: 2011-12-12, end: 2014-06-24}, {ticker: BDCV, start: 2014-06-24, end: 2015-11-16}, {ticker: XRDC, start: 2015-11-16, end: 2017-06-23}], listed: 2011-12-12, delisted: 2017-06-23, fate: delisted, note: "venture-equity BDC; liquidated", verify: "ticker change dates approximated from EDGAR name changes"}
 
 # EDGAR candidates (814- file number + listing evidence) deliberately left out.
 excluded:

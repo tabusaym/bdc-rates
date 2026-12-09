@@ -116,3 +116,72 @@ def choose(c: pd.DataFrame):
     v = use[use.period_end == p].value
     mode = v.mode().iloc[0] if v.duplicated().any() else v.iloc[0]
     return float(mode), p, len(v), float((v == mode).mean()), final.empty
+
+
+# Balance-sheet row: label followed directly by two column values ("$ 15.51 $ 15.34").
+NAV_ROW = re.compile(r"(?i)\b(?:net\s+asset\s+value|net\s+assets?|NAV)\s+(?:value\s+)?per\s+(?:common\s+)?(?:share|unit)(?:\s+(?:of\s+common\s+stock\s+)?outstanding)?(?:\s+at\s+end\s+of\s+(?:period|year))?[^$\d]{0,40}?"
+                     r"\$?\s*(\d{1,4}\.\d{2})\s*\$?\s*(\d{1,4}\.\d{2})\b")
+
+
+# "Net asset value per share (15,718,126 shares outstanding at ...) $ 17.39 $ 17.34"  (Capital Southwest)
+NAV_ROW_PAREN = re.compile(r"(?i)\bnet\s+asset\s+value\s+per\s+(?:common\s+)?share\s*\([^)]{0,250}\)\s*\$?\s*(\d{1,4}\.\d{2})\s*\$?\s*(\d{1,4}\.\d{2})\b")
+# "(per share 6/30/16: $5.28, 12/31/15: $5.35)"  (Rand Capital)
+NAV_PER_SHARE_PAREN = re.compile(r"(?i)\(\s*per\s+share\s+[\d/]+\s*:\s*\$\s*(\d{1,4}\.\d{2})")
+
+_BAD_PREFIX = re.compile(r"(?i)(increase|decrease|change|premium to|discount to|resulting|dilution|accretion)\W*(?:in\s+)?$")
+_BAD_CONTEXT = re.compile(r"(?i)subscription rights|exercise price|prior to (?:exercise|sale)|after (?:exercise|sale)|premium to net|discount to net|example|hypothetical|offering price")
+_BS_CONTEXT = re.compile(r"(?i)net assets,? (?:at )?end of (?:period|year)|total liabilities and (?:net assets|stockholders|shareholders)|total net assets|shares (?:of common stock )?outstanding|common shares outstanding|net assets \$")
+
+
+def balance_sheet_nav(text: str) -> float | None:
+    """First two-column NAV-per-share row that sits right under balance-sheet totals;
+    falls back to the first clean two-column row. Skips 'change in net assets per
+    share' rows and rights-offering illustration tables."""
+    clean = []
+    for m in NAV_ROW.finditer(text):
+        v = float(m.group(1))
+        if v < 1.0 or _BAD_PREFIX.search(text[max(0, m.start() - 30):m.start()]) \
+                or _BAD_CONTEXT.search(text[max(0, m.start() - 300):m.start()]):
+            continue
+        in_bs = bool(_BS_CONTEXT.search(text[max(0, m.start() - 400):m.start()]))
+        clean.append((in_bs, m.start(), v))
+    if not clean:
+        for pat in (NAV_ROW_PAREN, NAV_PER_SHARE_PAREN):
+            m = pat.search(text)
+            if m and float(m.group(1)) >= 1.0:
+                return float(m.group(1))
+        return None
+    bs = [c for c in clean if c[0]]
+    return (bs or clean)[0][2]
+
+
+# Statement of operations / financial highlights row, e.g.
+# "Net investment income per share (basic and diluted) $ 0.48 $ 0.46 $ 0.95 $ 0.90"
+NII_ROW = re.compile(r"(?i)\b(?:net\s+investment\s+income|NII)\s*(?:\(\s*loss\s*\)\s*)?(?:,\s*)?per\s+(?:common\s+)?share(?:\s*[-\u2014:]\s*basic(?:\s+and\s+diluted)?|\s*\([^)]{0,40}\))?[^$\d(]{0,25}?"
+                     r"\$?\s*(\(?\d{1,2}\.\d{2,3}\)?)\s*\$?\s*(\(?\d{1,2}\.\d{2,3}\)?)")
+
+
+def nii_row(text: str) -> float | None:
+    for m in NII_ROW.finditer(text):
+        raw = m.group(1)
+        v = float(raw.strip("()"))
+        if _BAD_CONTEXT.search(text[max(0, m.start() - 300):m.start()]):
+            continue
+        return -v if raw.startswith("(") else v
+    return None
+
+
+# Financial-highlights table: "Net asset value, beginning of period $ 10.18 $ 10.51 Net investment income (1) 0.20 0.30"
+# NOTE: in Q2/Q3 10-Qs many filers show year-to-date columns here; callers must de-cumulate.
+FH_NII = re.compile(r"(?i)net\s+asset\s+value,?\s+(?:at\s+)?beginning\s+of\s+(?:the\s+)?(?:period|year)[^A-Za-z]{0,60}?"
+                    r"(?:income\s+from\s+operations\s*(?:\(\w\))?\s*)?(?:\(\d\)\s*)?"
+                    r"net\s+investment\s+(?:income|loss)(?:\s*\(loss\))?\s*(?:\(\w{1,2}\)\s*)*\$?\s*(\(?\d{1,2}\.\d{2,3}\s*\)?)")
+
+
+def fh_nii(text: str) -> float | None:
+    m = FH_NII.search(text)
+    if not m:
+        return None
+    raw = m.group(1).replace(" ", "")
+    v = float(raw.strip("()"))
+    return -v if raw.startswith("(") else v

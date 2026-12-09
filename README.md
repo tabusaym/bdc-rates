@@ -33,9 +33,11 @@ so, can the lag be traded after costs?
 
 | Milestone | Status |
 | --- | --- |
-| M1 Universe and prices | Done for survivors; dead-name prices pending a data-source decision. See [reports/m1_data_notes.md](reports/m1_data_notes.md) |
-| M2 Fundamentals point-in-time (with as-of join test) | Next |
-| M3-M11 | Not started |
+| M1 Universe and prices | Done: 71 of 74 priced (Yahoo + Tiingo for dead names). See [reports/m1_data_notes.md](reports/m1_data_notes.md) |
+| M2 Fundamentals point-in-time (with as-of join test) | Done; NII partial. See [reports/m2_data_notes.md](reports/m2_data_notes.md) |
+| M3 Discount panel + Stage 0 | Done. See [reports/m3_notes.md](reports/m3_notes.md) |
+| M4-M6 | In progress in parallel threads |
+| M7-M11 | Not started (M7 is the gate) |
 
 ## Rules for this codebase
 

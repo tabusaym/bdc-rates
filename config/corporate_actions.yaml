@@ -1,0 +1,15 @@
+# Corporate actions the price data does not show. Ratio convention = Yahoo/Tiingo:
+# new shares per old share (2.0 = 2-for-1; 0.444 = 1-for-2.25 reverse).
+splits_not_in_prices:
+  - {cik: 1494538, ticker: CCT, date: 2017-11-13, ratio: 0.4444444, note: "1-for-2.25 reverse split immediately before NYSE listing; verify date"}
+  - {cik: 1525759, ticker: FSKR, date: 2020-06-15, ratio: 0.25, note: "FSIC II 1-for-4 reverse split at merger/listing; verify"}
+  - {cik: 1534254, ticker: CION, date: 2021-09-21, ratio: 0.5, note: "1-for-2 reverse split before NYSE listing; verify"}
+  - {cik: 1535778, ticker: MSIF, date: 2025-01-28, ratio: 0.5, note: "1-for-2 reverse split at NYSE listing (Jan 2025); prices start at listing so the split is not in price data; verify date"}
+
+# NAV values flagged by the outlier screen and reviewed by hand.
+nav_reviewed:
+  - {cik: 1495584, period_from: 2022-06-30, period_to: 2026-12-31, verdict: real, note: "Firsthand NAV collapse (venture marks); excluded from credit analyses"}
+  - {cik: 1508655, period_from: 2012-01-01, period_to: 2013-12-31, verdict: real, note: "TPG Specialty pre-IPO per-unit NAV; before listing, unused"}
+  - {cik: 1653384, period_from: 2016-01-01, period_to: 2017-12-31, verdict: real, note: "Runway pre-IPO; before listing, unused"}
+  - {cik: 1490349, period_from: 2020-12-11, period_to: 2020-12-11, verdict: real, note: "Medley fiscal-year change stub period, post 1:20 split"}
+  - {cik: 1143513, period_from: 2024-03-31, period_to: 2024-03-31, verdict: real_pre_split_basis, note: "reported on pre-split basis although filed after the April 2024 1-for-2 reverse split; discount step must divide by the split ratio"}

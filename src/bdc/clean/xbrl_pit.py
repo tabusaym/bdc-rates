@@ -41,4 +41,7 @@ def facts_pit(cik: int) -> pd.DataFrame:
     df = pd.DataFrame(rows)
     if df.empty:
         return df
-    return df.sort_values(["filed", "accession"]).drop_duplicates(["cik", "var", "period_end"], keep="first")
+    df = df.sort_values(["filed", "accession"]).drop_duplicates(["cik", "var", "period_end"], keep="first")
+    # a value first tagged years later (often split-restated) is not what was public at the time
+    df["timely"] = (df.filed - df.period_end).dt.days <= 150
+    return df
