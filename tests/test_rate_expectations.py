@@ -62,3 +62,13 @@ def test_past_meetings_ignored():
     implied = {pd.Period("2024-09", "M"): 5.0}
     path = rx.meeting_path(pd.Timestamp("2024-09-20"), implied, 5.0, None, _meetings("2024-09-18"), 1)
     assert path == []
+
+
+def test_futures_symbol_decade_resolution():
+    from bdc.ingest.futures import _contract_month
+    t = pd.Timestamp("2019-12-20")
+    assert _contract_month("ZQZ9", t) == pd.Period("2019-12", "M")
+    assert _contract_month("ZQF0", t) == pd.Period("2020-01", "M")
+    assert _contract_month("SR3H1", t) == pd.Period("2021-03", "M")
+    assert _contract_month("ZQZ24", t) == pd.Period("2024-12", "M")
+    assert _contract_month("ZQZ9-ZQF0", t) is None

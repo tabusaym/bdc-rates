@@ -1,6 +1,6 @@
 # M4 rate expectations and M5 controls: data notes
 
-Built 2026-12-09. Rebuild: `python -m bdc.ingest.fred`, `python -m bdc.features.controls`,
+Built 2026-12-09. Futures from Databento CME settlements (cost $1.91 for ZQ + $1.81 for SR3 statistics, 2011-2026, from Taha's free credit). Rebuild: `python -m bdc.ingest.fred`, `python -m bdc.features.controls`,
 `python scripts/build_rate_expectations.py`, `python scripts/validate_fedwatch.py`.
 
 ## Outputs
@@ -8,7 +8,8 @@ Built 2026-12-09. Rebuild: `python -m bdc.ingest.fred`, `python -m bdc.features.
 | File | What | Coverage |
 | --- | --- | --- |
 | `config/fomc_calendar.yaml` | Every FOMC meeting 2012-2026 plus tentative 2027, with unscheduled meetings (2013-10-16, 2014-03-04, 2019-10-04, 2020-03-02/03, 2020-03-15), the cancelled 2020-03-17/18 meeting and notation votes | Checked against federalreserve.gov calendar pages |
-| `data/processed/rate_expectations_daily.parquet` | 2Y/1Y/6M yields, EFFR, SOFR, target midpoint, bill-curve 12M proxy, front-month fed funds futures, next-meeting odds | 2012-01-03 on, SPY trading days |
+| `data/processed/rate_expectations_daily.parquet` | 2Y/1Y/6M yields, EFFR, SOFR, target midpoint, bill-curve 12M proxy, front-month fed funds futures, next and next-but-one meeting odds, fed funds 12M implied rate, SOFR-futures 12M rate | 2012-01-03 on, every SPY trading day (SOFR futures from 2018-05) |
+| `data/processed/zq_settlements.parquet`, `sr3_settlements.parquet` | Daily CME settlement for every fed funds / 3M SOFR contract, extracted from Databento (raw ~0.5 GB files are gitignored) | 2011-2026 / 2018-2026 |
 | `data/processed/controls_daily.parquet`, `controls_weekly.parquet` | Total-return index and returns for SPY, IWM, KRE, BIZD, BKLN, SRLN, HYG, JNK; HY OAS, Baa-10Y spread, VIX | BIZD from 2013-02, SRLN from 2013-04, HY OAS from 2023-12 |
 | `reports/m4_fedwatch_validation.csv` | Our cut/hike odds vs FedWatch values quoted in the press | 5 dates, mean gap 3.2 pts |
 
@@ -23,13 +24,13 @@ Built 2026-12-09. Rebuild: `python -m bdc.ingest.fred`, `python -m bdc.features.
 
 - **2Y yield** (DGS2): the first-pass measure. Full history.
 - **Next-meeting odds** (FedWatch method): from fed funds futures, using realized EFFR for past days of the current month and the next month's contract when a meeting falls in the last week of the month.
-- **12-month-ahead implied rate**: the fed funds contract 12 months out. Needs the full contract history (Databento). Until then, `fwd_6m12m_bill` is a free proxy (6m-to-12m forward from the 6M and 1Y CMT yields; it includes term premium and the bill-EFFR basis, so use it in changes).
-- Weekly changes, 2012-2024: correlation with the 2Y change is 0.86 for the 1Y yield and 0.85 for the bill forward. The front-month futures change correlates only 0.15, because it moves mainly around meetings. That is the trade-off Taha raised: near-meeting odds are clean but rarely move, while 12-month expectations move every week.
+- **12-month-ahead implied rate** (`implied_12m`): the fed funds contract for the month 12 months out. Cross-check: the 3M SOFR futures rate for the quarter starting 12 months out (`sr3_implied_12m`) differs by 2bp on average and its weekly changes correlate 0.93. `fwd_6m12m_bill` is kept as a free fallback.
+- Weekly changes in `implied_12m` correlate 0.82 (2012-15), 0.93 (2016-19) and 0.94 (2020-24) with the 2Y yield. Next-meeting expected change correlates only 0.02-0.38 with it, and next-two-meetings 0.04-0.54. That is the trade-off Taha raised: near-meeting odds are clean but mostly move around meetings, while 12-month expectations move every week. Both go into the regressions.
 - 2012-2015 is the zero lower bound: cut odds are near zero by construction, so the regressions should use the 2Y or 12-month measure there.
 
 ## Validation against FedWatch
 
-FedWatch history is not free, so the reference values are figures quoted in the press (URLs in the CSV). Our numbers use Yahoo's last trade rather than CME settlement, which accounts for some of the gap.
+FedWatch history is not free, so the reference values are figures quoted in the press (URLs in the CSV). Gaps come from the press snapshot time (intraday vs our close) and FedWatch's own rate assumptions.
 
 | Close | Meeting | Outcome | FedWatch (press) | Ours |
 | --- | --- | --- | --- | --- |
@@ -41,6 +42,6 @@ FedWatch history is not free, so the reference values are figures quoted in the 
 
 ## Known gaps
 
-- **Expired futures contracts**: Yahoo only keeps the current-month contract and live contracts. With the free source, next-meeting odds exist only on days when the next meeting is in the current month (about 20-50% of days per year), and m2 / the 12-month implied rate are empty. Taha chose Databento's free signup credit (2026-12-09) for the full history; `bdc.ingest.futures.databento_pull` checks the cost first and refuses above a cap.
+- **Futures data**: Yahoo only keeps live contracts, so the full history comes from Databento (CME settlements, final flag preferred; preliminary settlements arrive ~2pm CT, before the equity close). Settlement and Yahoo last-trade odds were identical on all 5 validation dates.
 - **HY OAS**: FRED now serves only ~3 years of ICE BofA data (licensing). For 2012 onward use HYG/JNK returns and the Baa-10Y spread; HY OAS is a robustness check for 2024+.
 - **ETF flows**: BKLN/SRLN carry flow noise, as the handoff doc warns.

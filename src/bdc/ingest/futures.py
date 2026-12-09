@@ -97,7 +97,7 @@ def yahoo_live_contracts(root: str = "ZQ", months_ahead: int = 24, pull_date: st
 
 
 # ----------------------------------------------------------------------- Databento
-DB_HUB = "https://hub.databento.com/v0"
+DB_HUB = "https://hist.databento.com/v0"
 
 
 def databento_key() -> str | None:
@@ -146,42 +146,64 @@ def databento_pull(root: str = "ZQ", schema: str = "statistics", start: str = "2
     return dest
 
 
-def _contract_month(symbol: str) -> pd.Period | None:
-    """'ZQZ4' / 'ZQZ24' / 'SR3H25' -> Period. Single-digit years are resolved to 2010-2029."""
+def _contract_month(symbol: str, trade_date: pd.Timestamp) -> pd.Period | None:
+    """'ZQZ4' / 'ZQZ24' / 'SR3H5' -> Period. A single-digit year is resolved to the
+    first year >= the trade date's year with that last digit (CME lists < 10 years out).
+    Spreads ('ZQZ4-ZQF5') and anything else return None."""
     s = symbol.strip()
+    if "-" in s or ":" in s:
+        return None
     for root in ("SR3", "ZQ"):
         if s.startswith(root):
             rest = s[len(root):]
             break
     else:
         return None
-    if len(rest) < 2 or rest[0] not in MONTH_CODES or not rest[1:].isdigit() or "-" in s:
+    if len(rest) < 2 or rest[0] not in MONTH_CODES or not rest[1:].isdigit():
         return None
-    y = int(rest[1:])
-    y = 2000 + y if y >= 10 else (2010 + y if y >= 0 else None)
-    return pd.Period(year=y, month=MONTH_CODES.index(rest[0]) + 1, freq="M")
+    month = MONTH_CODES.index(rest[0]) + 1
+    if len(rest) == 2:
+        y0 = trade_date.year
+        y = y0 + (int(rest[1]) - y0 % 10) % 10
+        if pd.Period(year=y, month=month, freq="M") < trade_date.to_period("M"):
+            y += 10
+    else:
+        y = 2000 + int(rest[1:])
+    return pd.Period(year=y, month=month, freq="M")
 
 
-def parse_databento_settlements(path: Path) -> pd.DataFrame:
-    """Settlement prices (stat_type 3) from a statistics CSV -> date, contract_month, price.
+def parse_databento_settlements(path: Path, chunksize: int = 2_000_000) -> pd.DataFrame:
+    """Settlement prices (stat_type 3) from a statistics CSV -> date, contract_month, symbol, price, final.
 
-    Databento single-digit year codes are ambiguous across decades; the
-    resolver above assumes 2010-2029, and a contract is dropped if its implied
-    expiry is before the trade date (an expired symbol reused a decade later).
+    Streams the file (it is several GB uncompressed). ``ts_ref`` is the trading
+    session the settlement belongs to; the last message per (session, symbol)
+    wins, so a final settlement replaces a preliminary one.
     """
-    import zstandard  # optional dependency, only needed for Databento files
+    import zstandard  # optional dependency: pip install .[databento]
 
-    with open(path, "rb") as fh:
-        raw = zstandard.ZstdDecompressor().stream_reader(fh).read()
-    df = pd.read_csv(io.BytesIO(raw))
-    df = df[df["stat_type"] == 3]  # settlement price
-    df["date"] = pd.to_datetime(df["ts_ref"].where(df["ts_ref"].notna(), df["ts_event"]), utc=True,
-                                format="mixed").dt.tz_convert("America/Chicago").dt.tz_localize(None).dt.normalize()
-    df["contract_month"] = df["symbol"].map(_contract_month)
+    cols = ["ts_recv", "ts_ref", "price", "stat_type", "stat_flags", "symbol"]
+    parts = []
+    with open(path, "rb") as fh, zstandard.ZstdDecompressor().stream_reader(fh) as zr:
+        text = io.TextIOWrapper(zr, encoding="utf-8")
+        for ch in pd.read_csv(text, usecols=cols, chunksize=chunksize):
+            ch = ch[(ch["stat_type"] == 3) & ~ch["symbol"].str.contains("-", regex=False)]
+            if len(ch):
+                parts.append(ch)
+    df = pd.concat(parts, ignore_index=True)
+    ref = pd.to_datetime(df["ts_ref"], utc=True, format="ISO8601", errors="coerce")
+    n_bad = int(ref.isna().sum())
+    if n_bad:
+        print(f"parse_databento_settlements: dropped {n_bad} rebroadcast settlements with no ts_ref")
+    df, ref = df[ref.notna()], ref[ref.notna()]
+    # ts_ref is 00:00 UTC of the CME trade date (the Monday session that opens Sunday
+    # evening has Monday's ts_ref), so the UTC calendar date is the trade date.
+    # Rows without ts_ref are open-of-session rebroadcasts of an earlier settlement.
+    df["date"] = ref.dt.tz_localize(None).dt.normalize()
+    # stat_flags bit 0 = final settlement; prefer final, then the latest message
+    df["final"] = (df["stat_flags"] & 1).astype(bool)
+    df = df.sort_values(["final", "ts_recv"]).drop_duplicates(["date", "symbol"], keep="last")
+    df["contract_month"] = [_contract_month(sym, d) for sym, d in zip(df["symbol"], df["date"])]
     df = df.dropna(subset=["contract_month"])
-    df = df[df["contract_month"] >= df["date"].dt.to_period("M")]
-    df = (df.sort_values("ts_recv").drop_duplicates(["date", "symbol"], keep="last")
-            .rename(columns={"price": "price"}))
-    out = df[["date", "contract_month", "symbol", "price"]].copy()
+    out = df[["date", "contract_month", "symbol", "price", "final"]].sort_values(["date", "contract_month"])
     out["implied_rate"] = 100 - out["price"]
     return out.reset_index(drop=True)

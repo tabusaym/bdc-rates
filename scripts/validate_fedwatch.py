@@ -11,7 +11,7 @@ import pandas as pd
 
 from bdc.features import rate_expectations as rx
 from bdc.ingest import futures
-from bdc.utils.paths import REPORTS
+from bdc.utils.paths import PROCESSED, REPORTS
 
 REF = [
     # close_date, meeting, outcome described, reported prob of that outcome, source
@@ -35,7 +35,8 @@ def prob_of(row, outcome: str) -> float:
 def main():
     fm = futures.yahoo_front_month()
     dates = pd.DatetimeIndex(sorted({r[0] for r in REF}))
-    ours = rx.fedwatch_daily(fm[fm.date.isin(dates)], dates, n_meetings=1).set_index("date")
+    yh = rx.fedwatch_daily(fm[fm.date.isin(dates)], dates, n_meetings=1).set_index("date")
+    ours = pd.read_parquet(PROCESSED / "rate_expectations_daily.parquet").set_index("date")
     rows = []
     for d, mtg, outcome, ref_p, src in REF:
         o = ours.loc[pd.Timestamp(d)]
@@ -43,7 +44,8 @@ def main():
         p = prob_of(o, outcome)
         rows.append(dict(close_date=d, meeting=mtg, outcome=outcome, fedwatch_reported=ref_p, ours=round(p, 3),
                          diff_pts=round((p - ref_p) * 100, 1), our_exp_change_bp=round(o["m1_exp_change_bp"], 1),
-                         source=src))
+                         ours_yahoo=round(prob_of(yh.loc[pd.Timestamp(d)], outcome), 3),
+                         fut_source=o["fut_source"], source=src))
     out = pd.DataFrame(rows)
     out.to_csv(REPORTS / "m4_fedwatch_validation.csv", index=False)
     print(out.drop(columns="source").to_string(index=False))
