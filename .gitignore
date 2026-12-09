@@ -10,3 +10,6 @@ data/interim/
 .ipynb_checkpoints/
 data/raw/edgar/docs/
 data/raw/edgar/companyfacts/
+# Databento statistics downloads are ~0.5 GB each (paid from Taha's credit; keep a local copy).
+# Settlements extracted from them are committed as data/processed/*_settlements.parquet
+data/raw/futures/databento/
