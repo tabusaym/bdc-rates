@@ -1,0 +1,18 @@
+# BCSF 10-K period 2025-12-31 filed 2026-02-27 acc 0001193125-26-077703
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. We will generally invest in illiquid loans and securities including debt and equity securities of middle-market companies. Because we expect that there will not be a readily available market for many of the investments in our portfolio, we expect to value many of our portfolio investments at fair value as determined in good faith by the Board using a documented valuation policy and a consistently applied valuation process. Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may differ significantly from the values that would have been used had a readily available market value existed for such investments, and the differences could be material. There have been no material quantitative changes in reported market risk exposures in comparison to the information reported in the prior period.
+Assuming that the statement of financial condition as of December 31, 2025 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following table shows the annualized impact of hypothetical base rate changes in interest
+90
+rates (dollars in thousands). Net increase (decrease) in net investment income (as shown in the table below) includes the impact of incentive fees.
+Net Increase
+Increase | Increase | (Decrease) in Net
+(Decrease) in | (Decrease) in | Investment
+Change in Interest Rates | Interest Income | Interest Expense | Income
+Down 100 Basis Points | (17,469 | (8,730 | (7,210
+Down 200 Basis Points | (34,662 | (17,460 | (14,192
+Down 300 Basis Points | (47,342 | (25,316 | (18,171
+Up 100 Basis Points | 17,755 | 8,730 | 7,446
+Up 200 Basis Points | 35,510 | 17,460 | 14,891
+Up 300 Basis Points | 53,266 | 26,190 | 22,338
+From time to time, we may make investments that are denominated in a foreign currency. These investments are translated into U.S. dollars at the balance sheet date, exposing us to movements in foreign exchange rates. We may employ hedging techniques to minimize these risks, but we cannot assure you that such strategies will be effective or without risk to us. We may seek to utilize instruments such as, but not limited to, forward contracts to seek to hedge against fluctuations in the relative values of our portfolio positions from changes in currency exchange rates.
+

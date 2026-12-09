@@ -1,0 +1,40 @@
+# MCGC 10-K period 2011-12-31 filed 2012-03-01 acc 0001193125-12-091212
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+There were a number of indicators of modest growth in the United States’
+economy during 2011. However, certain leading and lagging indicators suggest continuing risk and volatility. In the event of renewed financial turmoil affecting the banking system and financial markets, the financial position and results of
+operations of certain of the middle-market companies in our portfolio could be affected adversely, which ultimately could lead to difficulty in their meeting debt service requirements and an increase in defaults.
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Our net interest income is
+affected by changes in various interest rates, including LIBOR, prime rates and commercial paper rates. As of December 31, 2011, approximately 88.2% of our loan portfolio, at fair value, bore interest at a spread to LIBOR or prime rate, and
+11.8% at a fixed interest rate. As of December 31, 2011, approximately 79.2% of our loan portfolio, at fair value, had LIBOR floors between 1.0% and 3.0% on the LIBOR base index and prime floors between 1.75% and 6.0%. The three-month
+weighted-average LIBOR interest rate was 0.48% as of December 31, 2011. Thus, the LIBOR floors in these loan investments lessen the impact of such historically low LIBOR rates.
+We regularly measure exposure to interest rate risk. We assess interest rate risk and we manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our
+interest rate sensitive
+72
+Table of Contents
+liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. We also enter into derivative transactions
+in connection with our financing vehicles. During the quarter ended March 31, 2009, in connection with our financing vehicle requirements, we entered into two interest rate swaps, having notional amounts of $8.7 million and
+$12.5 million at interest rates of 9.0% and 13.0%, respectively. These swap agreements expired in August 2011.
+The following table shows
+a comparison of the interest rate base for our interest-bearing cash, outstanding commercial loans, at cost, and our outstanding borrowings as of December 31, 2011 and December 31, 2010:
+December 31, 2011 | December 31, 2010
+(in thousands) | Interest BearingCash andCommercial Loans | Borrowings | Interest BearingCash andCommercial Loans | Borrowings
+Money market rate | 51,211 | — | 23,244 | —
+Prime rate | 27,867 | — | 49,227 | —
+LIBOR
+30-day | 71,794 | — | 92,787 | —
+60-day | 12,500 | — | — | —
+90-day | 462,293 | 237,080 | 478,896 | 311,880
+180-day | 14,038 | — | — | —
+Commercial paper | — | 55,822 | — | 100,251
+Fixed rate | 109,640 | 137,317 | 257,536 | 134,751
+Total | 749,343 | 430,219 | 901,690 | 546,882
+Based on our December 31, 2011 balance sheet, the following table shows the impact to net income of hypothetical
+base rate increases in interest rates, assuming no changes in our investment and borrowing structure. The impact to net income of hypothetical base rate decreases in interest rates is not shown in the following table because as of December 31,
+2011, the quarterly average LIBOR was 0.48% and a 100-basis point decrease could not occur:
+(dollars in thousands) Basis Point Change | InterestIncome | InterestExpense | Net Income(Loss)
+100 | 2,272 | 2,929 | (657
+200 | 8,544 | 5,858 | 2,686
+300 | 16,537 | 8,787 | 7,750
+73
+Table of Contents
+

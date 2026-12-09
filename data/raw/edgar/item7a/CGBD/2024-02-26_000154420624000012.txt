@@ -1,0 +1,24 @@
+# CGBD 10-K period 2023-12-31 filed 2024-02-26 acc 0001544206-24-000012
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in the valuations of our investment portfolio and interest rates.
+Valuation Risk
+Our investments generally do not have a readily available market price. Our Investment Adviser, as the valuation designee pursuant to Rule 2a-5 under the Investment Company Act, values our investments for which market quotations are not readily available in good faith at fair value in accordance with our valuation policy. There is no single standard for determining fair value in good faith. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may fluctuate from period to period. In addition, because of the inherent uncertainty of valuation, these estimated values may differ significantly from the values that would have been used had a ready market for the investments existed, and it is possible that the difference could be material.
+Interest Rate Risk
+As of December 31, 2023, on a fair value basis, approximately 1.2% of our debt investments bear interest at a fixed rate and approximately 98.8% of our debt investments bear interest at a floating rate, which primarily are subject to interest rate floors. The Credit Facility is also subject to floating interest rates and is primarily paid based on floating SOFR rates. The 2028 Notes, which bear a fixed rate, are hedged by entering into fixed to floating interest rate swaps, in order to align the interest rates of our liabilities in our investment portfolio
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. There can be no assurance that a significant change in market interest rates will not have a material adverse effect on our income in the future.
+The following table estimates the potential changes in net cash flow generated from interest income, should interest rates increase or decrease by 100, 200 or 300 basis points. These hypothetical interest income calculations are based on a model of the settled debt investments in our portfolio, excluding structured finance obligations and our investments in Credit Fund and Credit Fund II, held as of December 31, 2023 and 2022, and are only adjusted for assumed changes in the underlying base interest rates and the impact of that change on interest income. Interest expense is calculated based on outstanding secured borrowings and notes payable as of December 31, 2023 and 2022 and based on the terms of our Credit Facility and notes payable. Interest expense on our Credit Facility and notes payable is calculated using the stated interest rate as of December 31, 2023 and 2022, adjusted for the hypothetical changes in rates, as shown below. We intend to continue to finance a portion of our investments with borrowings and the interest rates paid on our borrowings may significantly impact our net interest income.
+We regularly measure exposure to interest rate risk. We assess interest rate risk and manage interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+77
+Table of Contents
+Based on our Consolidated Statements of Assets and Liabilities as of December 31, 2023 and 2022, the following table shows the annual impact on net investment income of base rate changes in interest rates for our settled debt investments (considering interest rate floors for variable rate instruments), excluding our investments in Credit Fund and Credit Fund II, and outstanding secured borrowings and notes payable assuming no changes in our investment and borrowing structure:
+As of December 31, 2023 | As of December 31, 2022
+Basis Point Change | InterestIncome | InterestExpense | NetInvestmentIncome | InterestIncome | InterestExpense | NetInvestmentIncome
+Up 300 basis points | 44,769 | (23,087) | 21,682 | 48,535 | (25,939) | 22,596
+Up 200 basis points | 29,846 | (15,391) | 14,455 | 32,357 | (17,293) | 15,064
+Up 100 basis points | 14,923 | (7,696) | 7,227 | 16,178 | (8,646) | 7,532
+Down 100 basis points | (14,923) | 7,696 | (7,227) | (16,178) | 8,646 | (7,532)
+Down 200 basis points | (29,846) | 15,391 | (14,455) | (32,249) | 17,287 | (14,962)
+Down 300 basis points | (44,740) | 23,087 | (21,653) | (48,089) | 25,744 | (22,345)
+78
+Table of Contents
+

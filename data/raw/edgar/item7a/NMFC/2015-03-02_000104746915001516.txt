@@ -1,0 +1,32 @@
+# NMFC 10-K period 2014-12-31 filed 2015-03-02 acc 0001047469-15-001516
+Quantitative and Qualitative Disclosures About Market Risk
+The Company is subject to certain financial market risks, such as interest rate fluctuations. During the year ended December 31,
+2014, certain of the loans held in the Company's portfolio had floating interest rates. As of December 31, 2014, approximately 87.7% of investments at fair value (excluding investments on
+non-accrual, revolvers, delayed draws and non-interest bearing equity investments) represent floating-rate investments with a LIBOR floor (includes investments bearing prime interest rate contracts)
+and approximately 12.3% of investments at fair value represent fixed-rate investments. Additionally, the Company's senior secured revolving credit facilities are also subject to floating interest
+rates and are currently paid based on one-month floating LIBOR rates.
+The
+following table estimates the potential changes in net cash flow generated from interest income and expenses, should interest rates increase by 100, 200 or 300 basis points, or
+decrease by 25 basis points. Interest income is calculated as revenue from interest generated from the Company's portfolio of investments held on December 31, 2014. Interest expense is
+calculated based on the terms of the Company's outstanding revolving credit facilities and convertible notes. For the Company's floating rate credit facilities, the Company uses the outstanding
+balance as of December 31, 2014. Interest expense on the Company's floating rate credit facilities are calculated using the interest rate as of December 31, 2014, adjusted for the
+hypothetical changes in rates, as shown below. The base interest rate case assumes the rates on the Company's portfolio investments remain unchanged from the actual effective interest rates as of
+December 31, 2014. These hypothetical calculations are based on a model of the investments in our portfolio, held as of December 31, 2014, and are only adjusted for assumed changes in
+the underlying base interest rates.
+103
+Table of Contents
+Actual
+results could differ significantly from those estimated in the table.
+Change in Interest Rates | Estimated Percentage Change in Interest Income Net of Interest Expense (unaudited)
+–25 Basis Points | 0.69 | %(1)
+Base Interest Rate | —
++100 Basis Points | (2.98 | )%
++200 Basis Points | 2.73
++300 Basis Points | 9.16
+(1)Limited
+to the lesser of the December 31, 2014 LIBOR rates or a decrease of 25 basis points.
+The
+Company was not exposed to any foreign currency exchange risks as of December 31, 2014.
+104
+Table of Contents
+

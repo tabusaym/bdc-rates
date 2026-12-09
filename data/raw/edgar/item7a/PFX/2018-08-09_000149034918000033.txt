@@ -1,0 +1,21 @@
+# PFX 10-Q period 2018-06-30 filed 2018-08-09 acc 0001490349-18-000033
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments and cash and cash equivalents. Our investment income will be affected by changes in various interest rates, including LIBOR, to the extent our debt investments include floating interest rates. In the future, we expect other loans in our portfolio will have floating interest rates. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act. For the nine months ended June 30, 2018, we did not engage in hedging activities.
+As of June 30, 2018, 79.1% of our income-bearing investment portfolio bore interest based on floating rates. The composition of our floating rate debt investments by cash interest rate LIBOR floor as of June 30, 2018 was as follows (dollars in thousands):
+June 30, 2018
+LIBOR Floor | Fair Value | % of FloatingRate Portfolio
+Under 1% | 12,273 | 3.4
+1% to under 2% | 330,922 | 92.4
+2% to under 3% | 14,966 | 4.2
+Total | 358,161 | 100.0
+Based on our Consolidated Statements of Assets and Liabilities as of June 30, 2018, the following table (dollars in thousands) shows the approximate increase/(decrease) in components of net assets resulting from operations of hypothetical LIBOR base rate changes in interest rates, assuming no changes in our investment and capital structure.
+Basis point increase/(decrease) | Interest Income(1) | Interest Expense | Net Increase/(Decrease)
+300 | 10,900 | 45 | 10,855
+200 | 7,200 | 30 | 7,170
+100 | 3,600 | 15 | 3,585
+(100) | (3,400 | (15 | (3,385
+(200) | (4,200 | (30 | (4,170
+(300) | (4,200 | (45 | (4,155
+(1) | Assumes no defaults or prepayments by portfolio companies over the next twelve months.
+16
+

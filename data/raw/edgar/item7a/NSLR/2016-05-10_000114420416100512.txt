@@ -1,0 +1,21 @@
+# NSLR 10-Q period 2016-03-31 filed 2016-05-10 acc 0001144204-16-100512
+Quantitative and Qualitative Disclosures about Market Risk
+Market Risk
+Our equity investments are primarily in growth companies that in many cases have short operating histories and are generally illiquid. In addition to the risks that these companies may fail to achieve their objectives, the price we may receive for these companies in private transactions may be significantly impacted by periods of disruption and instability in the capital markets such as the recent market volatility in China and geopolitical unrest in the Middle East. While these periods of disruption generally have little actual impact on the operating results of our equity investments, these events may significantly impact
+the prices that market participants will pay for our equity investments in private transactions. This may have a significant impact on the valuation of our equity investments.
+Interest Rate Risk
+We are subject to financial market risks, which could include, to the extent we utilize leverage with variable rate structures, changes in interest rates. As we invest primarily in equity rather than debt instruments, we would not expect fluctuations in interest rates to directly impact the return on our portfolio investments, although any significant change in market interest rates could potentially have an indirect effect on the business, financial condition and results of operations of the portfolio companies in which we invest.
+As of March 31, 2016, all of our debt investments bore a fixed rate of interest. As of March 31, 2016, all of our borrowings bear a fixed rate of interest with the exception of the Credit Facility which is indexed to the
+51
+TABLE OF CONTENTS
+prime rate. We do not expect a significant impact on net investment income due to changes in the prime rate, based on its historical stability. The table below, however, indicates the impact on our net investment income should the prime rate rise.
+Based on our March 31, 2016 balance sheet, the following table shows the annual impact on net income of changes in interest rates assuming no changes in our investment and borrowing structure:
+Basis Point Change | Interest Income | Interest Expense | Net Income/ (Loss)
+Up 300 Basis points | — | 330,000 | (330,000
+Up 200 Basis points | — | 300,000 | (300,000
+Up 100 Basis points | — | 270,000 | (270,000
+Down 100 Basis points | — | — | —
+Down 200 Basis points | — | — | —
+Down 300 Basis points | — | — | —
+Although we believe that this measure is indicative of our sensitivity to interest rate changes, it does not adjust for potential changes in credit quality, size and composition of the assets on the Condensed Consolidated Statements of Assets and Liabilties and other business developments that could affect net increase in net assets resulting from operations, or net income.
+

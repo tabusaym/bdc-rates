@@ -1,0 +1,36 @@
+# PFX 10-Q period 2017-03-31 filed 2017-05-09 acc 0001628280-17-005196
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments and cash and cash equivalents. Our investment income will be affected by changes in various interest rates, including LIBOR, to the extent our debt investments include floating interest rates. In the future, we expect other loans in our portfolio will have floating rates. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act. For the six months ended March 31, 2017, we did not engage in hedging activities.
+As of March 31, 2017, 83.4% of our income-bearing investment portfolio bore interest based on floating rates. The composition of our floating rate debt investments by cash interest rate floor as of March 31, 2017 was as follows (dollars in thousands):
+March 31, 2017
+Fair Value | % of FloatingRate Portfolio
+Under 1% | 97,934 | 15.3
+1% to under 2% | 491,085 | 76.9
+2% to under 3% | 35,632 | 5.6
+3% | 14,096 | 2.2
+Total | 638,747 | 100.0
+Based on our Consolidated Statement of Assets and Liabilities as of March 31, 2017, the following table (dollars in thousands) shows the approximate increase/(decrease) in components of net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes in our investment and capital structure.
+Basis point increase(1) | Interest Income | Interest Expense | Net Increase/(Decrease)
+100 | 4,700 | 2,100 | 2,600
+200 | 11,100 | 4,200 | 6,900
+300 | 17,600 | 6,200 | 11,400
+400 | 24,000 | 8,300 | 15,700
+500 | 30,400 | 10,400 | 20,000
+As of September 30, 2016, 78.7% of our income-bearing investment portfolio bore interest based on floating rates. The composition of our floating rate debt investments by cash interest rate floor as of September 30, 2016 was as follows (dollars in thousands):
+September 30, 2016
+Fair Value | % of FloatingRate Portfolio
+Under 1% | 141,508 | 22.1
+1% to under 2% | 445,742 | 69.6
+2% to under 3% | 35,632 | 5.6
+3% | 17,033 | 2.7
+Total | 639,915 | 100.0
+Based on our Consolidated Statement of Assets and Liabilities as of September 30, 2016, the following table (dollars in thousands) shows the approximate increase/(decrease) in components of net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes in our investment and capital structure.
+Basis point increase(1) | Interest Income | Interest Expense | Net Increase/(Decrease)
+100 | 3,900 | 1,900 | 2,000
+200 | 9,700 | 3,800 | 5,900
+300 | 17,200 | 5,600 | 11,600
+400 | 24,600 | 7,500 | 17,100
+500 | 30,100 | 9,400 | 20,700
+(1) | A hypothetical decline in interest rates would not have a material impact on our financial statements.
+14
+

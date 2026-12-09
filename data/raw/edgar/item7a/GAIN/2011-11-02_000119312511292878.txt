@@ -1,0 +1,18 @@
+# GAIN 10-Q period 2011-09-30 filed 2011-11-02 acc 0001193125-11-292878
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market
+changes that affect market sensitive instruments. The primary risk we believe we are exposed to is interest rate risk. While we expect that ultimately approximately 20% of the loans in our portfolio will be made at fixed rates, with approximately
+80% made at variable rates or variables rates with a floor mechanism, all of our variable-rate loans have rates associated with either the current LIBOR or Prime Rate. At September 30, 2011, our portfolio, at cost, consisted of the following
+breakdown in relation to all outstanding debt investments:
+70.5 | Variable rates with a floor and no ceiling
+29.5 | Fixed rates
+100.0 | Total
+There have been no material changes in the quantitative and qualitative market risk disclosures for the three months
+ended September 30, 2011, from those disclosed in our Annual Report on Form 10-K for the fiscal year ended March 31, 2011, as filed with the SEC on May 23, 2011.
+In May 2009, we entered into an interest rate cap agreement with BB&T that effectively limited the interest rate on a portion of the borrowings under the line of credit pursuant to the terms of
+the Credit Facility. The interest rate cap had a notional amount of $45.0 million at a cost of approximately $39. The interest rate cap agreement expired in May 2011, and a realized loss of $39 was recorded during the three months ended
+June 30, 2011.
+In April 2010, we entered into a forward interest rate cap agreement, effective May 2011 and expiring in May 2012,
+for a notional amount of $45.0 million that effectively limits the interest rate on a portion of the borrowings under the line of credit pursuant to the terms of the Credit Facility. We incurred a premium fee of approximately $41 in conjunction with
+this agreement.
+

@@ -1,0 +1,19 @@
+# SUNS 10-Q period 2020-03-31 filed 2020-05-07 acc 0001193125-20-136355
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. Because we fund a portion of our investments with borrowings,
+our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse
+effect on our net investment income. In addition, in a prolonged low interest rate environment, including a reduction of LIBOR to zero, the difference between the total interest income earned on interest earning assets and the total interest expense
+incurred on interest bearing liabilities may be compressed, reducing our net interest income and potentially adversely affecting our operating results. During the three months ended March 31, 2020, certain of the investments in our
+comprehensive investment portfolio had floating interest rates. These floating rate investments were primarily based on floating LIBOR and typically have durations of one to three months after which they reset to current market interest rates.
+Additionally, some of these investments have LIBOR floors. The Company also has revolving credit facilities that are generally based on floating LIBOR. Assuming no changes to our balance sheet as of March 31, 2020 and no new defaults by
+portfolio companies, a hypothetical one percent decrease in LIBOR on our comprehensive floating rate assets and liabilities would increase our net investment income by seven cents per average share over the next twelve months. Assuming no changes to
+our balance sheet as of March 31, 2020 and no new defaults by portfolio companies, a hypothetical one percent increase in LIBOR on our comprehensive floating rate assets and liabilities would increase our net investment income by approximately
+six cents per average share
+47
+Table of Contents
+over the next twelve months. However, we may hedge against interest rate fluctuations from time-to-time by using
+standard hedging instruments such as futures, options, swaps and forward contracts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to
+participate in any benefits of certain changes in interest rates with respect to our portfolio of investments. At March 31, 2020, we have no interest rate hedging instruments outstanding on our balance sheet.
+Increase (Decrease) in LIBOR | (1.00 | %) | 1.00
+Increase (Decrease) in Net Investment Income Per Share Per Year | 0.07 | 0.06
+

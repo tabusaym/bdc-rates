@@ -1,0 +1,191 @@
+# MVC 10-Q period 2012-07-31 filed 2012-09-10 acc 0001193125-12-386738
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Historically the Company has invested in small companies, and its investments in these companies are considered speculative in nature. The
+Company’s investments often include securities that are subject to legal or contractual restrictions on resale that adversely affect the liquidity and marketability of such securities. As a result, the Company is subject to risk of loss which
+may prevent our shareholders from achieving price appreciation, dividend distributions and return of capital.
+Financial
+instruments that subjected the Company to concentrations of market risk consisted principally of equity investments, subordinated notes, debt instruments, and escrow receivables which represent approximately 91.72% of the Company’s total assets
+at July 31, 2012. As discussed in Note 7 “Portfolio Investments,” these investments consist of securities in companies with no readily determinable market values and as such are valued in accordance with the Company’s fair value
+policies and procedures. The Company’s investment strategy represents a high degree of business and financial risk due to the fact that portfolio company investments are generally illiquid, in small and middle market companies, and include
+entities with little operating history or entities that possess operations in new or developing industries. These investments, should they become publicly traded, would generally be: (i) subject to restrictions on resale, if they were acquired
+from the issuer in private placement transactions; and (ii) susceptible to market risk. The Company may make short-term investments in 90-day Treasury Bills, which are federally guaranteed securities, or other investments, including
+exchange-traded funds, private investment funds and designated money market accounts, pending investments in portfolio companies made pursuant to our principal investment strategy.
+In addition, the following risk factors relate to market risks impacting the Company.
+Investing in private companies involves a high degree of risk.
+Our investment portfolio generally consists of loans to, and investments in, private companies. Investments in private businesses involve a high degree of business and financial risk, which can result in
+substantial losses and accordingly should be considered speculative. There is generally very little publicly available information about the companies in which we invest, and we rely significantly on the due diligence of the members of the
+investment team to obtain information in connection with our investment decisions.
+Our investments in portfolio companies are generally
+illiquid.
+We generally acquire our investments directly from the issuer in privately negotiated transactions. Most of
+the investments in our portfolio (other than cash or cash equivalents and certain other investments made pending investments in portfolio companies such as investments in exchange-traded funds) are typically subject to restrictions on resale or
+otherwise have no established trading market. We may exit our investments when the portfolio company has a liquidity event, such as a sale, recapitalization or initial public offering. The illiquidity of our investments may adversely affect our
+ability to dispose of equity and debt securities at times when it may be otherwise advantageous for us to liquidate such investments. In addition, if we were forced to immediately liquidate some or all of the investments in the portfolio, the
+proceeds of such liquidation could be significantly less than the current fair value of such investments.
+Substantially all of our
+portfolio investments and escrow receivables are recorded at “fair value” and, as a result, there is a degree of uncertainty regarding the carrying values of our portfolio investments.
+Pursuant to the requirements of the 1940 Act, because our portfolio company investments do not have readily ascertainable market values,
+we record these investments at fair value in accordance with our Valuation Procedures adopted by our Board of Directors. As permitted by the SEC, the Board of Directors has delegated the responsibility of making fair value determinations to the
+Valuation Committee, subject to the Board of Directors’ supervision and pursuant to the Valuation Procedures.
+57
+Table of Contents
+At July 31, 2012, approximately 91.72% of our total assets represented portfolio
+investments and escrow receivables recorded at fair value.
+There is no single standard for determining fair value in good
+faith. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. In
+determining the fair value of a portfolio investment, the Valuation Committee analyzes, among other factors, the portfolio company’s financial results and projections and publicly traded comparable companies when available, which may be
+dependent on general economic conditions. We specifically value each individual investment and record unrealized depreciation for an investment that we believe has become impaired, including where collection of a loan or realization of an equity
+security is doubtful. Conversely, we will record unrealized appreciation if we have an indication (based on a significant development) that the underlying portfolio company has appreciated in value and, therefore, our equity security has also
+appreciated in value, where appropriate. Without a readily ascertainable market value and because of the inherent uncertainty of fair valuation, fair value of our investments may differ significantly from the values that would have been used had a
+ready market existed for the investments, and the differences could be material.
+Pursuant to our Valuation Procedures, our
+Valuation Committee (which is currently comprised of three Independent Directors) reviews, considers and determines fair valuations on a quarterly basis (or more frequently, if deemed appropriate under the circumstances). Any changes in valuation
+are recorded in the consolidated statements of operations as “Net change in unrealized appreciation (depreciation) on investments.”
+Economic recessions or downturns, including the current economic instability in Europe and the United States, could impair our portfolio companies and have a material adverse impact on our business,
+financial condition and results of operations.
+Many of the companies in which we have made or will make investments
+may be susceptible to economic slowdowns or recessions. An economic slowdown may affect the ability of a company to engage in a liquidity event. These conditions could lead to financial losses in our portfolio and a decrease in our revenues, net
+income and assets. Through the date of this report, conditions in the public debt and equity markets have been volatile and pricing levels have performed similarly. As a result, depending on market conditions, we could incur substantial realized
+losses and suffer unrealized losses in future periods, which could have a material adverse impact on our business, financial condition and results of operations. If current market conditions continue, or worsen, it may adversely impact our ability
+to deploy our investment strategy and achieve our investment objective.
+Our overall business of making private equity
+investments may be affected by current and future market conditions. The absence of an active mezzanine lending or private equity environment may slow the amount of private equity investment activity generally. As a result, the pace of our
+investment activity may slow, which could impact our ability to achieve our investment objective. In addition, significant changes in the capital markets could have an effect on the valuations of private companies and on the potential for liquidity
+events involving such companies. This could affect the amount and timing of any gains realized on our investments and thus have a material adverse impact on our financial condition.
+Depending on market conditions, we could incur substantial realized losses and suffer unrealized losses in future periods, which could
+have a material adverse impact on our business, financial condition and results of operations. In addition, the global financial markets have not fully recovered from the global financial crisis and the economic factors which gave rise to the
+crisis. The continuation of current global market conditions, uncertainty or further deterioration, including the economic instability in Europe, could result in further declines in the market values of the Company investments. Such declines
+could also lead to diminished investment opportunities for the Company, prevent the Company from successfully executing its investment strategies or require the Company to dispose of investments at a loss while such adverse market conditions
+prevail.
+58
+Table of Contents
+Our borrowers may default on their payments, which may have an effect on our financial performance.
+We may make long-term unsecured, subordinated loans, which may involve a higher degree of repayment risk than
+conventional secured loans. We primarily invest in companies that may have limited financial resources and that may be unable to obtain financing from traditional sources. In addition, numerous factors may adversely affect a portfolio company’s
+ability to repay a loan we make to it, including the failure to meet a business plan, a downturn in its industry or operating results, or negative economic conditions. Deterioration in a borrower’s financial condition and prospects may be
+accompanied by deterioration in any related collateral.
+Our investments in mezzanine and other debt securities may involve significant
+risks.
+Our investment strategy contemplates investments in mezzanine and other debt securities of privately held
+companies. “Mezzanine” investments typically are structured as subordinated loans (with or without warrants) that carry a fixed rate of interest. We may also make senior secured and other types of loans or debt investments. Our debt
+investments are typically not rated by any rating agency, but we believe that if such investments were rated, they would be below investment grade quality (rated lower than “Baa3” by Moody’s or lower than “BBB-” by
+Standard & Poor’s, commonly referred to as “junk bonds”). Loans of below investment grade quality have predominantly speculative characteristics with respect to the borrower’s capacity to pay interest and repay
+principal. Our debt investments in portfolio companies may thus result in a high level of risk and volatility and/or loss of principal.
+We may not realize gains from our equity investments.
+When we invest in mezzanine and senior debt securities, we may acquire warrants or other equity securities as well. We may also invest directly in various equity securities. Our goal is ultimately to
+dispose of such equity interests and realize gains upon our disposition of such interests. However, the equity interests we receive or invest in may not appreciate in value and, in fact, may decline in value. In addition, the equity securities we
+receive or invest in may be subject to restrictions on resale during periods in which it would be advantageous to resell. Accordingly, we may not be able to realize gains from our equity interests, and any gains that we do realize on the disposition
+of any equity interests may not be sufficient to offset any other losses we experience.
+Our investments in small and middle-market
+privately-held companies are extremely risky and you could lose your entire investment.
+Investments in small and
+middle-market privately-held companies are subject to a number of significant risks including the following:
+• | Small and middle-market companies may have limited financial resources and may not be able to repay the loans we make to them. Our strategy includes providing financing to companies that typically do not have capital sources readily available to them. While we believe that this provides an attractive opportunity for us to generate profits, this may make it difficult for the borrowers to repay their loans to us upon maturity.
+• | Small and middle-market companies typically have narrower product lines and smaller market shares than large companies. Because our target companies are smaller businesses, they may be more vulnerable to competitors’ actions and market conditions, as well as general economic downturns. In addition, smaller companies may face intense competition, including competition from companies with greater financial resources, more extensive development, manufacturing, marketing and other capabilities, and a larger number of qualified managerial and technical personnel.
+• | There is generally little or no publicly available information about these privately-held companies. There is generally little or no publicly available operating and financial information about privately-held companies. As a result, we rely on our investment professionals to perform due diligence investigations of these privately-held companies, their operations and their prospects. We may not learn all of the material information we need to know regarding these companies through our investigations. It is difficult, if not impossible, to protect the Company from the risk of fraud, misrepresentation or poor judgement by our portfolio companies.
+59
+Table of Contents
+• | Small and middle-market companies generally have less predictable operating results. We expect that our portfolio companies may have significant variations in their operating results, may from time to time be parties to litigation, may be engaged in rapidly changing businesses with products subject to a substantial risk of obsolescence, may require substantial additional capital to support their operations, finance expansion or maintain their competitive position, may otherwise have a weak financial position or may be adversely affected by changes in the business cycle. Our portfolio companies may not meet net income, cash flow and other coverage tests typically imposed by their senior lenders.
+• | Small and middle-market businesses are more likely to be dependent on one or two persons. Typically, the success of a small or middle-market company also depends on the management talents and efforts of one or two persons or a small group of persons. The death, disability or resignation of one or more of these persons could have a material adverse impact on our portfolio company and, in turn, on us.
+• | Small and middle-market companies are likely to have greater exposure to economic downturns than larger companies. We expect that our portfolio companies will have fewer resources than larger businesses and an economic downturn may thus more likely have a material adverse effect on them.
+• | Small and middle-market companies may have limited operating histories. We may make debt or equity investments in new companies that meet our investment criteria. Portfolio companies with limited operating histories are exposed to the operating risks that new businesses face and may be particularly susceptible to, among other risks, market downturns, competitive pressures and the departure of key executive officers.
+We are a non-diversified investment company within the meaning of the 1940 Act,
+and therefore may invest a significant portion of our assets in a relatively small number of portfolio companies, which subjects us to a risk of significant loss should the performance or financial condition of one or more portfolio companies
+deteriorate.
+We are classified as a non-diversified investment company within the meaning of the 1940 Act, and
+therefore we may invest a significant portion of our assets in a relatively small number of portfolio companies in a limited number of industries. As of July 31, 2012, the fair values of our two largest investments, Summit Research Labs, Inc.
+(“Summit”) and U.S. Gas & Electric, Inc. (“U.S. Gas”), comprised 18.9% and 23.1% of our net assets, respectively. Beyond the asset diversification requirements associated with our qualification as a RIC, we do not have
+fixed guidelines for diversification, and while we are not targeting any specific industries, relatively few industries may continue to be significantly represented among our investments. To the extent that we have large positions in the securities
+of a small number of portfolio companies, we are subject to an increased risk of significant loss should the performance or financial condition of these portfolio companies or their respective industries deteriorate. We may also be more susceptible
+to any single economic or regulatory occurrence as a result of holding large positions in a small number of portfolio companies.
+Investments in foreign debt or equity may involve significant risks in addition to the risks inherent in U.S. investments.
+Our investment strategy has resulted in some investments in debt or equity of foreign companies (subject to applicable limits prescribed
+by the 1940 Act). Investing in foreign companies can expose us to additional risks not typically associated with investing in U.S. companies. These risks include exchange rates, changes in exchange control regulations, political and social
+instability, expropriation, imposition of foreign taxes, less liquid markets and less available information than is generally the case in the United States, higher transaction costs, less government supervision of exchanges, brokers and issuers,
+less developed bankruptcy laws, difficulty in enforcing contractual obligations, lack of uniform accounting and auditing standards and greater price volatility. A portion of our investments are located in countries that use the euro as
+their official currency. The USD/euro exchange rate, like foreign exchange rates in general, can be volatile and difficult to predict. This volatility could materially and adversely affect the value of the Company’s shares.
+60
+Table of Contents
+The market for private equity investments can be highly competitive. In some cases, our status as a
+regulated business development company may hinder our ability to participate in investment opportunities.
+We face
+competition in our investing activities from private equity funds, other business development companies, investment banks, investment affiliates of large industrial, technology, service and financial companies, small business investment companies,
+wealthy individuals and foreign investors. As a regulated business development company, we are required to disclose quarterly the name and business description of portfolio companies and the value of any portfolio securities. Many of our competitors
+are not subject to this disclosure requirement. Our obligation to disclose this information could hinder our ability to invest in certain portfolio companies. Additionally, other regulations, current and future, may make us less attractive as a
+potential investor to a given portfolio company than a private equity fund not subject to the same regulations. Furthermore, some of our competitors have greater resources than we do. Increased competition would make it more difficult for us to
+purchase or originate investments at attractive prices. As a result of this competition, sometimes we may be precluded from making certain investments.
+Complying with the RIC requirements may cause us to forego otherwise attractive opportunities.
+In order to qualify as a RIC for U.S. federal income tax purposes, we must satisfy tests concerning the sources of our income, the nature and diversification of our assets and the amounts we distribute to
+our shareholders. We may be unable to pursue investments that would otherwise be advantageous to us in order to satisfy the source of income or asset diversification requirements for qualification as a RIC. In particular, to qualify as a RIC, at
+least 50% of our assets must be in the form of cash and cash items, Government securities, securities of other RICs, and other securities that represent not more than 5% of our total assets and not more than 10% of the outstanding voting securities
+of the issuer. We have from time to time held a significant portion of our assets in the form of securities that exceed 5% of our total assets or more than 10% of the outstanding voting securities of an issuer, and compliance with the RIC
+requirements currently restricts us from making additional investments that represent more than 5% of our total assets or more than 10% of the outstanding voting securities of the issuer. Thus, compliance with the RIC requirements may hinder our
+ability to take advantage of investment opportunities believed to be attractive, including potential follow-on investments in certain of our portfolio companies. Furthermore, as a result of the foregoing restrictions, the Board has approved an
+amended policy for the allocation of investment opportunities, which requires TTG Advisers to give first priority to the PE Fund for all equity investments that would otherwise be Non-Diversified Investments for the Company.
+Regulations governing our operation as a business development company affect our ability to, and the way in which we, raise additional capital.
+We are not generally able to issue and sell our common stock at a price below net asset value per share. We may,
+however, sell our common stock or warrants at a price below the then-current net asset value per share of our common stock if our board of directors determines that such sale is in the best interests of the Company and its stockholders, and our
+stockholders approve such sale. In any such case, the price at which our securities are to be issued and sold may not be less than a price that, in the determination of our board of directors, closely approximates the market value of such securities
+(less any distributing commission or discount). If we raise additional funds by issuing more common stock or senior securities convertible into, or exchangeable for, our common stock, then the percentage ownership of our stockholders at that time
+will decrease, and you might experience dilution.
+Our common stock price can be volatile.
+The trading price of our common stock may fluctuate substantially. The price of the common stock may be higher or lower than the price you
+pay for your shares, depending on many factors, some of which are beyond our control and may not be directly related to our operating performance. These factors include the following:
+• | Price and volume fluctuations in the overall stock market from time to time;
+• | Significant volatility in the market price and trading volume of securities of business development companies or other financial services companies;
+61
+Table of Contents
+• | Volatility resulting from trading in derivative securities related to our common stock including puts, calls, long-term equity participation securities, or LEAPs, or short trading positions;
+• | Changes in regulatory policies or tax guidelines with respect to business development companies or RICs;
+• | Our adherence to applicable regulatory and tax requirements, including the current restriction on our ability to make Non-Diversified Investments;
+• | Actual or anticipated changes in our earnings or fluctuations in our operating results or changes in the expectations of securities analysts;
+• | General economic conditions and trends;
+• | Loss of a major funding source, which would limit our liquidity and our ability to finance transactions; or
+• | Departures of key personnel of TTG Advisers.
+We are subject to market discount risk.
+As with any stock, the
+price of our shares will fluctuate with market conditions and other factors. If shares are sold, the price received may be more or less than the original investment. Whether investors will realize gains or losses upon the sale of our shares will not
+depend directly upon our NAV, but will depend upon the market price of the shares at the time of sale. Since the market price of our shares will be affected by such factors as the relative demand for and supply of the shares in the market, general
+market and economic conditions and other factors beyond our control, we cannot predict whether the shares will trade at, below or above our NAV. Although our shares, from time to time, have traded at a premium to our NAV, currently, our shares are
+trading at a discount to NAV, which discount may fluctuate over time.
+Our ability to grow depends on our ability to raise capital.
+To fund new investments, we may need to issue periodically equity securities or borrow from financial institutions.
+Unfavorable economic conditions could increase our funding costs, limit our access to the capital markets or result in a decision by lenders not to extend credit to us. If we fail to obtain capital to fund our investments, it could limit both our
+ability to grow our business and our profitability. With certain limited exceptions, we are only allowed to borrow amounts such that our asset coverage, as defined in the 1940 Act, equals at least 200% after such borrowing. The amount of leverage
+that we employ depends on TTG Advisers’ and our board of directors’ assessment of market and other factors at the time of any proposed borrowing. We cannot assure you that we will be able to maintain our current facilities or obtain other
+lines of credit at all or on terms acceptable to us.
+Changes in interest rates may affect our cost of capital and net operating income
+and our ability to obtain additional financing.
+Because we have borrowed and may continue to borrow money to make
+investments, our net investment income before net realized and unrealized gains or losses, or net investment income, may be dependent upon the difference between the rate at which we borrow funds and the rate at which we invest these funds. As a
+result, there can be no assurance that a significant change in market interest rates would not have a material adverse effect on our net investment income. In periods of declining interest rates, we may have difficulty investing our borrowed capital
+into investments that offer an appropriate return. In periods of sharply rising interest rates, our cost of funds would increase, which could reduce our net investment income. We may use a combination of long-term and short-term borrowings and
+equity capital to finance our investing activities. We may utilize our short-term credit facilities as a means to bridge to long-term financing. Our long-term fixed-rate investments are financed primarily with equity and long-term fixed-rate debt.
+We may use interest rate risk management techniques in an effort to limit our exposure to interest rate fluctuations. Such techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act. Additionally, we
+62
+Table of Contents
+cannot assure you that financing will be available on acceptable terms, if at all. Recent turmoil in the credit markets has greatly reduced the availability of debt financing. Deterioration in
+the credit markets, which could delay our ability to sell certain of our loan investments in a timely manner, could also negatively impact our cash flows.
+Our ability to use our capital loss carryforwards may be subject to limitations.
+At October 31, 2011, the Company had unused net realized losses of approximately $26.4 million and had net unrealized losses of $21.5 million associated with Legacy Investments. Since the
+Company’s realized losses were not entirely offset by realized gains during the nine month period ended July 31, 2012, the Company will be able to utilize them as capital loss carryforwards in the future. If we experience an aggregate 50%
+shift in the ownership of our common stock from shareholder transactions over a three year period (e.g., if a shareholder acquires 5% or more of our outstanding shares of common stock, or if a shareholder who owns 5% or more of our outstanding
+shares of common stock significantly increases or decreases its investment in the Company), our ability to utilize our capital loss carryforwards to offset future capital gains may be severely limited. Further, in the event that we are deemed to
+have failed to meet the requirements to qualify as a RIC, our ability to use our capital loss carryforwards could be adversely affected. The Regulated Investment Company Modernization Act of 2010, which was enacted on December 22, 2010, changed
+various technical rules governing the tax treatment of regulated investment companies, including the treatment of capital loss carryforwards. Please see Note 11 of our consolidated financial statements “Tax Matters” for more information.
+We may be unable to meet our covenant obligations under our credit facility, which could adversely affect our business.
+On April 27, 2006, the Company and MVCFS, as co-borrowers, entered into a four-year, $100 million revolving
+credit facility (the “Credit Facility”) with Guggenheim Corporate Funding, LLC (“Guggenheim”) as administrative agent to the lenders. On April 13, 2010, the Company renewed the Credit Facility for three years. The Credit
+Facility consists of a $50.0 million term loan with an interest rate of LIBOR plus 450 basis points with a 1.25% LIBOR floor. As of July 31, 2012, there was $50.0 million in term debt outstanding under the Credit Facility. The Credit Facility
+contains covenants that we may not be able to meet. If we cannot meet these covenants, events of default would arise, which could result in payment of the applicable indebtedness being accelerated and may limit our ability to execute on our
+investment strategy. As such, from time to time, due to investment activity, changing cash positions and the need to execute against certain corporate strategies, the Company has obtained Guggenheim’s consent to waive compliance with certain
+covenants contained in the Credit Facility and may require such consents in the future. The Credit Facility will expire on April 27, 2013, at which time the outstanding amount under the Credit Facility will be due and payable.
+In addition, if we require working capital greater than that provided by the Credit Facility, we may be required to obtain other sources
+of funds, which, if available, may result in increased borrowing costs for the Company and/or additional covenant obligations.
+Wars,
+terrorist attacks, and other acts of violence may affect any market for our common stock, impact the businesses in which we invest and harm our operations and our profitability.
+Wars, terrorist attacks and other acts of violence are likely to have a substantial impact on the U.S. and world economies and securities
+markets. The nature, scope and duration of the unrest, wars and occupation cannot be predicted with any certainty. Furthermore, terrorist attacks may harm our results of operations and your investment. We cannot assure you that there will not be
+further terrorist attacks against the United States or U.S. businesses. Such attacks and armed conflicts in the United States or elsewhere may impact the businesses in which we invest directly or indirectly, by undermining economic conditions
+in the United States. Losses resulting from terrorist events are generally uninsurable.
+

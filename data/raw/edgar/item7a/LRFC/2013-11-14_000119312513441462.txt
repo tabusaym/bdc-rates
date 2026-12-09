@@ -1,0 +1,9 @@
+# LRFC 10-Q period 2013-09-30 filed 2013-11-14 acc 0001193125-13-441462
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding
+and our interest income from portfolio investments and cash and cash equivalents. Our investment income will not be affected by changes in various interest rates, including LIBOR, as assets and liabilities are fixed as of September 30, 2013. We
+may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act. For the three and nine months ended September 30, 2013, we did not
+engage in hedging activities.
+Assuming that the statement of assets and liabilities as of September 30, 2013 was to remain constant
+and that we took no actions to alter our existing interest rate sensitivity, there would be no impact to interest income, interest income, or net investment income as the result of changes in variable interest rates.
+

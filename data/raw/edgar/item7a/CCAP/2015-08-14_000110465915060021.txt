@@ -1,0 +1,13 @@
+# CCAP 10-Q period 2015-06-30 filed 2015-08-14 acc 0001104659-15-060021
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including valuation risk and interest rate risk.
+Valuation Risk
+We have invested, and plan to continue to invest, primarily in illiquid debt and equity securities of private companies. Most of our investments will not have a readily available market price, and we will value these investments at fair value as determined in good faith by our Board of Directors in accordance with our valuation policy. There is no single standard for determining fair value in good faith. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we may realize amounts that are different from the amounts presented and such differences could be material. See footnote 2 to our financial statements for more details on estimates and judgments made by us in connection with the valuation of our investments.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. In the future, we may fund a portion of our investments with borrowings, and at such time, our net investment income will be affected by the difference between the rate at which we invest and the rate at which we borrow. Accordingly, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of June 30, 2015, all of the investments at fair value in our portfolio were at variable rates. The Revolving Credit Facility also bears interest at variable rates.
+26
+Table of Contents
+We regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate-sensitive assets to our interest rate-sensitive liabilities. Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+Based on our balance sheet at June 30, 2015 and the investment portfolio being acquired on June 29th and 30th of 2015, potential interest rate variations would not have a meaningful impact on the operating results of the Company for the period from June 26, 2015 (Commencement) through June 30, 2015.
+

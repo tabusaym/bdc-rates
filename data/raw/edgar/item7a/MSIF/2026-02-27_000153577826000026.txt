@@ -1,0 +1,31 @@
+# MSIF 10-K period 2025-12-31 filed 2026-02-27 acc 0001535778-26-000026
+Quantitative and Qualitative Disclosures about Market Risk
+MSC Income is subject to financial market risks, including changes in interest rates, and changes in interest rates may affect both the Fund’s interest expense on the debt outstanding under the Credit Facilities and the interest income from portfolio investments. The Fund’s risk management systems and procedures are designed to identify and analyze risk, to set appropriate policies and limits and to continually monitor these risks. The Fund’s investment income will be affected by changes in various interest rate indices, including SOFR and Prime rates, to the extent that any debt investments include floating interest rates. See Item 1A. Risk Factors — Risks Related to MSC Income's Business and Structure — MSC Income is subject to risks associated with the interest rate environment and changes in interest rates will affect its cost of capital, net investment income and the value of its investments. and Item 1A. Risk Factors — Risks Related to Leverage — Because MSC Income borrows money, the potential for gain or loss on amounts invested in MSC Income is magnified and may increase the risk of such investment. for more information regarding risks associated with debt investments and borrowings that utilize SOFR or Prime as a reference rate.
+The majority of MSC Income’s debt investments are made with either fixed interest rates or floating rates that are subject to contractual minimum interest rates for the term of the investment. As of December 31, 2025, 78% of MSC Income’s debt Investment Portfolio (at cost) bore interest at floating rates, 97% of which were subject to contractual minimum interest rates. As of December 31, 2025, 25% of MSC Income’s debt obligations bore interest at fixed rates. MSC Income’s interest expense will be affected by changes in the published SOFR in connection with the Credit Facilities; however, the interest rates on the outstanding Series A Notes are fixed for the life of such debt. As of December 31, 2025, MSC Income had not entered into any interest rate hedging arrangements. Due to the Fund’s limited use of derivatives, it has claimed an exclusion from the definition of the term “commodity pool operator” under the Commodity Exchange Act and, therefore, is not subject to registration or regulation as a pool operator thereunder. The Fund operates, and expects to continue to operate, as a “limited derivatives user” under Rule 18f-4 under the 1940 Act.
+64
+Table of contents
+The approximate annualized increase or decrease in the components of net investment income due to hypothetical base rate changes in interest rates, assuming no changes in the Fund’s investments and borrowings as of December 31, 2025, is as follows:
+Basis Point Change | Increase(Decrease)in InterestIncome | (Increase)Decreasein InterestExpense | Increase(Decrease) in Pre-Incentive Fee NetInvestmentIncome | (Increase) Decrease in Incentive Fee on Income Expense (1) | Increase (Decrease) in Net Investment Income | Increase(Decrease) in NetInvestmentIncome per Share
+(dollars in thousands, except per share amounts)
+(200) | (15,826) | 9,060 | (6,766) | 1,184 | (5,582) | (0.12)
+(175) | (14,192) | 7,928 | (6,264) | 1,096 | (5,168) | (0.11)
+(150) | (12,260) | 6,795 | (5,465) | 956 | (4,509) | (0.10)
+(125) | (10,217) | 5,663 | (4,554) | 797 | (3,757) | (0.08)
+(100) | (8,174) | 4,530 | (3,644) | 638 | (3,006) | (0.06)
+(75) | (6,130) | 3,398 | (2,732) | 478 | (2,254) | (0.05)
+(50) | (4,087) | 2,265 | (1,822) | 319 | (1,503) | (0.03)
+(25) | (2,043) | 1,133 | (910) | 159 | (751) | (0.02)
+25 | 2,038 | (1,133) | 905 | (158) | 747 | 0.02
+50 | 4,041 | (2,265) | 1,776 | (311) | 1,465 | 0.03
+75 | 6,033 | (3,398) | 2,635 | (461) | 2,174 | 0.05
+100 | 8,025 | (4,530) | 3,495 | (612) | 2,883 | 0.06
+125 | 10,016 | (5,663) | 4,353 | (762) | 3,591 | 0.08
+150 | 12,008 | (6,795) | 5,213 | (912) | 4,301 | 0.09
+175 | 14,000 | (7,928) | 6,072 | (1,063) | 5,009 | 0.11
+200 | 15,992 | (9,060) | 6,932 | (1,213) | 5,719 | 0.12
+_____________________________
+(1)The pro forma changes in the incentive fee on income expense are calculated based upon the incentive fee on income expense for the fourth quarter of 2025 on an annualized basis, pursuant to the terms set forth in the Advisory Agreement, as adjusted for the pro forma change in pre-incentive fee net investment income resulting from the assumed interest income and interest expense changes noted in the table, with no other changes in investment income or expenses.
+Although MSC Income believes that this analysis is indicative of the impact of interest rate changes to net investment income as of December 31, 2025, the analysis does not take into consideration future changes in the credit market, credit quality or other business or economic developments that could affect net investment income. Accordingly, MSC Income can offer no assurances that actual results would not differ materially from the analysis above. The hypothetical results assume that all SOFR and Prime rate changes would be effective on the first day of the period. However, the contractual SOFR and Prime rate reset dates would vary throughout the period. The majority of the Fund’s investments are based on contracts which reset quarterly, while the Corporate Facility and the SPV Facility reset on a monthly and quarterly basis, respectively. The hypothetical results would also be impacted by the changes in the amount of outstanding debt under the Credit Facilities (with an increase (decrease) in the debt outstanding under the Credit Facilities resulting in an (increase) decrease in the hypothetical interest expense).
+65
+Table of contents
+

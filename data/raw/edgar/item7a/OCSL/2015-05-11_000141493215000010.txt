@@ -1,0 +1,31 @@
+# OCSL 10-Q period 2015-03-31 filed 2015-05-11 acc 0001414932-15-000010
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments, cash and cash equivalents and idle funds investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks and limits by means of reliable administrative and information systems and other policies and programs. Our investment income will be affected by changes in various interest rates, including LIBOR and prime rates, to the extent our debt investments include floating interest rates. In accordance with applicable loan agreements, certain of our portfolio companies may elect benchmark indices with various tenors on which to base the floating interest rate accruals on their loans, either in whole or in part. For example, if a borrower elects to pay interest at a floating rate that is indexed to the 30-day or 90-day LIBOR rate, the interest rate on the borrowing would be locked at such interest rate for 30 days or 90 days, respectively, at which time the borrower would again elect a rate for the subsequent period. Further, certain of our portfolio companies may elect from time to time to split the total principal balances of their loans between multiple benchmark indices for a given period. In addition, our investments are carried at fair value as determined in good faith by our Board of Directors in accordance with the 1940 Act (See "Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations — Critical Accounting Policies — Investment Valuation"). Our valuation methodology utilizes discount rates in part in valuing our investments, and changes in those discount rates may have an impact on the valuation of our investments.
+As of March 31, 2015, 73.9% of our debt investment portfolio (at fair value) and 73.5% of our debt investment portfolio (at cost) bore interest at floating rates. The composition of our floating rate debt investments by cash interest rate floor (excluding PIK) as of March 31, 2015 and September 30, 2014 was as follows:
+March 31, 2015 | September 30, 2014
+Fair Value | % of FloatingRate Portfolio | Fair Value | % of FloatingRate Portfolio
+Under 1% | 216,345 | 12.31 | 181,450 | 11.05
+1% to under 2% | 1,525,948 | 86.86 | 1,397,913 | 85.16
+2% to under 3% | — | — | 39,970 | 2.44
+3% and over | 14,592 | 0.83 | 22,143 | 1.35
+Total | 1,756,885 | 100.00 | 1,641,476 | 100.00
+Based on our Consolidated Statement of Assets and Liabilities as of March 31, 2015, the following table shows the approximate annualized increase (decrease) in components of net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes in our investment and capital structure:
+103
+Basis point increase | Interestincome | Interestexpense | Net increase(decrease)
+500 | 78,700 | (26,200 | 52,500
+400 | 61,000 | (20,900 | 40,100
+300 | 43,300 | (15,700 | 27,600
+200 | 25,700 | (10,400 | 15,300
+100 | 8,600 | (5,200 | 3,400
+We regularly measure exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. The following table shows a comparison of the interest rate base for our interest-bearing cash and outstanding investments, at principal, and our outstanding borrowings as of March 31, 2015 and September 30, 2014:
+March 31, 2015 | September 30, 2014
+Interest BearingCash andInvestments | Borrowings | Interest BearingCash andInvestments | Borrowings
+Money market rate | 115,135 | — | 109,046 | —
+Prime rate | 17,796 | — | 1,040 | 80,000
+LIBOR
+30 day | 56,282 | 512,295 | 62,509 | 237,395
+90 day | 1,726,338 | 22,300 | 1,546,536 | 84,750
+Fixed rate | 651,577 | 751,250 | 709,963 | 751,250
+Total | 2,567,128 | 1,285,845 | 2,429,094 | 1,153,395
+104
+

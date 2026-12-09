@@ -1,0 +1,21 @@
+# FCRD 10-Q period 2013-06-30 filed 2013-08-06 acc 0001193125-13-321914
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. As of June 30, 2013, 50.0%, or twenty, of the debt investments in our portfolio bore interest at fixed rates. Twenty of
+the debt investments in our portfolio have interest rate floors, which have effectively converted the debt investments to fixed rate loans in the current interest rate environment. In the future, we expect other debt investments in our portfolio
+will have floating rates. Our borrowings as well as the amount we receive under the interest rate derivative agreement are based upon floating rates.
+Based on our June 30, 2013 Consolidated Statement of Assets and Liabilities, the following table shows the annual impact on net income of changes in interest rates, which assumes no changes in our
+investments and borrowings (in millions):
+Change in Basis Points | InterestIncome | InterestExpense | NetIncome
+Up 300 basis points | 4.3 | 0.7 | 3.6
+Up 200 basis points | 2.1 | 0.4 | 1.7
+Up 100 basis points | 0.2 | 0.3 | (0.1
+Down 300 basis points | — | — | —
+Down 200 basis points | — | — | —
+Down 100 basis points | — | — | —
+Based upon the current three month LIBOR rate, a hypothetical decrease in LIBOR would not affect our net
+income, due to the aforementioned floors in place on our debt investments. We currently hedge against interest rate fluctuations by using an interest rate swap whereby we pay a fixed rate of 1.1425% and receive three-month LIBOR on a notional amount
+of $50 million related to our Term Loan. In the future, we may use other standard hedging instruments such as futures, options and forward contacts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse
+changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio of investments.
+Although we believe that this measure is indicative of our sensitivity to interest rate changes, it does not adjust for potential changes in credit quality, size and composition of the assets on the
+balance sheet and other business developments that could affect net increase in net assets resulting from operations, or net income.
+

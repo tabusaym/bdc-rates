@@ -1,0 +1,38 @@
+# HRZN 10-K period 2016-12-31 filed 2017-03-07 acc 0001144204-17-013262
+Quantitative and Qualitative
+Disclosures About Market Risk
+We are subject to
+financial market risks, including changes in interest rates. During the periods covered by our financial statements, the interest
+rates on the debt investments within our portfolio were primarily at floating rates. We expect that our debt investments in the
+future will primarily have floating interest rates. As of December 31, 2016 and 2015, 96% and 93%, respectively, of the outstanding
+principal amount of our debt investments bore interest at floating rates. The initial commitments to lend to our portfolio companies
+are usually based on a floating LIBOR index.
+69
+Based on our December
+31, 2016 consolidated statement of assets and liabilities (without adjustment for potential changes in the credit market, credit
+quality, size and composition of assets on the consolidated statement of assets and liabilities or other business developments
+that could affect net income), the following table shows the annual impact on the change in net assets resulting from operations
+of changes in interest rates, which assumes no changes in our investments and borrowings:
+Interest Income | Interest Expense | Change in Net Assets(1)
+Change in basis points | (In thousands)
+Up 300 basis points | 3,392 | 1,840 | 1,552
+Up 200 basis points | 2,166 | 1,201 | 965
+Up 100 basis points | 769 | 562 | 207
+Down 300 basis points | (1,209 | — | (1,209
+Down 200 basis points | (1,149 | — | (1,149
+Down 100 basis points | (1,089 | — | (1,089
+(1) | Excludes the impact of incentive fees based on pre-incentive fee net investment income.
+While our 2019 Notes
+bear interest at a fixed rate, our Key Facility has a floating interest rate provision, subject to a floor of 0.75%, based on a
+LIBOR index which resets monthly, and any other credit facilities into which we enter in the future may have floating interest
+rate provisions. We have used hedging instruments in the past to protect us against interest rate fluctuations, and we may use
+them in the future. Such instruments may include caps, swaps, futures, options and forward contracts. While hedging activities
+may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower
+interest rates with respect to the investments in our portfolio with fixed interest rates.
+Because we currently
+fund, and expect to continue to fund, our investments with borrowings, our net income is dependent upon the difference between
+the rate at which we borrow funds and the rate at which we invest the funds borrowed. Accordingly, there can be no assurance that
+a significant change in market interest rates will not have a material adverse effect on our net income. In periods of rising interest
+rates, our cost of funds could increase, which would reduce our net investment income.
+70
+

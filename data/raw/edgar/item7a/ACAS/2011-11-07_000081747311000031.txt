@@ -1,0 +1,23 @@
+# ACAS 10-Q period 2011-09-30 filed 2011-11-07 acc 0000817473-11-000031
+Quantitative and Qualitative Disclosure About Market Risk
+We are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in net operating income and net earnings (loss) that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net operating income and net earnings (loss) are affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net operating income and net earnings (loss).
+As of September 30, 2011, approximately 46% of the principal balance of the debt investments in our portfolio were at fixed rates, approximately 17% were at variable rates with interest rate floors, primarily one-month LIBOR, 14% were at variable rates with no interest rate floors and 23% were on non-accrual status. Additionally, approximately 53% of our borrowings bear interest at variable rates with no interest rate floors, 4% bear interest at variable rates with a 2% interest rate floor and 43% of our borrowings bear interest at fixed rates.
+We maintain an interest rate risk management strategy under which we use derivative financial instruments to primarily manage the adverse impact of interest rates changes on our cash flows by locking in the spread between our asset yield and the cost of our borrowings, and to fulfill our obligation under the terms of our asset securitizations. While our interest rate risk
+62
+Table of Contents
+management strategy may mitigate our exposure to adverse fluctuations in interest rates, certain derivative transactions that we may enter into in the future, such as interest rate swap agreements, may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio investments.
+Our derivatives are considered economic hedges that do not qualify for hedge accounting under FASB ASC Topic 815, Derivatives and Hedging. We record the accrual of the periodic interest settlements of interest rate derivatives in net unrealized appreciation or depreciation of investments and subsequently record the cash payments as a realized gain or loss on investments on the interest settlement date.
+Based on our September 30, 2011 consolidated balance sheet, the following table shows the annual impact on net operating income (loss) and net earnings (loss) of base rate changes in the applicable interest rate indexes, primarily one-month LIBOR, (considering interest rate floors for variable rate instruments and excluding any changes in the fair value of our investments and derivative instruments) assuming no changes in our investment, hedging and borrowing structure. The one-month LIBOR rate was 0.2% as of September 30, 2011 (in millions):
+Basis Point Change | InterestIncome | InterestExpense | NetOperating Income (Loss) | Net Realized Gain (Loss) on Derivative Agreements(1) | Net Earnings (Loss)
+Up 100 basis points | 5 | 8 | (3 | 5 | 2
+Up 200 basis points | 12 | 16 | (4 | 9 | 5
+Up 300 basis points | 20 | 25 | (5 | 15 | 10
+Up 400 basis points | 30 | 34 | (4 | 20 | 16
+Down 400 basis points | (2 | (2 | — | (2 | (2
+Down 300 basis points | (3 | (2 | (1 | (1 | (2
+Down 200 basis points | (3 | (2 | (1 | (1 | (2
+Down 100 basis points | (3 | (2 | (1 | (1 | (2
+(1) | Represents interest rate derivative periodic interest payments.
+

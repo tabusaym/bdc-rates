@@ -1,0 +1,670 @@
+# GSBD 10-K period 2018-12-31 filed 2019-02-28 acc 0001193125-19-057955
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, most significantly changes in interest rates. Interest rate sensitivity refers to the
+change in our earnings that may result from changes in the level of interest rates. Because we expect to fund a portion of our investments with borrowings, our net investment income is expected to be affected by the difference between the rate at
+which we invest and the rate at which we borrow. As a result, we can offer no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of December 31, 2018 and 2017, on a fair value basis, approximately 3.4% and 3.6%, respectively, of our performing
+debt investments bore interest at a fixed rate (including income producing preferred stock investments), and approximately 96.6% and 96.4%, respectively, of our performing debt investments bore interest at a floating rate. Our borrowings under the
+Revolving Credit Facility bear interest at a floating rate and the Convertible Notes bear interest at a fixed rate.
+We
+regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities.
+Based on our December 31, 2018 balance sheet, the following table shows the annual impact on net income of base rate
+changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+As of December 31, 2018 Basis Point Change | InterestIncome | InterestExpense | NetIncome
+(in millions)
+Up 300 basis points | 30.11 | (14.18 | 15.93
+Up 200 basis points | 20.07 | (9.45 | 10.62
+Up 100 basis points | 10.04 | (4.73 | 5.31
+Up 75 basis points | 7.53 | (3.54 | 3.99
+Up 50 basis points | 5.02 | (2.36 | 2.66
+Up 25 basis points | 2.51 | (1.18 | 1.33
+Down 25 basis points | (2.51 | 1.18 | (1.33
+Down 50 basis points | (5.02 | 2.36 | (2.66
+Down 75 basis points | (7.53 | 3.54 | (3.99
+Down 100 basis points | (10.04 | 4.73 | (5.31
+Down 200 basis points | (16.47 | 9.45 | (7.02
+Down 300 basis points | (16.85 | 11.83 | (5.02
+We may, in the future, hedge against interest rate fluctuations by using standard hedging
+instruments such as futures, options and forward contracts subject to the requirements of the Investment Company Act, applicable CFTC regulations and in a manner consistent with SEC guidance. While hedging activities may insulate us against adverse
+changes in interest rates, they may also limit our ability to participate in benefits of lower interest rates with respect to our portfolio of investments with fixed interest rates.
+86
+CONSOLIDATED FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA
+GOLDMAN SACHS BDC, INC.
+INDEX TO CONSOLIDATED FINANCIAL STATEMENTS
+Page
+Report of Independent Registered Public Accounting Firm | 88
+Consolidated Statements of Assets and Liabilities as of December 31, 2018 and 2017 | 89
+Consolidated Statements of Operations for the years ended December 31, 2018, 2017 and 2016 | 90
+Consolidated Statements of Changes in Net Assets for the years ended December 31, 2018, 2017 and 2016 | 91
+Consolidated Statements of Cash Flows for the years ended December 31, 2018, 2017 and 2016 | 92
+Consolidated Schedules of Investments as of December 31, 2018 and 2017 | 93
+Notes to Consolidated Financial Statements | 102
+87
+Report of Independent Registered Public Accounting
+Firm
+To the Board of Directors and Stockholders of Goldman Sachs BDC, Inc.
+Opinions on the Financial Statements and Internal Control over Financial Reporting
+We have audited the accompanying consolidated statements of assets and liabilities, including the consolidated schedules of investments, of
+Goldman Sachs BDC, Inc. and its subsidiaries (the “Company”) as of December 31, 2018 and 2017, and the related consolidated statements of operations, changes in net assets and cash flows for each of the three years in
+the period ended December 31, 2018, including the related notes (collectively referred to as the “consolidated financial statements”). We also have audited the Company’s internal control over financial reporting as of December
+31, 2018, based on criteria established in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO).
+In our opinion, the consolidated financial statements referred to above present fairly, in all material respects, the financial position of
+the Company as of December 31, 2018 and 2017, and the results of its operations, changes in its net assets and its cash flows for each of the three years in the period ended December 31, 2018 in conformity with accounting principles
+generally accepted in the United States of America. Also in our opinion, the Company maintained, in all material respects, effective internal control over financial reporting as of December 31, 2018, based on criteria established in Internal
+Control - Integrated Framework (2013) issued by the COSO.
+Basis for Opinions
+The Company’s management is responsible for these consolidated financial statements, for maintaining effective internal control over
+financial reporting, and for its assessment of the effectiveness of internal control over financial reporting, included in Management’s Report on Internal Control over Financial Reporting appearing under item 9A. Our responsibility is to
+express opinions on the Company’s consolidated financial statements and on the Company’s internal control over financial reporting based on our audits. We are a public accounting firm registered with the Public Company Accounting
+Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the
+PCAOB.
+We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audits
+to obtain reasonable assurance about whether the consolidated financial statements are free of material misstatement, whether due to error or fraud, and whether effective internal control over financial reporting was maintained in all
+material respects.
+Our audits of the consolidated financial statements included performing procedures to assess the risks of
+material misstatement of the consolidated financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and
+disclosures in the consolidated financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the consolidated
+financial statements. Our procedures included confirmation of securities owned as of December 31, 2018 and 2017 by correspondence with the custodian, agent banks, transfer agent and brokers; when replies were not received, we performed other
+auditing procedures. Our audit of internal control over financial reporting included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, and testing and evaluating the design
+and operating effectiveness of internal control based on the assessed risk. Our audits also included performing such other procedures as we considered necessary in the circumstances. We believe that our audits provide a reasonable basis for our
+opinions.
+Definition and Limitations of Internal Control over Financial Reporting
+A company’s internal control over financial reporting is a process designed to provide reasonable assurance regarding the reliability of
+financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles. A company’s internal control over financial reporting includes those policies and procedures that
+(i) pertain to the maintenance of records that, in reasonable detail, accurately and fairly reflect the transactions and dispositions of the assets of the company; (ii) provide reasonable assurance that transactions are recorded as
+necessary to permit preparation of financial statements in accordance with generally accepted accounting principles, and that receipts and expenditures of the company are being made only in accordance with authorizations of management and directors
+of the company; and (iii) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of the company’s assets that could have a material effect on the financial statements.
+Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of
+any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.
+/s/ PricewaterhouseCoopers LLP
+Boston, Massachusetts
+February
+28, 2019
+We have served as the auditor of one or more investment companies
+in the following group of business development companies
+since
+2012 - Goldman Sachs BDC, Inc.,
+Goldman Sachs Private Middle Market Credit LLC, and
+Goldman Sachs Middle Market Lending Corp.
+88
+Goldman Sachs BDC, Inc.
+Consolidated Statements of Assets and Liabilities
+(in thousands, except share and per share amounts)
+December 31, 2018 | December 31, 2017
+Assets
+Investments, at fair value
+Non-controlled/non-affiliated investments (cost of $1,155,641 and $1,053,226, respectively) | 1,129,036 | 1,050,179
+Non-controlled affiliated investments (cost of $143,700 and $109,528, respectively) | 126,089 | 95,468
+Controlled affiliated investments (cost of $126,217 and $114,911, respectively) | 120,319 | 112,666
+Investments in affiliated money market fund (cost of $0 and $11,539, respectively) | – | 11,539
+Cash | 6,113 | 11,606
+Receivable for investments sold | 47 | –
+Unrealized appreciation on foreign currency forward contracts | 89 | –
+Interest and dividends receivable from non-controlled/affiliated investments and non-controlled/non-affiliated investments | 6,969 | 8,302
+Dividend receivable from controlled affiliated investments | 2,550 | 2,400
+Other income receivable from controlled affiliated investments | – | 1,308
+Deferred financing costs | 5,436 | 4,847
+Deferred offering costs | 165 | 275
+Other assets | 163 | 2
+Total assets | 1,396,976 | 1,298,592
+Liabilities
+Debt (net of debt issuance costs of $5,318 and $3,724, respectively) | 659,101 | 542,526
+Interest and other debt expenses payable | 2,428 | 1,688
+Management fees payable | 3,434 | 4,647
+Incentive fees payable | – | 3,180
+Distribution payable | 18,102 | 18,059
+Accrued offering costs | 2 | 289
+Accrued expenses and other liabilities | 4,017 | 2,373
+Total liabilities | 687,084 | 572,762
+Commitments and Contingencies (Note 8)
+Net Assets
+Preferred stock, par value $0.001 per share (1,000,000 shares authorized, no shares issued and outstanding) | – | –
+Common stock, par value $0.001 per share (200,000,000 shares authorized, 40,227,625 and 40,130,665 shares issued and outstanding as of December 31, 2018 and December 31, 2017, respectively) | 40 | 40
+Paid-in capital in excess of par | 802,216 | 799,936
+Distributable earnings | (90,943 | (72,725
+Allocated income tax expense | (1,421 | (1,421
+TOTAL NET ASSETS | 709,892 | 725,830
+TOTAL LIABILITIES AND NET ASSETS | 1,396,976 | 1,298,592
+Net asset value per share | 17.65 | 18.09
+The accompanying notes are part of
+these consolidated financial statements.
+89
+Goldman Sachs BDC, Inc.
+Consolidated Statements of Operations
+(in thousands, except share and per share amounts)
+For the year endedDecember 31, 2018 | For the year endedDecember 31, 2017 | For the year endedDecember 31, 2016
+Investment Income:
+From non-controlled/non-affiliated investments:
+Interest income | 122,600 | 113,402 | 109,568
+Payment-in-kind | 761 | – | –
+Dividend income | – | – | 2,107
+Other income | 2,064 | 3,273 | 2,058
+Total investment income from non-controlled/non-affiliated investments | 125,425 | 116,675 | 113,733
+From non-controlled affiliated investments:
+Payment-in-kind | 6,235 | 7,198 | 1,503
+Interest income | 2,545 | 1,861 | 1,026
+Dividend income | 148 | 27 | 46
+Other income | 37 | 25 | 13
+Total investment income from non-controlled affiliated investments | 8,965 | 9,111 | 2,588
+From controlled affiliated investments:
+Payment-in-kind | 1,791 | 37 | –
+Dividend income | 10,550 | 9,650 | 6,575
+Other income | – | 1,308 | 2,212
+Total investment income from controlled affiliated investments | 12,341 | 10,995 | 8,787
+Total investment income | 146,731 | 136,781 | 125,108
+Expenses:
+Interest and other debt expenses | 26,232 | 19,607 | 14,299
+Management fees | 15,971 | 17,828 | 17,012
+Incentive fees | 13,988 | 12,775 | 10,422
+Professional fees | 3,083 | 2,194 | 2,563
+Administration, custodian and transfer agent fees | 936 | 824 | 865
+Directors’ fees | 461 | 716 | 1,012
+Other expenses | 1,642 | 1,292 | 1,671
+Total expenses | 62,313 | 55,236 | 47,844
+NET INVESTMENT INCOME (LOSS) BEFORE TAXES | 84,418 | 81,545 | 77,264
+Income tax expense, including excise tax | 1,582 | 1,552 | 1,037
+NET INVESTMENT INCOME (LOSS) AFTER TAXES | 82,836 | 79,993 | 76,227
+Net realized and unrealized gains (losses) on investment transactions:
+Net realized gain (loss) from:
+Non-controlled/non-affiliated investments | 1,722 | (63,821 | (21,994
+Non-controlled affiliated investments | 9 | (2,492 | –
+Foreign currency forward contracts | 7 | – | –
+Foreign currency transactions | (189 | – | –
+Net change in unrealized appreciation (depreciation) from:
+Non controlled/non-affiliated investments | (23,558 | 47,363 | (21,154
+Non-controlled affiliated investments | (3,551 | (8,448 | 5,501
+Controlled affiliated investments | (3,653 | (3,047 | 2,072
+Foreign currency forward contracts | 89 | – | –
+Foreign currency translations | 688 | – | –
+Net realized and unrealized gains (losses) | (28,436 | (30,445 | (35,575
+(Provision) benefit for taxes on realized gain/loss on investments | (446 | – | –
+(Provision) benefit for taxes on unrealized appreciation/depreciation on investments | (276 | – | –
+NET INCREASE IN NET ASSETS RESULTING FROM OPERATIONS | 53,678 | 49,548 | 40,652
+Net investment income (loss) per share (basic and diluted) | 2.06 | 2.07 | 2.10
+Earnings per share (basic and diluted) | 1.34 | 1.28 | 1.12
+Weighted average shares outstanding | 40,184,715 | 38,633,652 | 36,317,131
+The accompanying notes are part of these consolidated financial statements.
+90
+Goldman Sachs BDC, Inc.
+Consolidated Statements of Changes in Net Assets
+(in thousands, except share and per share amounts)
+For the year endedDecember 31, 2018 | For the year endedDecember 31, 2017 | For the year endedDecember 31, 2016
+Increase (decrease) in net assets resulting from operations:
+Net investment income | 82,836 | 79,993 | 76,227
+Net realized gain (loss) | 1,549 | (66,313 | (21,994
+Net change in unrealized appreciation (depreciation) | (29,985 | 35,868 | (13,581
+(Provision) benefit for taxes on realized gain/loss on investments | (446 | – | –
+(Provision) benefit for taxes on unrealized appreciation/depreciation on investments | (276 | – | –
+Net increase (decrease) in net assets resulting from operations | 53,678 | 49,548 | 40,652
+Distributions to stockholders from:
+Distributable earnings | (72,339 | (70,504 | (65,373
+Total distributions to stockholders | (72,339 | (70,504 | (65,373
+Capital transactions:
+Issuance of common stock, net of offering and underwriting costs (0, 3,737,500 and 0, respectively) | – | 80,288 | –
+Equity component of convertible notes | 799 | – | 717
+Reinvestment of stockholder distributions (96,960, 61,503 and 24,780 shares, respectively) | 1,924 | 1,361 | 491
+Net increase (decrease) in net assets resulting from capital transactions | 2,723 | 81,649 | 1,208
+TOTAL INCREASE (DECREASE) IN NET ASSETS | (15,938 | 60,693 | (23,513
+Net assets at beginning of period | 725,830 | 665,137 | 688,650
+Net assets at end of period | 709,892 | 725,830 | 665,137
+Distributions declared per share | 1.80 | 1.80 | 1.80
+The accompanying notes are part of these consolidated financial statements.
+91
+Goldman Sachs BDC, Inc.
+Consolidated Statements of Cash Flows
+(in thousands, except share and per share amounts)
+For the year endedDecember 31, 2018 | For the year endedDecember 31, 2017 | For the year endedDecember 31, 2016
+Cash flows from operating activities:
+Net increase (decrease) in net assets resulting from operations: | 53,678 | 49,548 | 40,652
+Adjustments to reconcile net increase (decrease) in net assets resulting from operations to net cash provided by (used for) operating activities:
+Purchases of investments | (450,078 | (569,463 | (310,173
+Payment-in-kind interest capitalized | (8,672 | (7,188 | (2,045
+Investments in affiliated money market fund, net | 11,539 | (11,538 | 10,116
+Proceeds from sales of investments and principal repayments | 321,717 | 464,259 | 195,363
+Net realized (gain) loss on investments | (1,731 | 66,313 | 21,994
+Net change in unrealized (appreciation) depreciation on investments | 30,762 | (35,868 | 13,581
+Net change in unrealized (appreciation) depreciation on foreign currency forward contracts and transactions | (90 | – | –
+Amortization of premium and accretion of discount, net | (9,129 | (9,076 | (4,946
+Amortization of deferred financing and debt issuance costs | 2,301 | 1,986 | 1,399
+Amortization of original issue discount on convertible notes | 267 | 117 | 30
+Increase (decrease) in operating assets and liabilities:
+(Increase) decrease in receivable for investments sold | (47 | – | 313
+(Increase) decrease in interest and dividends receivable | 1,183 | (936 | 1,983
+(Increase) decrease in other income receivable | 1,308 | 904 | (1,531
+(Increase) decrease in other assets | (161 | 74 | 274
+Increase (decrease) in interest and other debt expenses payable | 661 | 179 | 1,130
+Increase (decrease) in management fees payable | (1,213 | 241 | 168
+Increase (decrease) in incentive fees payable | (3,180 | 1,706 | 1,114
+Increase (decrease) in directors’ fees payable | – | (8 | 8
+Increase (decrease) in accrued expenses and other liabilities | 1,644 | (547 | (781
+Net cash provided by (used for) operating activities | (49,241 | (49,297 | (31,351
+Cash flows from financing activities:
+Proceeds from issuance of common stock (net of underwriting costs) | – | 81,571 | –
+Offering costs paid | (177 | (1,182 | (127
+Distributions paid | (70,372 | (67,433 | (64,871
+Deferred financing and debt issuance costs paid | (3,873 | (118 | (5,546
+Borrowings on debt | 483,919 | 516,850 | 387,000
+Repayments of debt | (365,750 | (473,350 | (303,250
+Net cash provided by (used for) financing activities | 43,747 | 56,338 | 13,206
+Net increase (decrease) in cash | (5,494 | 7,041 | (18,145
+Effect of foreign exchange rate changes on cash and cash equivalents | 1 | – | –
+Cash, beginning of year | 11,606 | 4,565 | 22,710
+Cash, end of year | 6,113 | 11,606 | 4,565
+Supplemental and non-cash financing activities
+Interest expense paid | 22,120 | 16,340 | 11,174
+Accrued but unpaid excise tax expense | 1,787 | 1,515 | 1,031
+Accrued but unpaid deferred financing and debt issuance costs | 79 | – | 60
+Accrued but unpaid offering costs | 2 | 289 | 518
+Accrued but unpaid distributions | 18,102 | 18,059 | 16,349
+Reinvestment of stockholder distributions | 1,924 | 1,361 | 491
+Exchange of Investments | 19,915 | 65,713 | 4,726
+The accompanying notes are part of
+these consolidated financial statements.
+92
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2018
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | InterestRate (+) | Reference Rate and Spread (+) | Maturity | ParAmount (++) | Cost | FairValue
+Investments at Fair Value – 193.75% #
+Corporate Debt (1) – 173.98%
+1st Lien/Senior Secured Debt – 102.78%
+Accuity Delivery Systems, LLC^ (2) (3) | Health Care Providers & Services | 9.78% | L + 7.00%; 1.00% Floor | 06/13/2023 | 10,170 | 9,892 | 9,890
+Apptio, Inc.(2) (4) | IT Services | L + 7.25%; 1.00% Floor | 1/10/2025 | 26,696 | — | —
+Apptio, Inc.(2) (4) | IT Services | L + 7.25%; 1.00% Floor | 1/10/2025 | 2,225 | — | —
+Artesyn Embedded Technologies, Inc.(5) | Electronic Equipment, Instruments & Components | 9.75% | 10/15/2020 | 20,000 | 20,000 | 18,400
+Associations, Inc.(2) (3) | Real Estate Management & Development | 9.40% | L + 7.00% (incl. 3.00% PIK); 1.00% Floor | 07/30/2024 | 11,788 | 11,650 | 11,671
+Associations, Inc.(2) (3) (4) | Real Estate Management & Development | 9.40% | L + 7.00% (incl. 3.00% PIK); 1.00% Floor | 07/30/2024 | 2,938 | 1,012 | 1,017
+Associations, Inc.(2) (3) (4) (6) | Real Estate Management & Development | L + 4.00%; 1.00% Floor | 07/30/2024 | 587 | (7 | (6
+Avenue Stores, LLC(3) | Specialty Retail | 10.62% | L + 8.00%; 1.00% Floor | 09/18/2020 | 30,300 | 29,874 | 29,467
+Businessolver.com, Inc.(2) (3) | Health Care Technology | 10.12% | L + 7.50%; 1.00% Floor | 05/15/2023 | 12,549 | 12,323 | 12,298
+Businessolver.com, Inc.(2) (3) (4) | Health Care Technology | 12.00% | P + 6.50%; 2.00% Floor | 05/15/2023 | 1,569 | 600 | 596
+Businessolver.com, Inc.(2) (3) (4) | Health Care Technology | 10.12% | L + 7.50%; 1.00% Floor | 05/15/2023 | 1,882 | 450 | 433
+Collaborative Imaging, LLC^^^ (2) (3) | Health Care Providers & Services | 9.03% | L + 6.50%; 1.00% Floor | 03/28/2025 | 8,900 | 8,777 | 8,722
+Continuum Managed Services LLC(2) (3) | IT Services | 8.53% | L + 6.00%; 1.00% Floor | 06/08/2023 | 21,335 | 20,870 | 20,908
+Continuum Managed Services LLC(2) (3) | IT Services | 8.53% | L + 6.00%; 1.00% Floor | 06/08/2023 | 6,140 | 6,017 | 6,017
+Continuum Managed Services LLC(2) (3) | IT Services | 8.53% | L + 6.00%; 1.00% Floor | 06/08/2023 | 1,800 | 1,763 | 1,764
+Continuum Managed Services LLC(2) (3) (4) (6) | IT Services | L + 6.00%; 1.00% Floor | 06/08/2022 | 2,220 | (42 | (44
+Dade Paper & Bag, LLC(2) (3) | Distributors | 10.02% | L + 7.50%; 1.00% Floor | 06/10/2024 | 10,934 | 10,752 | 10,769
+Dade Paper & Bag, LLC(2) (3) | Distributors | 9.52% | L + 7.00%; 1.00% Floor | 06/10/2024 | 1,395 | 1,382 | 1,342
+Datto, Inc.(2) | IT Services | 10.46% | L + 8.00%; 1.00% Floor | 12/07/2022 | 37,027 | 36,429 | 36,749
+Datto, Inc.(2) (4) (6) | IT Services | L + 8.00%; 1.00% Floor | 12/07/2022 | 2,492 | (39 | (19
+DDS USA Holding, Inc.(2) | Health Care Equipment & Supplies | 8.57% | L + 5.75%; 1.00% Floor | 06/30/2022 | 3,972 | 3,953 | 3,942
+DDS USA Holding, Inc.(2) | Health Care Equipment & Supplies | 8.57% | L + 5.75%; 1.00% Floor | 06/30/2022 | 3,843 | 3,825 | 3,815
+DDS USA Holding, Inc.(2) (4) (6) | Health Care Equipment & Supplies | L + 5.75%; 1.00% Floor | 06/30/2022 | 1,079 | (5 | (8
+Diligent Corporation(2) (3) | Professional Services | 8.03% | L + 5.50%; 1.00% Floor | 04/14/2022 | € | 16,179 | 18,496 | 18,305
+Diligent Corporation(2) (3) | Professional Services | 8.03% | L + 5.50%; 1.00% Floor | 04/14/2022 | 512 | 505 | 505
+Diligent Corporation(2) (3) (4) | Professional Services | 8.28% | L + 5.50%; 1.00% Floor | 04/14/2022 | 1,300 | 491 | 504
+Diligent Corporation(2) (3) (4) (6) | Professional Services | L + 5.50%; 1.00% Floor | 04/14/2022 | 247 | (3 | (3
+Diligent Corporation(2) (3) (4) (6) | Professional Services | L + 5.50%; 1.00% Floor | 04/14/2022 | 9,590 | (120 | (120
+Elemica, Inc.(3) | Software | 9.52% | L + 7.00%; 1.00% Floor | 07/07/2021 | 41,438 | 40,844 | 40,920
+Elemica, Inc.(3) (4) (6) | Software | L + 7.00%; 1.00% Floor | 07/07/2021 | 6,000 | (80 | (75
+Empirix, Inc.(2) (3) | Diversified Telecommunication Services | 8.93% | L + 6.25%; 1.00% Floor | 09/25/2024 | 22,300 | 21,924 | 21,910
+Empirix, Inc.(2) (3) (4) (6) | Diversified Telecommunication Services | L + 6.25%; 1.00% Floor | 09/25/2023 | 1,300 | (22 | (23
+Fenergo Finance 3 Limited(2) (3) (7) | Diversified Financial Services | 9.13% | L + 6.25%; 1.00% Floor | 09/05/2024 | € | 17,800 | 20,344 | 19,986
+Fenergo Finance 3 Limited(2) (3) (4) (6) (7) | Diversified Financial Services | L + 6.25%; 1.00% Floor | 09/05/2024 | 1,182 | (20 | (24
+Fenergo Finance 3 Limited(2) (3) (4) (6) (7) | Diversified Financial Services | L + 6.25%; 1.00% Floor | 09/05/2024 | € | 1,500 | (29 | (59
+Gastro Health Holdco, LLC(2) (3) | Health Care Providers & Services | 8.74% | L + 6.00%; 1.00% Floor | 09/04/2024 | 10,200 | 10,005 | 9,996
+Gastro Health Holdco, LLC(2) (3) (4) (6) | Health Care Providers & Services | L + 6.00%; 1.00% Floor | 09/04/2023 | 2,000 | (37 | (40
+Gastro Health Holdco, LLC(2) (3) (4) (6) | Health Care Providers & Services | L + 6.00%; 1.00% Floor | 09/04/2024 | 5,100 | (60 | (102
+Heligear Acquisition Co.(3) (5) | Aerospace & Defense | 10.25% | 10/15/2019 | 17,500 | 17,438 | 17,106
+Hygiena Borrower LLC | Life Sciences Tools & Services | 6.80% | L + 4.00%; 1.00% Floor | 08/26/2022 | 3,769 | 3,719 | 3,694
+Hygiena Borrower LLC(4) (6) | Life Sciences Tools & Services | L + 4.00%; 1.00% Floor | 08/26/2022 | 380 | (5 | (8
+Hygiena Borrower LLC(4) (6) | Life Sciences Tools & Services | L + 4.00%; 1.00% Floor | 08/26/2022 | 571 | (4 | (11
+The accompanying notes are part of these consolidated financial statements.
+93
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2018 (continued)
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | InterestRate (+) | Reference Rate and Spread (+) | Maturity | ParAmount (++) | Cost | FairValue
+iCIMS, Inc.(2) (3) | Software | 8.94% | L + 6.50%; 1.00% Floor | 09/12/2024 | 29,895 | 29,321 | 29,297
+iCIMS, Inc.(2) (3) (4) (6) | Software | L + 6.50%; 1.00% Floor | 09/12/2024 | 1,868 | (35 | (37
+Infinity Sales Group(3) (8) | Media | 13.31% | L + 10.50%; 1.00% Floor | 11/23/2020 | 29,529 | 30,739 | 29,529
+Integral Ad Science, Inc.(2) (3) | Media | 9.78% | L + 7.25% (incl.1.25% PIK); 1.00% Floor | 07/19/2024 | 23,733 | 23,289 | 23,258
+Integral Ad Science, Inc.(2) (3) (4) (6) | Media | L + 6.00%; 1.00% Floor | 07/19/2023 | 1,815 | (33 | (36
+Iracore International Holdings, Inc.^ (3) | Energy Equipment & Services | 11.63% | L + 9.00%; 1.00% Floor | 04/12/2021 | 3,389 | 3,389 | 3,389
+Kawa Solar Holdings Limited^ (3) (7) (9) | Construction & Engineering | L + 8.00% PIK | 05/26/2020 | 8,460 | 8,150 | 8,066
+Kawa Solar Holdings Limited^ (3) (7) (10) | Construction & Engineering | 05/26/2020 | 5,201 | 2,683 | —
+Legacy Buyer Corp.(3) | Health Care Providers & Services | 10.81% | L + 8.00%; 1.00% Floor | 10/24/2019 | 22,841 | 22,746 | 22,841
+Legacy Buyer Corp.(3) (4) (6) | Health Care Providers & Services | L + 8.00%; 1.00% Floor | 10/24/2019 | 2,500 | (10 | —
+Lithium Technologies, Inc.(2) (3) | Internet Software & Services | 10.39% | L + 8.00%; 1.00% Floor | 10/03/2022 | 38,966 | 38,194 | 38,187
+Lithium Technologies, Inc.(2) (3) (4) (6) | Internet Software & Services | L + 8.00%; 1.00% Floor | 10/03/2022 | 2,684 | (50 | (54
+Madison-Kipp Corporation(3) | Machinery | 11.53% | L + 9.00%; 1.00% Floor | 05/26/2020 | 29,879 | 29,677 | 29,805
+Midwest Transport, Inc.(2) | Road & Rail | 9.80% | L + 7.00%; 1.00% Floor | 10/02/2023 | 12,541 | 12,421 | 12,416
+MMIT Holdings, LLC(2) | Health Care Technology | 8.02% | L + 5.50%; 1.00% Floor | 11/15/2024 | 8,900 | 8,725 | 8,722
+MMIT Holdings, LLC(2) (4) (6) | Health Care Technology | L + 5.50%; 1.00% Floor | 11/15/2024 | 2,550 | (50 | (51
+Netvoyage Corporation(2) (3) | Software | 11.53% | L + 9.00%; 1.00% Floor | 03/24/2022 | 8,601 | 8,477 | 8,494
+Netvoyage Corporation(2) (3) (4) (6) | Software | L + 9.00%; 1.00% Floor | 03/24/2022 | 654 | (8 | (8
+Picture Head Midco LLC(2) (3) | Media | 9.27% | L + 6.75%; 1.00% Floor | 08/31/2023 | 23,120 | 22,683 | 22,658
+Picture Head Midco LLC(2) (3) (4) | Media | 9.27% | L + 6.75%; 1.00% Floor | 08/31/2023 | 2,540 | 738 | 711
+Picture Head Midco LLC(2) (3) (4) (6) | Media | L + 6.75%; 1.00% Floor | 08/31/2023 | 2,540 | (47 | (51
+Power Stop, LLC(2) | Auto Components | 7.55% | L + 4.75% | 10/19/2025 | 7,600 | 7,581 | 7,562
+SF Home Décor, LLC(2) (3) | Household Products | 12.31% | L + 9.50%; 1.00% Floor | 07/13/2022 | 20,063 | 19,601 | 19,511
+SPay, Inc.(2) (3) | Internet Software & Services | 8.22% | L + 5.75%; 1.00% Floor | 06/17/2024 | 10,300 | 10,109 | 10,042
+SPay, Inc.(2) (3) (4) | Internet Software & Services | 8.34% | L + 5.75%; 1.00% Floor | 06/17/2024 | 1,140 | 815 | 807
+SPay, Inc.(2) (3) (4) (6) | Internet Software & Services | L + 5.75%; 1.00% Floor | 06/17/2024 | 5,720 | (52 | (143
+The Merit Distribution Group, LLC(3) | Distributors | 14.06% | L + 11.25%; 0.50% Floor | 04/08/2021 | 22,375 | 22,071 | 22,207
+US Med Acquisition, Inc.(3) | Health Care Equipment & Supplies | 11.80% | L + 9.00%; 1.00% Floor | 08/13/2021 | 29,954 | 29,643 | 27,782
+Vexos, Inc.(3) | Electronic Equipment, Instruments & Components | 11.90% | L + 9.50%; 1.00% Floor | 10/09/2019 | 36,235 | 36,089 | 35,872
+VRC Companies, LLC(3) (4) | Commercial Services & Supplies | 9.03% | L + 6.50%; 1.00% Floor | 03/31/2023 | 3,683 | 2,776 | 2,774
+VRC Companies, LLC(3) (4) | Commercial Services & Supplies | 9.45% | L + 6.50%; 1.00% Floor | 03/31/2022 | 175 | 88 | 88
+Wine.com, LLC(2) | Beverages | 9.86% | L + 7.00%; 1.00% Floor | 11/14/2024 | 6,400 | 6,274 | 6,272
+Wrike, Inc.(2) | Professional Services | 9.28% | L + 6.75%; 1.00% Floor | 12/31/2024 | 19,712 | 19,317 | 19,317
+Wrike, Inc.(2) (4) (6) | Professional Services | L + 6.75%; 1.00% Floor | 12/31/2024 | 1,600 | (32 | (32
+Xactly Corporation(2) (3) | Internet Software & Services | 9.78% | L + 7.25%; 1.00% Floor | 07/29/2022 | 22,860 | 22,504 | 22,517
+Xactly Corporation(2) (3) (4) (6) | Internet Software & Services | L + 7.25%; 1.00% Floor | 07/29/2022 | 1,697 | (25 | (25
+Yasso, Inc.(2) (3) | Food Products | 10.27% | L + 7.75%; 1.00% Floor | 03/23/2022 | 8,119 | 8,006 | 7,733
+Total 1st Lien/Senior Secured Debt | 738,626 | 729,604
+1st Lien/Last-Out Unitranche (11) – 15.05%
+ASC Acquisition Holdings, LLC(3) | Distributors | 10.03% | L + 7.50%; 1.00% Floor | 12/15/2021 | 6,000 | 5,883 | 5,850
+Intelligent Document Solutions, Inc.(2) (3) | Diversified Financial Services | 8.80% | L + 6.00%; 1.00% Floor | 02/28/2024 | 11,900 | 11,555 | 11,543
+Mervin Manufacturing, Inc.(3) | Leisure Equipment & Products | 9.94% | L + 7.50% | 10/10/2019 | 11,165 | 11,120 | 10,746
+NTS Communications, Inc.^ (3) (9) | Diversified Telecommunication Services | L + 9.00% PIK; 1.25% Floor | 06/06/2019 | 58,747 | 55,968 | 49,054
+The accompanying notes are part of these consolidated financial statements.
+94
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2018 (continued)
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | InterestRate (+) | Reference Rate and Spread (+) | Maturity | ParAmount (++) | Cost | FairValue
+NTS Communications, Inc.^ (3) | Diversified Telecommunication Services | 11.81% | L + 9.00% PIK; 1.25% Floor | 06/06/2019 | 6,503 | 6,309 | 6,503
+RugsUSA, LLC(2) (3) | Household Products | 9.31% | L + 6.50%; 1.00% Floor | 04/30/2023 | 5,840 | 5,788 | 5,781
+Smarsh, Inc.(2) (3) | Software | 10.41% | L + 7.88%; 1.00% Floor | 03/31/2021 | 17,578 | 17,381 | 17,402
+Total 1st Lien/Last-Out Unitranche | 114,004 | 106,879
+2nd Lien/Senior Secured Debt – 55.21%
+American Dental Partners, Inc.(2) (3) | Health Care Providers & Services | 11.30% | L + 8.50%; 1.00% Floor | 09/25/2023 | 5,738 | 5,624 | 5,623
+ASC Acquisition Holdings, LLC(3) (9) | Distributors | L + 17.00% (incl. 4.00% PIK); 1.00% Floor | 12/15/2022 | 30,307 | 29,689 | 21,745
+ASC Acquisition Holdings, LLC (3) (9) | Distributors | L + 17.00% (incl. 4.00% PIK); 1.00% Floor | 12/15/2022 | 24,851 | 24,423 | 17,831
+Bolttech Mannings, Inc.^^ (3) | Commercial Services & Supplies | 10.74% | L + 8.00% PIK | 11/19/2021 | 19,626 | 19,626 | 19,429
+Country Fresh Holdings, LLC(2) (3) | Food Products | 11.20% | L + 8.75%; 1.00% Floor | 10/02/2023 | 9,400 | 9,246 | 7,802
+DiscoverOrg, LLC(3) | Software | 11.03% | L + 8.50%; 1.00% Floor | 02/23/2024 | 59,500 | 58,540 | 59,054
+DuBois Chemicals, Inc.(2) | Chemicals | 10.52% | L + 8.00%; 1.00% Floor | 03/15/2025 | 26,220 | 25,775 | 25,696
+ERC Finance, LLC(2) (3) | Health Care Providers & Services | 10.74% | L + 8.22%; 1.00% Floor | 09/22/2025 | 19,800 | 19,404 | 19,404
+Genesis Acquisition Co.(2) (3) | Diversified Financial Services | 10.02% | L + 7.50% | 07/31/2025 | 7,000 | 6,832 | 6,808
+Genesis Acquisition Co.(2) (3) (4) (6) | Diversified Financial Services | L + 7.50% | 07/31/2025 | 1,800 | (21 | (49
+Hygiena Borrower LLC(3) | Life Sciences Tools & Services | 10.55% | L + 7.75%; 1.00% Floor | 08/26/2023 | 1,860 | 1,826 | 1,827
+Hygiena Borrower LLC(3) (4) | Life Sciences Tools & Services | 10.55% | L + 7.75%; 1.00% Floor | 08/26/2023 | 680 | 90 | 85
+ICP Industrial, Inc.(2) (3) | Chemicals | 10.68% | L + 8.25%; 1.00% Floor | 05/03/2024 | 20,400 | 19,960 | 19,941
+IHS Intermediate Inc.(3) | Health Care Providers & Services | 10.74% | L + 8.25%; 1.00% Floor | 07/20/2022 | 10,000 | 9,880 | 9,350
+Institutional Shareholder Services Inc.(2) | Diversified Financial Services | 10.55% | L + 7.75%; 1.00% Floor | 10/16/2025 | 5,100 | 5,077 | 4,998
+Market Track, LLC(2) (3) | Internet Catalog & Retail | 10.18% | L + 7.75%; 1.00% Floor | 06/05/2025 | 22,200 | 21,628 | 21,090
+MPI Products LLC(3) | Auto Components | 11.71% | L + 9.00%; 1.00% Floor | 01/30/2020 | 20,000 | 19,924 | 19,700
+National Spine and Pain Centers,LLC(2) (3) | Health Care Providers & Services | 10.77% | L + 8.25%; 1.00% Floor | 12/02/2024 | 19,100 | 18,615 | 18,623
+Odyssey Logistics & Technology Corporation(2) | Road & Rail | 10.52% | L + 8.00%; 1.00% Floor | 10/12/2025 | 18,722 | 18,339 | 18,207
+P2 Upstream Acquisition Co. | Software | 10.60% | L + 8.00%; 1.00% Floor | 04/30/2021 | 3,500 | 3,486 | 3,325
+SMB Shipping Logistics, LLC(2) | Air Freight & Logistics | 10.86% | L + 8.00%; 1.00% Floor | 02/03/2025 | 41,667 | 41,027 | 40,833
+Spectrum Plastics Group, Inc.(2) | Containers & Packaging | 9.52% | L + 7.00%; 1.00% Floor | 01/31/2026 | 6,248 | 6,219 | 6,060
+Viant Medical Holdings, Inc.(2) | Health Care Equipment & Supplies | 10.55% | L + 7.75% | 07/02/2026 | 8,260 | 8,181 | 8,012
+YI, LLC(2) (3) | Health Care Equipment & Supplies | 10.55% | L + 7.75%; 1.00% Floor | 11/07/2025 | 15,300 | 14,887 | 14,879
+Zep Inc.(2) | Chemicals | 11.05% | L + 8.25%; 1.00% Floor | 08/11/2025 | 23,800 | 23,274 | 21,658
+Total 2nd Lien/Senior Secured Debt | 411,551 | 391,931
+Unsecured Debt – 0.94%
+CB-HDT Holdings, Inc.^ (3) | Aerospace & Defense | 12.00% PIK | 12/15/2019 | 3,931 | 3,931 | 3,922
+CB-HDT Holdings, Inc.^ (3) | Aerospace & Defense | 12.00% PIK | 03/05/2021 | 1,716 | 1,716 | 1,711
+Conergy Asia & ME Pte. LTD.^ (3) (7) | Construction & Engineering | 10.00% | 05/26/2020 | 1,064 | 1,064 | 1,064
+Total Unsecured Debt | 6,711 | 6,697
+Total Corporate Debt | 1,270,892 | 1,235,111
+The accompanying notes are part of
+these consolidated financial statements.
+95
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2018 (continued)
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | Coupon | Shares | Cost | Fair Value
+Preferred Stock (1) – 3.03%
+Accuity Delivery Systems, LLC^ (2) (3) (5) (10) | Health Care Providers & Services | 97,130 | 3,200 | 3,840
+CB-HDT Holdings, Inc.^ (3) (5) (10) | Aerospace & Defense | 1,108,333 | 10,186 | 15,794
+Conergy Asia Holdings, Ltd.^ (3) (5) (7) (10) | Construction & Engineering | 600,000 | 600 | —
+Kawa Solar Holdings Limited^ (3) (5) (7) (9) | Construction & Engineering | 8.00% PIK | 58,430 | 778 | —
+NTS Communications, Inc.^ (3) (5) (10) | Diversified Telecommunication Services | 263 | 187 | —
+Wine.com, LLC(2) (5) (10) | Beverages | 221,072 | 1,900 | 1,900
+Total Preferred Stock | 16,851 | 21,534
+Common Stock (1) – 3.15%
+Bolttech Mannings, Inc.^^ (3) (5) (10) | Commercial Services & Supplies | 8,000 | 6,591 | 4,434
+CB-HDT Holdings, Inc.^ (3) (5) (10) | Aerospace & Defense | 453,383 | 2,393 | 5,427
+Collaborative Imaging Holdco,LLC – Class B^^^ (2) (3) (5) | Health Care Providers & Services | 8,464 | 1,141 | 1,330
+Collaborative Imaging Holdco, LLC– Class C^^^ (2) (3) (5) (7) (10) | Health Care Providers & Services | 7,988 | 159 | 221
+Conergy Asia Holdings, Ltd.^ (3) (5) (7) (10) | Construction & Engineering | 2,000 | 4,700 | —
+Continuum Managed Services LLC– Class A(2) (3) (5) (10) | IT Services | 733 | 732 | 842
+Continuum Managed Services LLC– Class B(2) (3) (5) (10) | IT Services | 496,698 | 7 | 268
+Elah Holdings, Inc.^ (2) (3) (5) (10) | Capital Markets | 46,214 | 2,234 | 2,234
+Iracore International Holdings,Inc.^ (3) (5) (10) | Energy Equipment & Services | 28,898 | 7,003 | 4,418
+Kawa Solar Holdings Limited^ (3) (5) (7) (10) | Construction & Engineering | 1,399,556 | — | —
+National Spine and Pain Centers, LLC(2) (3) (5) (10) | Health Care Providers & Services | 600 | 600 | 318
+NTS Communications, Inc.^ (3) (5) (10) | Diversified Telecommunication Services | 595,215 | 3 | —
+Prairie Provident Resources, Inc.^^^ (7) (10) | Oil, Gas & Consumable Fuels | 3,579,988 | 9,237 | 504
+Wrike, Inc.(2) (5) (10) | Professional Services | 348,478 | 2,165 | 2,165
+Yasso, Inc.(2) (3) (5) (10) | Food Products | 850 | 850 | 182
+Total Common Stock | 37,815 | 22,343
+Portfolio Company | LLC Interest | Cost | Fair Value
+Investment Funds & Vehicles (1) – 13.59%
+Senior Credit Fund, LLC^^ (7) | $100,000 | 100,000 | 96,456
+Total Investment Funds & Vehicles | 100,000 | 96,456
+TOTAL INVESTMENTS – 193.75% | 1,425,558 | 1,375,444
+LIABILITIES IN EXCESS OF OTHER ASSETS – (93.75%) | (665,552
+NET ASSETS – 100.00% | 709,892
+(+) The Consolidated Schedule of Investments discloses the actual interest rate for partially or fully funded debt in effect as of the reporting date. Variable rate loans bear interest at a rate that may be determined by reference to either LIBOR (“L”) or alternate base rate (commonly based on the Prime Rate (“P”)), at the borrower’s option, which reset periodically based on the terms of the credit agreement. L loans are typically indexed to 12 month, 6 month, 3 month, 2 month, 1 month or 1 week L rates. As of December 31, 2018, rates for the 12 month, 6 month, 3 month, 2 month, 1 month and 1 week L are 3.01%, 2.88%, 2.81%, 2.61%, 2.50% and 2.41%, respectively. As of December 31, 2018, P was 5.50%. For investments with multiple reference rates or alternate base rates, the interest rate shown is the weighted average interest rate in effect at December 31, 2018.
+(++) Par amount is denominated in U.S. Dollars (“$”) unless otherwise noted, Euro (“€”).
+# Percentages are based on net assets.
+^ As defined in the Investment Company Act of 1940, the investment is deemed to be an “affiliated person” of the Company because the Company owns, either directly or indirectly, 5% or more of the portfolio company’s outstanding voting securities. See Note 3 “Significant Agreements and Related Party Transactions”.
+^^ As defined in the Investment Company Act of 1940, the investment is deemed to be a “controlled affiliated person” of the Company because the Company owns, either directly or indirectly, 25% or more of the portfolio company’s outstanding voting securities or has the power to exercise control over management or policies of such portfolio company. See Note 3 “Significant Agreements and Related Party Transactions”.
+^^^ The portfolio company is otherwise deemed to be an “affiliated person” of the Company under the Investment Company Act of 1940. See Note 3 “Significant Agreements and Related Party Transactions”.
+The accompanying notes are part of
+these consolidated financial statements.
+96
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2018 (continued)
+(in thousands, except share and per share amounts)
+(1) Assets are pledged as collateral for the Revolving Credit Facility. See Note 6 “Debt”.
+(2) Represent co-investments made with the Company’s affiliates in accordance with the terms of the exemptive relief that the Company received from the U.S. Securities and Exchange Commission. See Note 3 “Significant Agreements and Related Party Transactions”.
+(3) The fair value of the investment was determined using significant unobservable inputs. See Note 5 “Fair Value Measurement”.
+(4) Position or portion thereof is an unfunded loan commitment, and no interest is being earned on the unfunded portion. The unfunded loan commitment may be subject to a commitment termination date that may expire prior to the maturity date stated. See Note 8 “Commitments and Contingencies”.
+(5) Securities exempt from registration under the Securities Act of 1933 (the “Securities Act”), and may be deemed to be “restricted securities” under the Securities Act. As of December 31, 2018, the aggregate fair value of these securities is $78,879 or 11.11% of the Company’s net assets. The acquisition dates of the restricted securities are as follows:
+Investment | Acquisition Date
+Accuity Delivery Systems, LLC – Preferred Stock | 06/13/2018
+Artesyn Embedded Technologies, Inc. – 1st Lien/Senior Secured Debt | 09/26/2013
+Bolttech Mannings, Inc. – Common Stock | 12/22/2017
+CB-HDT Holdings, Inc. – Preferred Stock | 07/01/2016
+CB-HDT Holdings, Inc. – Common Stock | 07/01/2016
+Collaborative Imaging Holdco, LLC – Class B – Common Stock | 03/30/2018
+Collaborative Imaging Holdco, LLC – Class C – Common Stock | 03/30/2018
+Conergy Asia Holdings, Ltd. – Common Stock | 07/31/2017
+Conergy Asia Holdings, Ltd. – Preferred Stock | 08/23/2017
+Continuum Managed Services LLC – Class A – Common Stock | 06/08/2017
+Continuum Managed Services LLC – Class B – Common Stock | 06/08/2017
+Elah Holdings, Inc. – Common Stock | 05/09/2018
+Heligear Acquisition Co. – 1st Lien/Senior Secured Debt | 09/30/2014
+Iracore International Holdings, Inc. – Common Stock | 04/13/2017
+Kawa Solar Holdings Limited – Common Stock | 08/17/2016
+Kawa Solar Holdings Limited – Preferred Stock | 10/25/2016
+NTS Communications, Inc. – Preferred Stock | 07/22/2016
+NTS Communications, Inc. – Common Stock | 07/22/2016
+National Spine and Pain Centers, LLC – Common Stock | 06/02/2017
+Wine.com, LLC – Preferred Stock | 11/14/2018
+Wrike, Inc. – Common Stock | 12/31/2018
+Yasso, Inc. – Common Stock | 03/23/2017
+(6) The negative cost is the result of the capitalized discount being greater than the principal amount outstanding on the loan. The negative fair value is the result of the capitalized discount on the loan.
+(7) The investment is not a qualifying asset under Section 55(a) of the Investment Company Act of 1940. The Company may not acquire any non-qualifying asset unless, at the time of acquisition, qualifying assets represent at least 70% of the Company’s total assets. As of December 31, 2018 the aggregate fair value of these securities is $126,214 or 9.03% of the Company’s total assets.
+(8) The investment includes an exit fee that is receivable upon repayment of the loan. See Note 2 “Significant Accounting Policies”.
+(9) The investment is on non-accrual status as of December 31, 2018.
+(10) Non-income producing security.
+(11) In exchange for the greater risk of loss, the “last-out” portion of the Company’s unitranche loan investment generally earns a higher interest rate than the “first-out” portions. The “first-out” portion of the loan would generally receive priority with respect to payment of principal, interest and any other amounts due thereunder over the “last-out” portion that the Company would continue to hold.
+PIK – Payment-In-Kind
+ADDITIONAL INFORMATION
+Foreign currency forward contracts
+Counterparty | Currency Purchased | Currency Sold | Settlement | Unrealized Appreciation(Depreciation)
+Bank of America, N.A. | USD 352 | EUR 300 | 01/04/2019 | 8
+Bank of America, N.A. | USD 288 | EUR 245 | 02/05/2019 | 6
+Bank of America, N.A. | USD 355 | EUR 301 | 04/03/2019 | 8
+Bank of America, N.A. | USD 309 | EUR 260 | 05/06/2019 | 7
+Bank of America, N.A. | USD 375 | EUR 315 | 07/03/2019 | 8
+Bank of America, N.A. | USD 311 | EUR 260 | 08/05/2019 | 7
+Bank of America, N.A. | USD 394 | EUR 329 | 10/04/2019 | 9
+Bank of America, N.A. | USD 324 | EUR 269 | 11/05/2019 | 7
+Bank of America, N.A. | USD 393 | EUR 325 | 01/06/2020 | 9
+Bank of America, N.A. | USD 399 | EUR 327 | 04/06/2020 | 10
+Bank of America, N.A. | USD 400 | EUR 325 | 07/06/2020 | 10
+89
+Currency Abbreviations:
+EUR – Euro
+USD – U.S. Dollar
+The accompanying notes are part of
+these consolidated financial statements.
+97
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2017
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | Interest(+) | Maturity | Par Amount | Cost | Fair Value
+Investments at Fair Value – 173.36% #
+Corporate Debt (1) – 155.62%
+1st Lien/Senior Secured Debt – 56.08%
+Artesyn Embedded Technologies, Inc.(2) | Electronic Equipment, Instruments & Components | 9.75% | 10/15/2020 | $20,000 | 20,000 | 19,600
+Continuum Managed Services LLC(3)(4) | IT Services | 10.32% (L + 8.75%; 1.00% Floor) | 06/08/2023 | 21,552 | 20,999 | 21,013
+Continuum Managed Services LLC(3)(4)(5)(6) | IT Services | (L + 8.75%; 1.00% Floor) | 06/08/2023 | 1,800 | (44 | (45
+Continuum Managed Services LLC(3)(4)(5)(6) | IT Services | (L + 8.75%; 1.00% Floor) | 06/08/2022 | 2,220 | (54 | (56
+Dade Paper & Bag, LLC(3)(4) | Distributors | 8.93% (L + 7.50%; 1.00% Floor) | 06/10/2024 | 11,045 | 10,836 | 10,851
+Datto, Inc.(3) | IT Services | 9.41% (L + 8.00%; 1.00% Floor) | 12/07/2022 | 35,750 | 35,044 | 35,035
+Datto, Inc.(3)(5)(6) | IT Services | (L + 8.00%; 1.00% Floor) | 12/07/2022 | 2,406 | (48 | (48
+Elemica, Inc.(4) | Software | 9.57% (L + 8.00%; 1.00% Floor) | 07/07/2021 | 41,863 | 41,059 | 41,130
+Elemica, Inc.(4)(5)(6) | Software | (L + 8.00%; 1.00% Floor) | 07/07/2021 | 6,000 | (111 | (105
+Heligear Acquisition Co.(2)(4) | Aerospace & Defense | 10.25% | 10/15/2019 | 17,500 | 17,365 | 17,719
+Infinity Sales Group(4) | Media | 12.20% (L + 10.50%; 1.00% Floor) | 11/21/2018 | 28,277 | 28,137 | 27,146
+Iracore International Holdings, Inc.^(4) | Energy Equipment & Services | 10.63% (L + 9.00%; 1.00% Floor) | 04/12/2021 | 3,389 | 3,389 | 3,389
+Kawa Solar Holdings Limited^(4)(7) | Construction & Engineering | 9.69% PIK (L + 8.00%) | 07/02/2018 | 9,720 | 9,624 | 8,918
+Kawa Solar Holdings Limited^(4)(7)(8) | Construction & Engineering | 07/02/2018 | 4,229 | 1,711 | —
+Legacy Buyer Corp.(4) | Health Care Providers & Services | 9.70% (L + 8.00%; 1.00% Floor) | 10/24/2019 | 24,495 | 24,276 | 24,127
+Legacy Buyer Corp.(4)(5)(6) | Health Care Providers & Services | (L + 8.00%; 1.00% Floor) | 10/24/2019 | 2,500 | (22 | (37
+Lithium Technologies, Inc.(3) | Internet Software & Services | 9.39% (L + 8.00%; 1.00% Floor) | 10/03/2022 | 21,100 | 20,642 | 20,625
+Lithium Technologies, Inc.(3)(5)(6) | Internet Software & Services | (L + 8.00%; 1.00% Floor) | 10/03/2022 | 1,544 | (33 | (35
+Madison-Kipp Corporation(4) | Machinery | 10.57% (L + 9.00%; 1.00% Floor) | 05/26/2020 | 33,447 | 33,075 | 33,280
+Netvoyage Corporation(3)(4) | Software | 11.07% (L + 9.50%; 1.00% Floor) | 03/24/2022 | 7,849 | 7,710 | 7,711
+Netvoyage Corporation(3)(4)(5)(6) | Software | (L + 9.50%; 1.00% Floor) | 03/24/2022 | 654 | (11 | (11
+SF Home Décor, LLC(3)(4) | Household Products | 11.20% (L + 9.50%; 1.00% Floor) | 07/13/2022 | 20,865 | 20,281 | 20,239
+The Merit Distribution Group, LLC(4) | Distributors | 12.95% (L + 11.25%; 0.50% Floor) | 04/08/2021 | 23,875 | 23,433 | 23,875
+US Med Acquisition, Inc.(4) | Health Care Equipment & Supplies | 10.69% (L + 9.00%; 1.00% Floor) | 08/13/2021 | 30,264 | 29,850 | 28,448
+Vexos, Inc.(4) | Electronic Equipment, Instruments & Components | 10.84% (L + 9.50%; 1.00% Floor) | 10/09/2019 | 37,485 | 37,153 | 36,173
+Xactly Corporation(3)(4) | Internet Software & Services | 8.82% (L + 7.25%; 1.00% Floor) | 07/29/2022 | 19,800 | 19,430 | 19,404
+Xactly Corporation(3)(4)(5)(6) | Internet Software & Services | (L + 7.25%; 1.00% Floor) | 07/29/2022 | 1,697 | (31 | (34
+Yasso, Inc.(3)(4) | Food Products | 9.44% (L + 7.75%; 1.00% Floor) | 03/23/2022 | 9,032 | 8,874 | 8,761
+Total 1st Lien/Senior Secured Debt | 412,534 | 407,073
+1st Lien/Last-Out Unitranche (9) – 37.75%
+Associations, Inc.(4) | Real Estate Management & Development | 8.69% (L + 7.00%; 1.00% Floor) | 12/23/2019 | 57,541 | 57,019 | 57,253
+Avenue Stores, LLC(4) | Specialty Retail | 11.50% (P + 7.00%) | 09/19/2019 | 30,000 | 29,696 | 29,550
+Bolttech Mannings, Inc.^^(4) | Commercial Services & Supplies | 9.66% PIK (L + 8.00%; 1.00% Floor) | 12/22/2022 | 8,087 | 8,087 | 8,087
+Bolttech Mannings, Inc.^^ | Commercial Services & Supplies | 9.66% PIK (L + 8.00%; 1.00% Floor) | 12/22/2022 | 5,891 | 5,891 | 5,891
+Bolttech Mannings, Inc.^^(5) | Commercial Services & Supplies | (L + 8.00%; 1.00% Floor) | 12/21/2018 | 1,500 | — | —
+Intelligent Document Solutions, Inc.(3)(4) | Diversified Financial Services | 9.95% (L + 8.25%; 1.00% Floor) | 08/31/2022 | 11,900 | 11,618 | 11,722
+Mervin Manufacturing, Inc.(4) | Leisure Equipment & Products | 8.86% (L + 7.50%; 1.00% Floor) | 10/10/2019 | 11,165 | 11,066 | 10,327
+myON, LLC(3)(4) | Internet Software & Services | 10.07% (L + 8.50%; 1.00% Floor) | 02/17/2022 | 7,100 | 6,977 | 6,976
+NTS Communications, Inc.^(4) | Diversified Telecommunication Services | 10.70% PIK (L + 9.00%; 1.25% Floor) | 06/06/2019 | 58,400 | 55,818 | 51,538
+Pro-Pet, LLC(4) | Household Products | 8.88% (L + 7.25%; 0.75% Floor) | 11/21/2019 | 31,600 | 31,253 | 31,284
+The accompanying notes are part of these consolidated financial statements.
+98
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2017 (continued)
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | Interest(+) | Maturity | Par Amount | Cost | Fair Value
+Smarsh, Inc.(3) (4) | Software | 9.45% (L + 7.88%; 1.00% Floor) | 03/31/2021 | 17,711 | 17,437 | 17,445
+The Service Companies Inc.(4) | Professional Services | 11.95% (L + 10.25%; 1.00% Floor) | 03/26/2019 | 44,448 | 44,169 | 43,892
+Total 1st Lien/Last-Out Unitranche | 279,031 | 273,965
+2nd Lien/Senior Secured Debt – 61.25%
+American Dental Partners, Inc.(3)(4) | Health Care Providers & Services | 10.19% (L + 8.50%; 1.00% Floor) | 09/25/2023 | 8,500 | 8,306 | 8,309
+ASC Acquisition Holdings, LLC(4) | Distributors | 14.34% (L + 13.00%; 1.00% Floor) | 12/15/2022 | 30,000 | 29,275 | 29,700
+Country Fresh Holdings, LLC(3)(4) | Food Products | 10.11% (L + 8.75%; 1.00% Floor) | 10/02/2023 | 9,400 | 9,222 | 9,118
+DiscoverOrg, LLC(4) | Software | 10.07% (L + 8.50%; 1.00% Floor) | 02/23/2024 | 59,500 | 58,404 | 58,905
+DuBois Chemicals, Inc.(3)(4) | Chemicals | 9.49% (L + 8.00%; 1.00% Floor) | 03/15/2025 | 20,700 | 20,265 | 20,493
+ERC Finance, LLC(3)(4) | Health Care Providers & Services | 9.58% (L + 8.22%; 1.00% Floor) | 09/21/2025 | 19,800 | 19,365 | 19,354
+Global Tel*Link Corporation | Diversified Telecommunication Services | 9.94% (L + 8.25%; 1.25% Floor) | 11/23/2020 | 23,000 | 22,778 | 22,971
+ICP Industrial, Inc.(3) | Chemicals | 9.62% (L + 8.25%; 1.00% Floor) | 05/03/2024 | 16,600 | 16,193 | 16,185
+ICP Industrial, Inc.(3)(5)(6) | Chemicals | (L + 8.25%; 1.00% Floor) | 05/03/2024 | 3,800 | (93 | (95
+IHS Intermediate Inc.(4) | Health Care Providers & Services | 9.62% (L + 8.25%; 1.00% Floor) | 07/20/2022 | 10,000 | 9,853 | 9,550
+Institutional Shareholder Services Inc.(3) | Diversified Financial Services | 9.11% (L + 7.75%; 1.00% Floor) | 10/16/2025 | 5,100 | 5,075 | 5,113
+Market Track, LLC(3)(4) | Internet Catalog & Retail | 9.10% (L + 7.75%; 1.00% Floor) | 06/05/2025 | 22,200 | 21,567 | 21,534
+MedPlast Holdings, Inc.(4) | Health Care Equipment & Supplies | 10.23% (L + 8.75%; 1.00% Floor) | 06/06/2023 | 46,500 | 45,452 | 45,453
+MPI Products LLC(4) | Auto Components | 10.38% (L + 9.00%; 1.00% Floor) | 01/30/2020 | 20,000 | 19,860 | 19,900
+National Spine and Pain Centers, LLC(3)(4) | Health Care Providers & Services | 9.94% (L + 8.25%; 1.00% Floor) | 12/02/2024 | 19,100 | 18,558 | 18,575
+Oasis Outsourcing Holdings, Inc.(3)(4) | Diversified Financial Services | 8.82% (L + 7.25%; 1.00% Floor) | 07/01/2024 | 22,760 | 22,436 | 22,419
+Odyssey Logistics & Technology Corporation(3) | Road & Rail | 9.57% (L + 8.00%; 1.00% Floor) | 10/12/2025 | 13,500 | 13,168 | 13,433
+P2 Upstream Acquisition Co. | Software | 9.40% (L + 8.00%; 1.00% Floor) | 04/30/2021 | 5,000 | 4,973 | 4,550
+Pathway Partners Vet Management Company, LLC | Health Care Providers & Services | 9.57% (L + 8.00%; 1.00% Floor) | 10/10/2025 | 13,889 | 13,753 | 13,750
+Pathway Partners Vet Management Company, LLC(5)(6) | Health Care Providers & Services | (L + 8.00%; 1.00% Floor) | 10/10/2025 | 6,111 | (60 | (61
+PPC Industries Inc.(3) | Containers & Packaging | 9.33% (L + 8.00%; 1.00% Floor) | 05/08/2025 | 8,330 | 8,252 | 8,309
+SMB Shipping Logistics, LLC(3)(4) | Air Freight & Logistics | 10.20% (L + 8.75%; 1.00% Floor) | 02/03/2025 | 25,000 | 24,655 | 24,625
+SW Holdings, LLC(4) | Media | 10.44% (L + 8.75%; 1.00% Floor) | 12/30/2021 | 14,265 | 14,067 | 14,051
+Young Innovations, Inc.(3) | Health Care Equipment & Supplies | 9.44% (L + 7.75%; 1.00% Floor) | 11/07/2025 | 15,300 | 14,847 | 14,841
+Zep Inc.(3) | Chemicals | 9.63% (L + 8.25%; 1.00% Floor) | 08/11/2025 | 23,800 | 23,220 | 23,621
+Total 2nd Lien/Senior Secured Debt | 443,391 | 444,603
+Unsecured Debt – 0.54%
+CB-HDT Holdings, Inc.^(4) | Aerospace & Defense | 12.00% PIK | 12/15/2019 | 3,500 | 3,500 | 3,500
+Conergy Asia & ME Pte. LTD.^(7) | Construction & Engineering | 10.00% | 06/30/2018 | 400 | 400 | 400
+Total Unsecured Debt | 3,900 | 3,900
+Total Corporate Debt | 1,138,856 | 1,129,541
+The accompanying notes are part of
+these consolidated financial statements.
+99
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2017 (continued)
+(in thousands, except share and per share amounts)
+Portfolio Company | Industry | Coupon | Shares | Cost | Fair Value
+Preferred Stock (1) – 1.77%
+CB-HDT Holdings, Inc.^ (2) (4)(8) | Aerospace & Defense | 1,108,333 | 10,185 | 12,236
+Conergy Asia Holdings, Ltd.^ (2) (4)(7)(8) | Construction & Engineering | 600,000 | 600 | 600
+Kawa Solar Holdings Limited^(2) (4)(7)(10) | Construction & Engineering | 8.00% PIK | 53,968 | 778 | —
+NTS Communications, Inc.^ (2) (4)(8) | Diversified Telecommunication Services | 263 | 187 | —
+Total Preferred Stock | 11,750 | 12,836
+Common Stock (1) – 3.28%
+Bolttech Mannings, Inc.^^ (2) (4)(8) | Commercial Services & Supplies | 8,000 | 6,591 | 6,591
+CB-HDT Holdings, Inc.^ (2) (4)(8) | Aerospace & Defense | 453,383 | 2,393 | 3,609
+Conergy Asia Holdings, Ltd.^ (2) (4)(7)(8) | Construction & Engineering | 2,000 | 4,700 | 3,832
+Continuum Managed Services LLC – Class A(2) (3)(4)(8) | IT Services | 733 | 733 | 733
+Continuum Managed Services LLC – Class B(2) (3)(4)(8) | IT Services | 496,698 | 7 | 7
+Iracore International Holdings, Inc.^ (2) (4) (8) | Energy Equipment & Services | 28,898 | 7,003 | 6,213
+Kawa Solar Holdings Limited^ (2) (4) (7) (8) | Construction & Engineering | 1,399,556 | — | —
+myON, LLC(2) (3) (4) (8) | Internet Software & Services | 16,087 | 600 | 600
+National Spine and Pain Centers, LLC(2) (3) (4) (8) | Health Care Providers & Services | 600 | 600 | 510
+NTS Communications, Inc.^ (2) (4) (8) | Diversified Telecommunication Services | 595,215 | 3 | —
+Prairie Provident Resources, Inc.^^^ (7) (8) | Oil, Gas & Consumable Fuels | 3,579,988 | 9,237 | 1,233
+Yasso, Inc. (2) (3) (4) (8) | Food Products | 850 | 850 | 511
+Total Common Stock | 32,717 | 23,839
+Portfolio Company | LLCInterest | Cost | FairValue
+Investment Funds & Vehicles (1) – 12.69%
+Senior Credit Fund, LLC^^ (7) | 94,342 | 94,342 | 92,097
+Total Investment Funds & Vehicles | 94,342 | 92,097
+Yield | Shares | Cost | FairValue
+Investments in Affiliated Money Market Fund (1) – 1.59% #
+Goldman Sachs Financial Square Government Fund – Institutional Shares^^^ | 1.21%(11) | 11,539,321 | 11,539 | 11,539
+Total Investments in Affiliated Money Market Fund | 11,539 | 11,539
+TOTAL INVESTMENTS – 174.95% | 1,289,204 | 1,269,852
+LIABILITIES IN EXCESS OF OTHER ASSETS – (74.95%) | (544,022
+NET ASSETS – 100.00% | 725,830
+(+) | The Consolidated Schedule of Investments discloses the actual interest rate for partially or fully funded debt in effect as of the reporting date. Variable rate loans bear interest at a rate that may be determined by reference to either L or alternate base rate (commonly based on P), at the borrower’s option, which reset periodically based on the terms of the credit agreement. L loans are typically indexed to 12 month, 6 month, 3 month, 2 month, 1 month or 1 week L rates. As of December 31, 2017, rates for the 12 month, 6 month, 3 month, 2 month, 1 month and 1 week L were 2.11%, 1.84%, 1.69%, 1.62%, 1.56% and 1.48%, respectively. As of December 31, 2017, P was 4.50%. For investments with multiple reference rates or alternate base rates, the interest rate shown is the weighted average interest rate in effect at December 31, 2017.
+# | Percentages are based on net assets.
+^ | As defined in the Investment Company Act of 1940, the portfolio company is deemed to be an “affiliated person” of the Company because the Company owns, either directly or indirectly, 5% or more of the portfolio company’s outstanding voting securities. See Note 3 “Significant Agreements and Related Party Transactions”.
+^^ | As defined in the Investment Company Act of 1940, the portfolio company is deemed to be a “controlled affiliated person” of the Company because the Company owns, either directly or indirectly, 25% or more of the portfolio company’s outstanding voting securities or has the power to exercise control over management or policies of such portfolio company. See Note 3 “Significant Agreements and Related Party Transactions”.
+^^^ | The portfolio company is deemed to be an “affiliated person” of the Company because it falls under the definition of “affiliated person” in the Investment Company Act of 1940 with respect to the Company.
+(1) | Assets are pledged as collateral for the Revolving Credit Facility. See Note 6 “Debt”.
+(2) | Securities exempt from registration under the Securities Act, and may be deemed to be “restricted securities” under the Securities Act. As of December 31, 2017, the aggregate fair value of these securities is $72,761 or 10.02% of the Company’s net assets. The acquisition dates of the restricted securities are as follows:
+The accompanying notes are part of these
+consolidated financial statements.
+100
+Goldman Sachs BDC, Inc.
+Consolidated Schedule of Investments as of December 31, 2017 (continued)
+(in thousands, except share and per share amounts)
+Investment | Acquisition Date
+Artesyn Embedded Technologies, Inc. | 9/26/2013
+Bolttech Mannings, Inc. | 12/22/2017
+CB-HDT Holdings – Common | 7/1/2016
+CB-HDT Holdings – Preferred | 7/1/2016
+Conergy Asia Holdings, Ltd. – Common | 7/31/2017
+Conergy Asia Holdings, Ltd. – Preferred | 8/23/2017
+Continuum Managed Services LLC – Class A | 6/8/2017
+Continuum Managed Services LLC – Class B | 6/8/2017
+Heligear Acquisition Co. | 9/30/2014
+Iracore International Holdings, Inc. | 4/13/2017
+Kawa Solar Holdings Limited – Common | 8/17/2016
+Kawa Solar Holdings Limited – Preferred | 10/25/2016
+myOn Holdings | 2/17/2017
+National Spine and Pain Centers, LLC | 6/2/2017
+NTS Communications – Common | 7/22/2016
+NTS Communications – Preferred | 7/22/2016
+Yasso, Inc. | 3/23/2017
+(3) | Represent co-investments made with the Company’s affiliates in accordance with the terms of the exemptive relief that the Company received from the U.S. Securities and Exchange Commission. See Note 3 “Significant Agreements and Related Party Transactions”.
+(4) | The fair value of the investment was determined using significant unobservable inputs. See Note 5 “Fa

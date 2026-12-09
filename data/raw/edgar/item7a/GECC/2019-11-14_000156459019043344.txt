@@ -1,0 +1,14 @@
+# GECC 10-Q period 2019-09-30 filed 2019-11-14 acc 0001564590-19-043344
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates. As of September 30, 2019, five debt investments in our portfolio bore interest at a fixed rate, and the remaining 24 debt investments were at variable rates, representing approximately $47.2 million and $121.1 million in debt at fair value, respectively. The variable rates are based upon the London Interbank Offered Rate (“LIBOR”).
+To illustrate the potential impact of a change in the underlying interest rate on our net investment income, we have assumed a 1%, 2%, and 3% increase and 1%, 2%, and 3% decrease in the underlying LIBOR, and no other change in our portfolio as of September 30, 2019. We have also assumed that there are no outstanding floating rate borrowings by the Company. See the following table for the effect the rate changes would have on net investment income.
+LIBOR Increase (Decrease) | Increase (decrease) of Net Investment Income
+3.00% | 4,091
+2.00% | 2,728
+1.00% | 1,364
+(1.00)% | (1,364
+(2.00)% | (1,644
+(3.00)% | (1,650
+Although we believe that this analysis is indicative of our existing interest rate sensitivity at September 30, 2019, it does not adjust for changes in the credit quality, size and composition of our portfolio, and other business developments, including borrowing under a credit facility, that could affect the net increase in net assets resulting from operations. Accordingly, no assurances can be given that actual results would not differ materially from the results under this hypothetical analysis.
+12
+

@@ -1,0 +1,19 @@
+# OBDC 10-Q period 2017-09-30 filed 2017-11-08 acc 0001564590-17-022364
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including valuation risk and interest rate risk.
+Valuation Risk
+We have invested, and plan to continue to invest, primarily in illiquid debt and equity securities of private companies. Most of our investments will not have a readily available market price, and we value these investments at fair value as determined in good faith by our Board, based on, among other things, the input of the Adviser, our Audit Committee and independent third-party valuation firm(s) engaged at the direction of the Board, and in accordance with our valuation policy. There is no single standard for determining fair value. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we may realize amounts that are different from the amounts presented and such differences could be material.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. We intend to fund portions of our investments with borrowings, and at such time, our net investment income will be affected by the difference between the rate at which we invest and the rate at which we borrow. Accordingly, we cannot assure you that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of September 30, 2017, 97.4% of the debt investments based on fair value in our portfolio were at floating rates.
+Based on our Consolidated Statements of Assets and Liabilities as of September 30, 2017, the following table shows the annualized impact on net income of hypothetical base rate changes in interest rates on our debt investments (considering interest rate floors for floating rate instruments) assuming each floating rate investment is subject to 3-month LIBOR and there are no changes in our investment and borrowing structure.
+($ in millions) | Interest Income | Interest Expense | Net Income
+Up 300 basis points | 63,562 | 25,875 | 37,687
+Up 200 basis points | 42,375 | 17,250 | 25,125
+Up 100 basis points | 21,187 | 8,625 | 12,562
+Down 25 basis points | (5,297 | (2,156 | (3,141
+Currency Risk
+From time to time, we may make investments that are denominated in a foreign currency. These investments are translated into U.S. dollars at each balance sheet date, exposing us to movements in foreign exchange rates. We may employ hedging techniques to
+60
+minimize these risks, but we cannot assure you that such strategies will be effective or without risk to us. We may seek to utilize instruments such as, but not limited to, forward contracts to seek to hedge against fluctuations in the relative values of our portfolio positions from changes in currency exchange rates. We also have the ability to borrow in certain foreign currencies under our credit facilities. Instead of entering into a foreign currency exchanges forward contract in connection with loans or other investments we have made that are denominated in a foreign currency, we may borrow in that currency to establish a natural hedge against our loan or investment. To the extent the loan or investment is based on a floating rate other than a rate under which we can borrow under our credit facilities, we may seek to utilize interest rate derivatives to hedge our exposure to changes in the associated rate.
+

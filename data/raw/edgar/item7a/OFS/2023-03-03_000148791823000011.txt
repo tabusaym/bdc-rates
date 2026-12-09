@@ -1,0 +1,26 @@
+# OFS 10-K period 2022-12-31 filed 2023-03-03 acc 0001487918-23-000011
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio. The economic effects of the ongoing war between Russia and Ukraine, rising interest rates and the risk of recession has introduced significant volatility in the financial markets, and the effects of this volatility has impacted and could continue to impact our market risks. For additional information concerning risks and their potential impact on our business and our operating results, see “Part I - 1A. Risk Factors”.
+Investment Valuation Risk
+Because there is not a readily available market value for most of the investments in our portfolio, we value a significant portion of our portfolio investments at fair value as determined in good faith by OFS Advisor, as valuation designee, based, in part, on independent third-party valuation firms that have been engaged at the direction of OFS Advisor to assist in the valuation of each portfolio investment without a readily available market quotation. Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may fluctuate from period to period. Additionally, the fair value of our investments may differ significantly from the values that would have been used had a ready market existed for such investments and may differ materially from the values that we may ultimately realize. Further, some investments may be subject to legal and other restrictions on resale or otherwise are less liquid than publicly traded securities. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we could realize significantly less than its current fair value. See “Part II - Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies and Significant Estimates” as well as Notes 2 and 5 to our consolidated financial statements for the year ended December 31, 2022 for more information relating to our investment valuation.
+Interest Rate Risk
+Changes in interest rates, including any further interest rate increases approved by the U.S. Federal Reserve, and rising inflation rates may affect both our cost of funding and the valuation of our investment portfolio. As of December 31, 2022, 94% of our debt investments, at fair value, bore interest at floating interest rates. Historically, the interest rates on our debt investments bearing floating interest rates have been based on a floating LIBOR, but will continue to transition away from LIBOR to SOFR, and typically contain interest rate re-set provisions that adjust applicable interest rates to current rates on a periodic basis.
+As of December 31, 2022, our outstanding SBA debentures and Unsecured Notes bore interest at a fixed rate. Our PWB Credit Facility and BNP Facility had floating interest rate provisions based on the Prime Rate and SOFR, respectively.
+Interest rate sensitivity refers to the change in interest income and interest expense that may result from changes in the level of interest rates. Assuming that the consolidated balance sheet as of December 31, 2022, were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical base rate changes in interest rates (in thousands):
+Basis point increase | Interest income | Interest expense | Net change
+25 | 2,141 | (159) | 1,982
+50 | 3,043 | (421) | 2,622
+75 | 3,945 | (683) | 3,262
+100 | 4,848 | (944) | 3,904
+125 | 5,750 | (1,206) | 4,544
+Basis point decrease | Interest income | Interest expense | Net change
+25 | (760) | 364 | (396)
+50 | (1,441) | 626 | (815)
+75 | (2,113) | 888 | (1,225)
+100 | (2,973) | 1,150 | (1,823)
+125 | (3,834) | 1,411 | (2,423)
+Although we believe that the foregoing analysis is indicative of our sensitivity to interest rate changes as of December 31, 2022, it does not adjust for potential changes in the credit market, credit quality, size and composition of the assets in our portfolio, and other business developments, including borrowings under our credit facilities, that could affect net increase in net assets resulting from operations, or net income. Accordingly, no assurances can be given that actual results would not differ materially from the statement above.
+96
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates affect both our cost of funding and the valuation of our investment portfolio. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks and limits by means of reliable administrative and information systems and other policies and programs. Our investment portfolio and investment income may be affected by changes in various interest rates, including the transition away from LIBOR to any one the various alternative reference rates.
+97
+

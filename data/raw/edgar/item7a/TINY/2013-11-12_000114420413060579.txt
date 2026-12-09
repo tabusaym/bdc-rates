@@ -1,0 +1,23 @@
+# TINY 10-Q period 2013-09-30 filed 2013-11-12 acc 0001144204-13-060579
+Quantitative and Qualitative
+Disclosures About Market Risk.
+Our business activities
+contain elements of risk. We consider the principal types of market risk to be interest rate risk and foreign currency risk. Although
+we are risk-seeking rather than risk-averse in our investments, we consider the management of risk to be essential to our business.
+Interest Rate Risk
+Interest rate sensitivity
+refers to the change in earnings that may result from changes in the level of interest rates. Our borrowings under our Loan Facility
+bear interest at a fixed rate of 10 percent per annum, and, therefore, changes in interest rate benchmarks, such as LIBOR, will
+not affect our earnings on such investments if we decide to fund them through draws from our Loan Facility.
+96
+In addition, market
+interest rates for high-yield corporate debt are an input in determining value of our investments in debt securities of privately
+held and publicly traded companies. Significant changes in these market rates could affect the value of our debt securities as
+of the date of measurement of value. Our investment income could be adversely affected should such debt securities include floating
+interest rates. We do not currently have any investments in debt securities with floating interest rates.
+Foreign Currency Risk
+Most of our investments
+are denominated in U.S. dollars. We currently have one investment denominated in Canadian dollars. We are exposed to foreign currency
+risk related to potential changes in foreign currency exchange rates. The potential loss in fair value on this investment resulting
+from a 10 percent adverse change in quoted foreign currency exchange rates is $500,724 at September 30, 2013.
+

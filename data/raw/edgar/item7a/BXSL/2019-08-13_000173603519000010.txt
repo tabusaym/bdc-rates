@@ -1,0 +1,20 @@
+# BXSL 10-Q period 2019-06-30 filed 2019-08-13 acc 0001736035-19-000010
+Quantitative and Qualitative Disclosures About Market Risk.
+43
+Table of Contents
+We are subject to financial market risks, including valuation risk and interest rate risk.
+Valuation Risk
+We have invested, and plan to continue to invest, primarily in illiquid debt and equity securities of private companies. Most of our investments will not have a readily available market price, and we value these investments at fair value as determined in good faith by our Board, based on, among other things, the input of the Adviser, our Audit Committee and independent third-party valuation firms engaged at the direction of the Board, and in accordance with our valuation policy. There is no single standard for determining fair value. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we may realize amounts that are different from the amounts presented and such differences could be material.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. We intend to fund portions of our investments with borrowings, and at such time, our net investment income will be affected by the difference between the rate at which we invest and the rate at which we borrow. Accordingly, we cannot assure shareholders that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of June 30, 2019, 100% of our debt investments at fair value were at floating rates. Based on our Consolidated Statements of Assets and Liabilities as of June 30, 2019, the following table shows the annualized impact on net income of hypothetical base rate changes in interest rates (considering interest rate floors and ceilings for floating rate instruments assuming no changes in our investment and borrowing structure) (dollar amounts in thousands):
+InterestIncome | InterestExpense | NetIncome
+Up 300 basis points | 46,151 | (19,537 | 26,614
+Up 200 basis points | 30,767 | (13,025 | 17,742
+Up 100 basis points | 15,384 | (6,512 | 8,872
+Down 100 basis points | (15,384 | 6,512 | (8,872
+Down 200 basis points | (20,306 | 13,025 | (7,281
+Down 300 basis points | (20,306 | 14,979 | (5,327
+44
+Table of Contents
+

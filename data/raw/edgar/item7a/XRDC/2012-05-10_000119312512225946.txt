@@ -1,0 +1,20 @@
+# XRDC 10-Q period 2012-03-31 filed 2012-05-10 acc 0001193125-12-225946
+Quantitative and Qualitative Disclosures about Market Risk.
+Our business activities contain elements of risk. We consider the primary type of market risk attributable to us to be
+valuation risk.
+Valuation Risk. Value, as defined in Section 2(a)(41) of the 1940 Act, is
+(i) the market price for those securities for which market quotations are readily available and (ii) fair value as determined in good faith by, or under the direction of, the Board of Directors for all other assets. (See Note 2,
+Valuation of Investments, included in “Item 8. Financial Statements and Supplementary Data.”)
+Because there is initially no public market for the equity securities of the private companies in which we invest, the
+valuation of these investments is estimated in good faith by our Board of Directors, in accordance with our valuation procedures. In the absence of a readily ascertainable market value, the estimated value of our portfolio of equity securities
+may differ significantly from the value that would be placed on the portfolio if a ready market for the equity securities existed. Changes in valuation of these equity securities are recorded in our Statement of Operations as “Net change
+in unrealized appreciation (depreciation) on investments.” Changes in valuation of any of our investments in privately held companies from one period to another may be volatile.
+Interest Rate Risk. As of March 31, 2012, we had cash and cash equivalents of $26,864,762. We
+primarily invest our cash on hand in money market funds that invest primarily in U.S. Treasury securities, U.S. Government agency securities, and repurchase agreements fully-collateralized by such securities. Cash needed to fund our near-term
+operating expenses is held in a bank depository account. Based on the investment of cash on hand in these money market funds, pending subsequent investment in portfolio companies in accordance with our investment objective, we have market risk
+exposure relating to fluctuations in interest rates. During March 2012, our money market funds earned an effective annualized dividend of approximately 0.02%. Assuming no other changes to our holdings of money market funds as of March 31, 2012,
+a one percentage point change in the underlying dividend rate payable on our money market funds as of March 31, 2012 would not have a material effect on the amount of dividend income earned from our money market funds for the
+following 90-day period.
+We have not engaged in any hedging activities since our inception and we do not
+expect to engage in any hedging activities with respect to the market risks to which we are exposed. We also do not intend to lend the securities of our publicly traded portfolio companies to generate fee income.
+

@@ -1,0 +1,14 @@
+# NMFC 10-Q period 2019-09-30 filed 2019-11-06 acc 0001496099-19-000014
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to certain financial market risks, such as interest rate fluctuations. During the nine months ended September 30, 2019, certain of the loans held in our portfolio had floating interest rates. As of September 30, 2019, approximately 93.15% of investments at fair value (excluding investments on non-accrual, unfunded debt investments and non-interest bearing equity investments) represent floating-rate investments with a LIBOR floor (includes investments bearing prime interest rate contracts) and approximately 6.85% of investments at fair value represent fixed-rate investments. Additionally, our senior secured revolving credit facilities are also subject to floating interest rates and are currently paid based on floating LIBOR rates.
+The following table estimates the potential changes in net cash flow generated from interest income and expenses, should interest rates increase by 100, 200 or 300 basis points, or decrease by 25 basis points. Interest income is calculated as revenue from interest generated from our portfolio of investments held on September 30, 2019. Interest expense is calculated based on the terms of our outstanding revolving credit facilities, convertible notes and unsecured notes. For our floating rate credit facilities, we use the outstanding balance as of September 30, 2019. Interest expense on our floating rate credit facilities is calculated using the interest rate as of September 30, 2019, adjusted for the hypothetical changes in rates, as shown below. The base interest rate case assumes the rates on our portfolio investments remain unchanged from the actual effective interest rates as of September 30, 2019. These hypothetical calculations are based on a model of the investments in our portfolio, held as of September 30, 2019, and are only adjusted for assumed changes in the underlying base interest rates.
+Actual results could differ significantly from those estimated in the table.
+Change in Interest Rates | EstimatedPercentageChange in InterestIncome Net ofInterest Expense (unaudited)
+-25 Basis Points | (2.13 | )%
+Base Interest Rate | —
++100 Basis Points | 8.52
++200 Basis Points | 17.03
++300 Basis Points | 25.55
+115
+Table of Contents
+

@@ -1,0 +1,29 @@
+# ARCC 10-Q period 2013-03-31 filed 2013-05-07 acc 0001104659-13-037917
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+78
+Table of Contents
+As of March 31, 2013, approximately 14% of the investments at fair value in our portfolio bore interest at fixed rates, approximately 75% bore interest at variable rates, 10% were non-interest earning and 1% were on non-accrual status. Additionally, for the variable rate investments, 70% of these investments contained interest rate floors (representing 53% of total investments at fair value). The Facilities all bear interest at variable rates with no interest rate floors, while the Unsecured Notes and the Convertible Unsecured Notes bear interest at fixed rates.
+We regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+While hedging activities may mitigate our exposure to adverse fluctuations in interest rates, certain hedging transactions that we may enter into in the future, such as interest rate swap agreements, may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio investments. In addition, there can be no assurance that we will be able to effectively hedge our interest rate risk.
+Based on our March 31, 2013 balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+(in millions) | Interest | Interest | Net
+Basis Point Change | Income | Expense | Income
+Up 300 basis points | 72.0 | 8.4 | 63.6
+Up 200 basis points | 28.8 | 5.6 | 23.2
+Up 100 basis points | (12.4 | 2.8 | (15.2
+Down 100 basis points | 4.8 | (0.6 | 5.4
+Down 200 basis points | 4.7 | (0.6 | 5.3
+Down 300 basis points | 4.7 | (0.6 | 5.3
+Based on our December 31, 2012 balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+(in millions) | Interest | Interest | Net
+Basis Point Change | Income | Expense | Income
+Up 300 basis points | 62.8 | 9.0 | 53.8
+Up 200 basis points | 22.1 | 6.0 | 16.1
+Up 100 basis points | (14.8 | 3.0 | (17.8
+Down 100 basis points | 5.8 | (0.6 | 6.4
+Down 200 basis points | 5.8 | (0.6 | 6.4
+Down 300 basis points | 5.6 | (0.6 | 6.2
+

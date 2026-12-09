@@ -1,0 +1,6 @@
+# MSDL 10-K period 2019-12-31 filed 2020-03-20 acc 0001782524-20-000003
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, most significantly changes in interest rates. Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Because we expect to fund a portion of our investments with borrowings, our net investment income is expected to be affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, we can offer no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. As of December 31, 2019, our exposure to changes in interest rates was not material.
+In addition, any investments we make that are denominated in a foreign currency will be subject to risks associated with changes in currency exchange rates. These risks include the possibility of significant fluctuations in the foreign currency markets, the imposition or modification of foreign exchange controls and potential illiquidity in the secondary market. These risks will vary depending upon the currency or currencies involved.
+73
+

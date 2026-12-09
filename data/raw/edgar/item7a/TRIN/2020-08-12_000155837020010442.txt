@@ -1,0 +1,26 @@
+# TRIN 10-Q period 2020-06-30 filed 2020-08-12 acc 0001558370-20-010442
+Quantitative and Qualitative Disclosures About Market Risk
+Uncertainty with respect to the economic effects of the COVID-19 pandemic has introduced significant volatility in the financial markets, and the effect of the volatility could materially impact our market risks, including those listed below. We are subject to financial market risks, including valuation risk and interest rate risk.
+Valuation Risk
+Our investments may not have a readily available market price, and we value these investments at fair value as determined in good faith by the Board of Directors in accordance with our valuation policy. There is no single standard for determining fair value in good faith. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may fluctuate from period to period, including as a result of the impact of the COVID-19 pandemic on the economy and financial and capital markets. Because of the inherent uncertainty of valuation, these estimated values may differ significantly from the values that would have been used had a ready market for the investments existed, and it is possible that the difference could be material.
+Interest Rate Risk
+Interest rate sensitivity and risk refer to the change in earnings that may result from changes in the level of interest rates. To the extent that we borrow money to make investments, including under the Credit Agreement or any future financing arrangement, our net investment income will be affected by the difference between the rate at which we borrow funds and the rate at which we invest these funds. In periods of rising interest rates, our cost of borrowing funds would increase, which may reduce our net investment income. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of June 30, 2020, approximately 8.3% of our debt investments at fair value represented floating-rate investments and approximately 91.7% of our debt investments at fair value represented fixed-rate investments. In addition, borrowings under the Credit Agreement are subject to floating interest rates based on LIBOR, generally bearing interest at a rate of the three-month LIBOR plus 3.25%.
+Based on our Consolidated Statements of Operations as of June 30, 2020, the following table shows the annualized impact on net income of hypothetical base rate changes in interest rates on our debt investments (considering interest
+63
+Table of Contents
+rate floors for floating rate instruments) and the Credit Agreement, assuming each floating rate investment is subject to three-month LIBOR and there are no changes in our investment and borrowing structure (in thousands):
+| | | | | | | | |
+| Interest | Interest | Net
+| | Income | | Expense | | Income/(Loss)
+Up 300 basis points | | 406 | | 3,150 | | (2,744)
+Up 200 basis points | | 248 | | 2,100 | | (1,852)
+Up 100 basis points | | 10 | | 1,050 | | (1,040)
+Down 100 basis points | | — | | (298) | | 298
+Down 200 basis points | | — | | (298) | | 298
+Down 300 basis points | | — | | (298) | | 298
+Currency Risk
+In addition, any investments we make that are denominated in a foreign currency will be subject to risks associated with changes in currency exchange rates. These risks include the possibility of significant fluctuations in the foreign currency markets, the imposition or modification of foreign exchange controls and potential illiquidity in the secondary market. These risks will vary depending upon the currency or currencies involved. As of June 30, 2020, we had one portfolio company located outside of the U.S. Payments from such portfolio company are received in U.S. dollars. No other investments at June 30, 2020 were subject to currency risk.
+Hedging
+We do not currently engage in any hedging activities. However, we may, in the future, hedge against interest rate and currency exchange rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in benefits of lower interest rates with respect to our portfolio of investments with fixed interest rates. We may also borrow funds in local currency as a way to hedge our non-U.S. denominated investments.
+

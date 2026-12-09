@@ -1,0 +1,12 @@
+# CGBD 10-Q period 2013-03-31 filed 2013-05-28 acc 0001193125-13-237576
+Quantitative and Qualitative Disclosures About Market Risk.
+As of March 31, 2013 and December 31, 2012, we had not completed the Initial Closing or commenced investment
+activities. When investing commences, we will be subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio.
+Our investments may not have a readily available market price, and we will value these investments at fair value as determined in good faith by our Board of Directors in accordance with our valuation
+policy. There is no single standard for determining fair value in good faith. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances of each portfolio investment while employing a consistently
+applied valuation process for the types of investments we make. Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of the Company’s investments may
+fluctuate from period to period. Because of the inherent uncertainty of valuation, these estimated values may differ significantly from the values that would have been used had a ready market for the investments existed, and it is reasonably
+possible that the difference could be material.
+Interest rate sensitivity refers to the change in earnings that may result
+from changes in the level of interest rates. There can be no assurance that a significant change in market interest rates will not have a material adverse effect on our income in the future.
+

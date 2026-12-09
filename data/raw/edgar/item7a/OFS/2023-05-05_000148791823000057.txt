@@ -1,0 +1,25 @@
+# OFS 10-Q period 2023-03-31 filed 2023-05-05 acc 0001487918-23-000057
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio. The economic effects of the ongoing war between Russia and Ukraine, rising interest and elevated inflation rates, ongoing supply chain and labor market disruptions, instability in the U.S. and international banking systems, and the risk of recession and of a failure to increase the U.S. debt ceiling has introduced significant volatility in the financial markets, and the effects of this volatility has impacted and could continue to impact our market risks. For additional information concerning risks and their potential impact on our business and our operating results, see “Part I — Item 1A. Risk Factors” in our Annual Report on Form 10-K for the fiscal year ended December 31, 2022, filed on March 3, 2023.
+Investment Valuation Risk
+Because there is not a readily available market value for most of the investments in our portfolio, we value a significant portion of our portfolio investments at fair value as determined in good faith by OFS Advisor, as valuation designee, based, in part, on independent third-party valuation firms that have been engaged at the direction of OFS Advisor to assist in the valuation of each portfolio investment without a readily available market quotation. Due to the inherent uncertainty of determining the fair value of investments that do not have a readily available market value, the fair value of our investments may fluctuate from period to period. Additionally, the fair value of our investments may differ significantly from the values that would have been used had a ready market existed for such investments and may differ materially from the values that we may ultimately realize. Further, some investments may be subject to legal and other restrictions on resale or otherwise are less liquid than publicly traded securities. If we were required to liquidate a portfolio investment in a forced or liquidation sale, we could realize significantly less than its current fair value. See “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies and Significant Estimates” as well as Notes 2 and 5 to our consolidated financial statements for the three months ended March 31, 2023 for more information relating to our investment valuation.
+Interest Rate Risk
+Changes in interest rates, including any further interest rate increases approved by the U.S. Federal Reserve, and elevated inflation rates may affect both our cost of funding and the valuation of our investment portfolio. As of March 31, 2023, 94% of our debt investments, at fair value, bore interest at floating interest rates. Historically, the interest rates on our debt investments bearing floating interest rates have been based on a floating LIBOR, but will continue to transition away from LIBOR to SOFR, and typically contain interest rate re-set provisions that adjust applicable interest rates to current rates on a periodic basis. At March 31, 2023, we held variable-rate loans with an aggregate principal amount of $311.4 million that bore interest at a variable rate indexed to LIBOR or SOFR, and reset monthly, quarterly, or semi-annually.
+Our outstanding SBA debentures and Unsecured Notes bear interest at fixed rates. As of March 31, 2023, our PWB Credit Facility and BNP Facility have floating interest rate provisions based on the Prime Rate and SOFR, respectively.
+Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates as of March 31, 2023. As of March 31, 2023, 1-month and 3-month SOFR were 4.80% and 4.91%, respectively, and certain loan contracts in our investment portfolio have not reset to the current market rate. Assuming that the interim and unaudited consolidated balance sheet as of March 31, 2023 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical changes in interest rate indices (in thousands).
+Basis point increase | Interest income | Interest expense | Net change
+25 | 932 | (159) | 773
+50 | 1,782 | (424) | 1,358
+75 | 2,632 | (689) | 1,943
+100 | 3,482 | (954) | 2,528
+125 | 4,331 | (1,219) | 3,112
+Basis point decrease | Interest income | Interest expense | Net change
+25 | (767) | 371 | (396)
+50 | (1,617) | 636 | (981)
+75 | (2,467) | 901 | (1,566)
+100 | (3,316) | 1,166 | (2,150)
+125 | (4,166) | 1,431 | (2,735)
+69
+Credit Risk
+We generally endeavor to minimize our risk of exposure by limiting to reputable financial institutions the counterparties with which we enter into financial transactions. As of March 31, 2023 and December 31, 2022, we held our cash balances with third-party financial institutions and such balances are in excess of Federal Deposit Insurance Corporation insured limit. We seek to mitigate this exposure by monitoring the credit standing of these financial institutions.
+

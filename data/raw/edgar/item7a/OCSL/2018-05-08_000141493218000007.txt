@@ -1,0 +1,33 @@
+# OCSL 10-Q period 2018-03-31 filed 2018-05-08 acc 0001414932-18-000007
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments, cash and cash equivalents and idle funds investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks and limits by means of reliable administrative and information systems and other policies and programs. Our investment income will be affected by changes in various interest rates, including LIBOR and prime rates, to the extent our debt investments include floating interest rates. In addition, our investments are carried at fair value as determined in good faith by our Board of Directors in accordance with the 1940 Act. Our valuation methodology utilizes discount rates in part in valuing our investments, and changes in those discount rates may have an impact on the valuation of our investments.
+As of March 31, 2018, 84.6% of our debt investment portfolio (at fair value) and 82.3% of our debt investment portfolio (at cost) bore interest at floating rates. The composition of our floating rate debt investments by cash interest rate floor (excluding PIK) as of March 31, 2018 and September 30, 2017 was as follows:
+March 31, 2018 | September 30, 2017
+($ in thousands) | Fair Value | % of FloatingRate Portfolio | Fair Value | % of FloatingRate Portfolio
+Under 1% | 219,308 | 20.02 | 201,365 | 16.91
+1% to under 2% | 875,967 | 79.98 | 989,575 | 83.09
+2% to under 3% | — | — | — | —
+3% and over | — | — | — | —
+Total | 1,095,275 | 100.00 | 1,190,940 | 100.00
+Based on our Consolidated Statement of Assets and Liabilities as of March 31, 2018, the following table shows the approximate annualized increase (decrease) in components of net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes in our investment and capital structure:
+($ in thousands)
+Basis point increase(1) | Interestincome | Interestexpense | Net increase(decrease)
+300 | 32,100 | (5,400 | 26,700
+200 | 21,300 | (3,500 | 17,800
+100 | 10,500 | (1,600 | 8,900
+Basis point decrease (1) | Interest Income | Interest Expense | Net increase (decrease)
+100 | (8,200 | 1,600 | (6,600
+(1) | A decline in interest rates of 200 basis points or greater would not have a material incremental impact on our Consolidated Financial Statements as compared to a 100 basis point decrease.
+97
+We regularly measure exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. The following table shows a comparison of the interest rate base for our interest-bearing cash and outstanding investments, at principal, and our outstanding borrowings as of March 31, 2018 and September 30, 2017:
+March 31, 2018 | September 30, 2017
+($ in thousands) | Interest BearingCash andInvestments | Borrowings | Interest BearingCash andInvestments | Borrowings
+Money market rate | 8,155 | — | 59,913 | —
+Prime rate | 1,708 | — | 1,061 | —
+LIBOR
+30 day | 472,922 | 183,000 | 42,165 | 255,993
+90 day | 766,964 | 12,948 | 1,254,246 | 13,491
+Fixed rate | 271,866 | 390,075 | 290,427 | 411,250
+Total | 1,521,615 | 586,023 | 1,647,812 | 680,734
+98
+

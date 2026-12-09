@@ -1,0 +1,50 @@
+# PFX 10-Q period 2014-12-31 filed 2015-02-09 acc 0001144204-15-007099
+Quantitative and Qualitative Disclosures About Market
+Risk.
+We are subject to financial market risks, including changes
+in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments
+and cash and cash equivalents. Our investment income will be affected by changes in various interest rates, including LIBOR, to
+the extent our debt investments include floating interest rates. In the future, we expect other loans in our portfolio will have
+floating rates. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options
+and forward contracts subject to the requirements of the 1940 Act. For the year ended September 30, 2014, we did not engage in
+hedging activities.
+As of December 31, 2014, 74.5% of our income-bearing
+investment portfolio bore interest based on floating rates. The composition of our floating rate debt investments by cash interest
+rate floor as of December 31, 2014 was as follows (dollars in thousands):
+December 31, 2014
+Fair Value | % of Floating Rate Portfolio
+Under 1% | 147,193 | 16.6
+1% to under 2% | 647,217 | 73.1
+2% to under 3% | 77,797 | 8.8
+3% | 13,511 | 1.5
+Total | 885,718 | 100.0
+Basis point increase (1) | Interest Income | Interest Expense | Net Increase (Decrease)
+100 | 2,400 | 4,900 | (2,500
+200 | 10,000 | 9,800 | 200
+300 | 18,800 | 14,600 | 4,200
+400 | 27,700 | 19,500 | 8,200
+500 | 36,500 | 24,400 | 12,100
+15
+As of September 30, 2014, 74.0% of our
+income-bearing investment portfolio bore interest based on floating rates. The composition of our floating rate debt investments
+by cash interest rate floor as of September 30, 2014 was as follows (dollars in thousands):
+September 30, 2014
+Fair Value | % of Floating Rate Portfolio
+Under 1% | 133,281 | 15.2
+1% to under 2% | 656,014 | 74.8
+2% to under 3% | 75,917 | 8.6
+3% | 12,317 | 1.4
+Total | 877,529 | 100.0
+Based on our Consolidated Statement of
+Assets and Liabilities as of September 30, 2014, the following table (dollars in thousands) shows the approximate increase (decrease)
+in components of net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes
+in our investment and capital structure.
+Basis point increase (1) | Interest Income | Interest Expense | Net Increase (Decrease)
+100 | 2,300 | 4,200 | (1,900
+200 | 10,000 | 8,400 | 1,600
+300 | 18,500 | 12,500 | 6,000
+400 | 26,900 | 16,700 | 10,200
+500 | 35,200 | 20,900 | 14,300
+(1) A hypothetical decline in interest rates would not
+have a material impact on our financial statements.
+

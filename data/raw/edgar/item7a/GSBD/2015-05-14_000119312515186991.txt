@@ -1,0 +1,29 @@
+# GSBD 10-Q period 2015-03-31 filed 2015-05-14 acc 0001193125-15-186991
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial
+market risks, most significantly changes in interest rates. Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Because we expect to fund a portion of our investments with
+borrowings, our net investment income is expected to be affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will
+not have a material adverse effect on our net investment income.
+As of March 31, 2015, on a fair value basis, approximately 15.1% of
+our debt investments were in debt bearing a fixed interest rate (including income producing preferred stock investments) and approximately 84.9% of our debt investments were invested in debt bearing a floating interest rate with an interest rate
+floor.
+We regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an
+ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities.
+53
+Based on our March 31, 2015 balance sheet, the following table shows the annual impact on
+net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+As of March 31, 2015Basis Point Change | InterestIncome | InterestExpense | NetIncome
+($ in millions)
+Up 300 basis points | 14.17 | (6.27 | 7.90
+Up 200 basis points | 7.51 | (4.18 | 3.33
+Up 100 basis points | 1.03 | (2.09 | (1.06
+Down 100 basis points | 0.04 | 0.37 | 0.41
+Down 200 basis points | 0.04 | 0.37 | 0.41
+Down 300 basis points | 0.04 | 0.37 | 0.41
+We may, in the future, hedge against interest rate fluctuations by using standard hedging instruments such as
+futures, options and forward contracts subject to the requirements of the Investment Company Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in benefits of lower
+interest rates with respect to our portfolio of investments with fixed interest rates.
+Inflation
+Inflation has not had a significant effect on our results of operations in any of the reporting periods presented in our financial statements.
+However, our portfolio companies may, from time to time, experience the impact of inflation on their operating results.
+

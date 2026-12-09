@@ -1,0 +1,15 @@
+# TCPC 10-K period 2022-12-31 filed 2023-02-28 acc 0000950170-23-004871
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. At December 31, 2022, 93.6% of debt investments in our portfolio bore interest based on floating rates, such as LIBOR, EURIBOR, SOFR, the Federal Funds Rate or the Prime Rate. The interest rates on such investments generally reset by reference to the current market index after one to six months. At December 31, 2021, the percentage of floating rate debt investments in our portfolio that were subject to an interest rate floor was 94.9%. Floating rate investments subject to a floor generally reset by reference to the current market index after one to six months only if the index exceeds the floor.
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We assess our portfolio companies periodically to determine whether such companies will be able to continue making interest payments in the event that interest rates increase. There can be no assurances that the portfolio companies will be able to meet their contractual obligations at any or all levels of increases in interest rates.
+Based on our December 31, 2022 statement of assets and liabilities, the following table shows the annual impact on net investment income (excluding the related incentive compensation impact) of base rate changes in interest rates (considering interest rate floors for variable rate instruments and the fact that our assets and liabilities may not have the same base rate period as assumed in this table) assuming no changes in our investment and borrowing structure:
+Basis Point Change | Net InvestmentIncome | Net InvestmentIncome Per Share
+Up 300 basis points | 36,086,862 | 0.62
+Up 200 basis points | 24,057,907 | 0.42
+Up 100 basis points | 12,028,954 | 0.21
+Down 100 basis points | (12,005,766 | (0.21
+Down 200 basis points | (24,011,531 | (0.42
+Down 300 basis points | (35,726,536 | (0.62
+87
+TABLE OF CONTENTS
+

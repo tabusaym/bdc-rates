@@ -1,0 +1,44 @@
+# MRCC 10-Q period 2022-03-31 filed 2022-05-04 acc 0001104659-22-055396
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT
+MARKET RISK
+We are subject to financial market risks, including
+changes in interest rates and the valuations of our investment portfolio. Uncertainty with respect to the economic effects of the COVID-19
+outbreak and the Russian invasion of Ukraine have introduced significant volatility in the financial markets, and the effects of
+this volatility could materially impact our market risks. For additional information concerning the COVID-19 pandemic and the Russian
+invasion of Ukraine and their potential impact on our business and our operating results, see Part II – Other Information, Item
+1A. Risk Factors, “Risks Relating to Our Business and Structure – The COVID-19 pandemic has caused severe disruptions in the
+global economy, which has had, and may continue to have, a negative impact on our portfolio companies and our business and operations”
+and “The Russian invasion of Ukraine may have a material adverse impact on us and our portfolio companies.”
+The majority of the loans in our portfolio have
+floating interest rates, and we expect that our loans in the future may also have floating interest rates. These loans are usually based
+on a floating LIBOR and typically have interest rate re-set provisions that adjust applicable interest rates under such loans to current
+market rates on a monthly or quarterly basis. The majority of the loans in our current portfolio have interest rate floors which will
+effectively convert the loans to fixed rate loans in the event interest rates decrease. In addition, our revolving credit facility has
+a floating interest rate provision, whereas our SBA debentures and the 2026 Notes have fixed interest rates until maturity. We expect
+that other credit facilities into which we may enter in the future may also have floating interest rate provisions.
+Assuming that the consolidated statement of assets
+and liabilities as of March 31, 2022 was to remain constant and that we took no actions to alter our existing interest rate sensitivity,
+the following table shows the annualized impact of hypothetical base rate changes in interest rates (in thousands):
+Increase (decrease) in | Increase (decrease) in | Net increase (decrease) in net
+Change in Interest Rates | interest income | interest expense | investment income
+Down 25 basis points | (58) | — | (58
+Up 100 basis points | 1,706 | 1,793 | (87
+Up 200 basis points | 5,937 | 3,676 | 2,261
+Up 300 basis points | 10,193 | 5,559 | 4,634
+Although we believe that this analysis is indicative
+of our existing sensitivity to interest rate changes, it does not adjust for changes in the credit market, credit quality, the size and
+composition of the assets in our portfolio and other business developments, including borrowing under the credit facility or other borrowings
+that could affect net increase in net assets resulting from operations, or net income. Accordingly, we can offer no assurances that actual
+results would not differ materially from the analysis above.
+We may in the future hedge against interest rate
+fluctuations by using standard hedging instruments such as futures, options and forward contracts to the extent permitted under the 1940
+Act and applicable commodities laws. While hedging activities may insulate us against adverse changes in interest rates, they may also
+limit our ability to participate in the benefits of lower interest rates with respect to the investments in our portfolio with fixed interest
+rates or interest rate floors.
+We may also have exposure to foreign currencies
+(currently the Great Britain pound and Australian dollar) related to certain investments. Such investments are translated into U.S. dollars
+based on the spot rate at each balance sheet date, exposing us to movements in the exchange rate. In order to reduce our exposure to fluctuations
+in exchange rates, we may borrow in foreign currency under our revolving credit facility to finance such investments or we may enter into
+foreign currency forward contracts. As of March 31, 2022, we had foreign currency forward contracts in place for £0.1
+million and AUD 18.7 million associated with future principal and interest payments on certain investments.
+

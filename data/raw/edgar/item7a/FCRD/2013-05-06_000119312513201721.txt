@@ -1,0 +1,12 @@
+# FCRD 10-Q period 2013-03-31 filed 2013-05-06 acc 0001193125-13-201721
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. As of March 31, 2013, 50.0%, or eighteen, of the debt investments in our portfolio bore interest at fixed rates.
+Eighteen of the debt investments in our portfolio have interest rate floors, which have effectively converted the debt investments to fixed rate loans in the current interest rate environment. In the future, we expect other debt investments in our
+portfolio will have floating rates. Our borrowings as well as the amount we receive under the interest rate derivative agreement are based upon floating rates. Assuming that the Consolidated Statement of Assets and Liabilities as of March 31,
+2013 were to remain constant and no actions were taken to alter the existing interest rate sensitivity, a hypothetical one percent increase in LIBOR would decrease our net investment income by $0.9 million. A hypothetical decrease in LIBOR would not
+affect our net income, again, due to the aforementioned floors in place. Although we believe that this measure is indicative of our sensitivity to interest rate changes, it does not adjust for potential changes in credit quality, size and
+composition of the assets on the balance sheet and other business developments that could affect net increase in net assets resulting from operations, or net income. Accordingly, no assurances can be given that actual results would not differ
+materially from the potential outcome simulated by this estimate. We currently hedge against interest rate fluctuations by using an interest rate swap whereby we pay a fixed rate of 1.1425% and receive three-month LIBOR. In the future, we may use
+other standard hedging instruments such as futures, options and forward contacts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to
+participate in the benefits of lower interest rates with respect to our portfolio of investments.
+

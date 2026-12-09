@@ -1,0 +1,17 @@
+# FCRD 10-Q period 2021-06-30 filed 2021-08-05 acc 0001564590-21-041702
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. As of June 30, 2021, 93.0% of the debt investments in our portfolio are floating rate loans, based upon fair market value. In the future, we expect other debt investments in our portfolio will have floating rates. These floating rate loans typically bear interest in reference to LIBOR, which are indexed to 30-day, 60-day, 90-day or 180-day LIBOR rates subject to an interest rate floor. As of June 30, 2021, the weighted average interest rate floor on our floating rate loans was 1.05%. Our Revolving Facility is also subject to floating interest rates subject to an interest rate floor of 0.50%.
+Based on our June 30, 2021 Consolidated Statement of Assets and Liabilities, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments), which assumes no changes in our investments and borrowings (in millions):
+Change in Basis Points | Interest Income | Interest Expense | Net Income (1)
+Up 300 basis points | 5.9 | 2.5 | 3.4
+Up 200 basis points | 3.1 | 1.6 | 1.5
+Up 100 basis points | 0.4 | 0.6 | (0.2
+Down 300 basis points | — | — | —
+Down 200 basis points | — | — | —
+Down 100 basis points | — | — | —
+(1) | Excludes the impact of incentive fees based on pre-incentive fee net investment income. See “Note 4. - Related Party Transaction” footnote to our consolidated financial statements for the three and six months ended June 30, 2021 and 2020 for more information on the incentive fee.
+Although we believe that this measure is indicative of our sensitivity to interest rate changes, it does not adjust for potential changes in credit quality, size and composition of the assets on the balance sheet and other business developments, including borrowings under our Revolving Facility, that could affect net increase in net assets resulting from operations, or net income.
+In the future, we may use other standard hedging instruments such as futures, options and forward contacts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio of investments.
+From time to time, we may make investments that are denominated in a foreign currency. These investments are translated into U.S. dollars at each balance sheet date, exposing us to movements in foreign exchange rates. We have the ability to borrow in certain foreign currencies under our Revolving Facility. Instead of entering into a foreign exchange forward contract in connection with loans or other investments we have made that are denominated in a foreign currency, we may borrow in that currency to establish a natural hedge against our loan or investment.
+102
+

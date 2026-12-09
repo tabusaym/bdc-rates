@@ -1,0 +1,20 @@
+# OFS 10-Q period 2020-06-30 filed 2020-07-31 acc 0001487918-20-000064
+Quantitative and Qualitative Disclosures About Market Risk
+Uncertainty with respect to the economic effects of the COVID-19 outbreak has introduced significant volatility in the financial markets, and the effect of the volatility could materially impact our market risks, including those listed below. We are subject to financial market risks, including changes in interest rates. For additional information concerning the COVID-19 outbreak and its potential impact on our business and our operating results, see Part II - Other information, Item 1A. Risk Factors. As of June 30, 2020, 87% of our debt investments bore interest at floating interest rates, at fair value. The interest rates on our debt investments bearing floating interest rates are usually based on a floating LIBOR, and the debt investments
+74
+typically contain interest rate re-set provisions that adjust applicable interest rates to current market rates on a periodic basis. A significant portion of our loans that are subject to the floating LIBOR rates are also subject to a minimum base rate, or floor, that we charge on our loans if the current market rates are below the respective floors. As of June 30, 2020, a majority of our floating rate loans were based on a floating LIBOR, subject to its floor.
+Our outstanding SBA debentures and Unsecured Notes bear interest at fixed rates. Our PWB Credit Facility and BNP Facility have floating interest rate provisions based on the Prime Rate and LIBOR, respectively, with effective interest rates of 5.64% and 5.55%, respectively, as of June 30, 2020.
+Assuming that the interim and unaudited consolidated balance sheet as of June 30, 2020 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical changes in interest rate indices (in thousands).
+Basis point increase | Interest income | Interest expense | Net increase
+25 | 359 | (137 | 222
+50 | 1,100 | (292 | 808
+75 | 2,470 | (447 | 2,023
+100 | 4,125 | (656 | 3,469
+125 | 5,832 | (919 | 4,913
+Basis point decrease | Interest income | Interest expense | Net decrease
+25 | (353 | 111 | (242
+50 | (353 | 111 | (242
+75 | (353 | 111 | (242
+100 | (353 | 111 | (242
+125 | (353 | 111 | (242
+

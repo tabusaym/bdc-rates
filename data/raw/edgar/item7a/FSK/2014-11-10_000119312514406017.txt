@@ -1,0 +1,154 @@
+# FSK 10-Q period 2014-09-30 filed 2014-11-10 acc 0001193125-14-406017
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates. As of September 30, 2014, 71.4% of our portfolio investments (based on fair value) paid variable interest rates, 22.1%
+paid fixed interest rates, 2.5% were income producing equity or other investments, and the remaining 4.0% consisted of non-income producing equity or other investments. A rise in the general level of interest rates can be expected to lead to
+higher interest rates applicable to any variable rate investments we hold and to declines in the value of any fixed rate investments we hold. However, many of our variable rate investments provide for an interest rate floor, which may prevent our
+interest income from increasing until benchmark interest rates increase beyond a threshold amount. To the extent that a substantial portion of our investments may be in variable rate investments, an increase in interest rates beyond this threshold
+would make it easier for us to meet or exceed the hurdle rate applicable to the subordinated incentive fee on income, and may result in a substantial increase in our net investment income and to the amount of incentive fees payable to FB Advisor
+with respect to our increased pre-incentive fee net investment income.
+Pursuant to the terms of the Broad Street credit
+facility, the ING credit facility and the Walnut Street credit facility, Broad Street, the Company and Walnut Street, respectively, borrow at a floating rate based on a benchmark interest rate. Under the terms of the JPM Facility, Race Street pays
+interest to JPM at a fixed rate. Under the terms of the indenture for the notes, the Company pays interest to the holders of the notes at a fixed rate. To the extent that any present or future credit facilities or other financing arrangements that
+we or any of our subsidiaries enter into are based on a floating interest rate, we will be subject to risks relating to changes in market interest rates. In periods of rising interest rates when we or our subsidiaries have such debt outstanding, or
+financing arrangements in effect, our interest expense would increase, which could reduce our net investment income, especially to the extent we hold fixed rate investments.
+The following table shows the effect over a twelve month period of changes in interest rates on our interest income, interest expense and net interest income, assuming no changes in the composition of our
+investment portfolio, including the accrual status of our investments, and our borrowing arrangements in effect as of September 30, 2014 (dollar amounts are presented in thousands):
+Basis Point Change in Interest Rates | Increase(Decrease)in InterestIncome | Increase(Decrease)in InterestExpense | Increase(Decrease) inNet InterestIncome | PercentageChange in NetInterest Income
+Down 25 basis points | (897 | (1,422 | 525 | 0.1
+Current LIBOR | — | — | — | —
+Up 100 basis points | 5,653 | 5,690 | (37 | (0.0)
+Up 300 basis points | 63,638 | 17,069 | 46,569 | 13.2
+Up 500 basis points | 124,515 | 28,448 | 96,067 | 27.1
+We expect that our long-term investments will be financed primarily with equity and debt. If deemed
+prudent, we may use interest rate risk management techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act. Adverse
+developments resulting from changes in interest rates or hedging transactions could have a material adverse effect on our business, financial condition and results of operations. During the nine months ended September 30, 2014 and 2013, we did
+not engage in interest rate hedging activities.
+In addition, we may have risk regarding portfolio valuation. See “Item
+2. Management’s Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies—Valuation of Portfolio Investments.”
+Item | 4. Controls and Procedures.
+As required by Rule 13a-15(b) under the Exchange Act, we carried out an evaluation, under the supervision and with the participation of our management, including the chief executive officer and chief
+financial officer, of
+82
+Table of Contents
+the effectiveness of the design and operation of our disclosure controls and procedures as of September 30, 2014. Based on the foregoing, our chief executive officer and chief financial
+officer concluded that our disclosure controls and procedures were effective to provide reasonable assurance that we would meet our disclosure obligations.
+There was no change in our internal control over financial reporting (as defined in Rules 13a-15(f) or 15d-15(f) of the Exchange Act) that occurred during the three month period ended September 30,
+2014 that has materially affected, or is reasonably likely to materially affect, our internal control over financial reporting.
+83
+Table of Contents
+PART II—OTHER INFORMATION
+Item | 1. Legal Proceedings.
+We
+are not currently subject to any material legal proceedings, and, to our knowledge, no material legal proceedings are threatened against us. From time to time, we may be party to certain legal proceedings in the ordinary course of business,
+including proceedings relating to the enforcement of our rights under contracts with our portfolio companies. While the outcome of any legal proceedings cannot be predicted with certainty, we do not expect that any such proceedings will have a
+material adverse effect upon our financial condition or results of operations.
+Item | 1A. Risk Factors.
+There
+have been no material changes from the risk factors set forth in our Annual Report on Form 10-K for the year ended December 31, 2013 and in our Quarterly Report on Form 10-Q for the quarterly period ended June 30, 2014.
+Item | 2. Unregistered Sales of Equity Securities and Use of Proceeds.
+The table below provides information concerning purchases of our shares of common stock by or on behalf of the Company or any “affiliated purchaser,” as defined by Rule 10b-18(a)(3) promulgated
+under the Exchange Act during the period ended September 30, 2014. Dollar amounts in the table below and the related notes are presented in thousands, except for share and per share amounts.
+Period | Total Number ofShares Purchased | AveragePrice Paidper Share | Total Number ofShares Purchased asPart of PubliclyAnnounced Plans orPrograms(1) | Maximum Number (orApproximate DollarValue) of Shares thatMay Yet Be PurchasedUnder the Plans orPrograms(2)
+July 1 to July 31, 2014 | — | — | — | 117,725
+August 1 to August 31, 2014 | 405,696 | 10.3279 | 405,696 | 113,527
+September 1 to September 30, 2014 | 27,400 | 10.3435 | 27,400 | 113,243
+Total | 433,096 | 10.3289 | 433,096
+(1) | On February 19, 2014, we filed a Current Report on Form 8-K to announce that we had been informed by Franklin Square Holdings and certain members of our management and members of management of Franklin Square Holdings that they were considering purchasing shares of our common stock. On June 12, 2014, each of Franklin Square Holdings and FSIC Holdings, LLC, or FSIC Holdings, entered into a written trading plan in accordance with Rule 10b5-1 and Rule 10b-18 promulgated under the Exchange Act, or, respectively, the FSH Trading Plan and the FSIC Trading Plan, to facilitate the purchase of shares of our common stock pursuant to the terms and conditions of such plans. The FSH Trading Plan and the FSIC Trading Plan provided for the purchase of up to $100,000 and $17,725, respectively, worth of shares of our common stock, subject to the limitations provided therein. Both the FSH Trading Plan and the FSIC Trading Plan expired on September 26, 2014, in accordance with their respective terms.
+(2) | The approximate dollar value of shares that could be purchased under the FSH Trading Plan and the FSIC Trading Plan during the applicable periods does not reflect any brokerage commissions associated with shares that have not yet been purchased.
+Item | 3. Defaults upon Senior Securities.
+Not applicable.
+Item | 4. Mine Safety Disclosures.
+Not applicable.
+84
+Table of Contents
+Item | 5. Other Information.
+As
+a result of the listing of our shares of common stock on the NYSE, effective November 7, 2014, Franklin Square Holdings terminated the expense reimbursement agreement. Pursuant to the terms thereof, we and Franklin Square Holdings were
+permitted to terminate the expense reimbursement agreement at any time and no termination or other fee was payable in connection with the termination of the agreement. No reimbursements were made, and no reimbursements were expected to be made in
+the foreseeable future, by Franklin Square Holdings, pursuant to the expense reimbursement agreement.
+A description of the
+terms and conditions of the expense reimbursement agreement is set forth in our Annual Report on Form 10-K for the year ended December 31, 2013, and is incorporated herein by reference.
+Franklin Square Holdings is controlled by our chairman and chief executive officer, Michael C. Forman, and our vice-chairman, David J.
+Adelman, and is the parent of FB Advisor, our investment adviser. Franklin Square Holdings has funded certain of our offering costs and organization costs. In addition, we have entered into a trademark license agreement with Franklin Square
+Holdings, whereby Franklin Square Holdings has granted us a non-exclusive, non-transferable, royalty-free right and license to use the name “FS Investment Corporation” and other certain trademarks as a component of our name (and in
+connection with marketing the investment advisory and other services that FB Advisor may provide to us).
+The foregoing
+description of the expense reimbursement agreement is a summary only and is qualified in its entirety by reference to the text of the expense reimbursement agreement, which is filed as Exhibit 99.1 to our Current Report on Form 8-K filed with the
+Securities and Exchange Commission on May 17, 2013, and is incorporated herein by reference.
+Item | 6. Exhibits.
+3.1 | Second Articles of Amendment and Restatement of FS Investment Corporation. (Incorporated by reference to Exhibit 3.1 to the Company’s Current Report on Form 8-K filed on April 16, 2014.)
+3.2 | Second Amended and Restated Bylaws of FS Investment Corporation. (Incorporated by reference to Exhibit 3.2 to the Company’s Current Report on Form 8-K filed on April 16, 2014.)
+4.1 | Distribution Reinvestment Plan, effective as of June 2, 2014. (Incorporated by reference to Exhibit 4.1 to the Company’s Current Report on Form 8-K filed on May 23, 2014.)
+4.2 | Indenture, dated as of July 14, 2014, by and between the Company and U.S. Bank National Association, as trustee. (Incorporated by reference to Exhibit 4.2 to the Company’s Quarterly Report in Form 10-Q for the quarterly period ended June 30, 2014 filed on August 14, 2014.)
+4.3 | First Supplemental Indenture, dated as of July 14, 2014, relating to the 4.000% Notes due 2019, by and between the Company and U.S. Bank National Association, as trustee. (Incorporated by reference to Exhibit 4.2 to the Company’s Current Report on Form 8-K filed on July 15, 2014.)
+4.4 | Form of 4.000% Notes due 2019. (Incorporated by reference to Exhibit 4.2 to the Company’s Current Report on Form 8-K filed on July 15, 2014.)
+10.1 | Amended and Restated Investment Advisory Agreement, dated as of April 16, 2014, by and between FS Investment Corporation and FB Income Advisor, LLC. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on April 16, 2014.)
+10.2 | Amended and Restated Investment Advisory Agreement, dated as of July 17, 2014, by and between FS Investment Corporation and FB Income Advisor, LLC. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on July 22, 2014.)
+85
+Table of Contents
+10.3 | Administration Agreement, dated as of April 16, 2014, by and between FS Investment Corporation and FB Income Advisor, LLC. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on April 16, 2014.)
+10.4 | Investment Sub-advisory Agreement, dated as of April 13, 2008, by and between FB Income Advisor, LLC and GSO / Blackstone Debt Funds Management LLC. (Incorporated by reference to Exhibit (g)(2) filed with Amendment No. 2 to the Company’s registration statement on Form N-2 (File No. 333-149374) filed on June 19, 2008.)
+10.5 | Investment Advisory and Administrative Services Agreement, dated as of February 12, 2008, by and between the Company and FB Income Advisor, LLC. (Incorporated by reference to Exhibit (g) filed with the Company’s registration statement on Form N-2 (File No. 333-149374) filed on February 25, 2008.)
+10.6 | Custodian Agreement, dated as of November 14, 2011, by and between the Company and State Street Bank and Trust Company. (Incorporated by reference to Exhibit 10.9 filed with the Company’s Quarterly Report on Form 10-Q for the quarterly period ended September 30, 2011 filed on November 14, 2011.)
+10.7 | Amended and Restated Credit Agreement, dated as of January 28, 2011, by and between Broad Street Funding LLC and Deutsche Bank AG, New York Branch. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on February 1, 2011.)
+10.8 | Fourth Amendment to Credit Agreement, dated as of March 23, 2012, by and between Broad Street Funding LLC and Deutsche Bank AG, New York Branch. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on March 27, 2012.)
+10.9 | Fifth Amendment to Credit Agreement, dated as of March 22, 2013, by and between Broad Street Funding LLC and Deutsche Bank AG, New York Branch. (Incorporated by reference to Exhibit 10.12 to the Company’s Annual Report on Form 10-K for the year ended December 31, 2012 filed on March 28, 2013.)
+10.10 | Sixth Amendment to Credit Agreement, dated as of December 20, 2013, by and between Broad Street Funding LLC and Deutsche Bank AG, New York Branch. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on December 24, 2013.)
+10.11 | Asset Contribution Agreement, dated as of March 10, 2010, by and between the Company and Broad Street Funding LLC. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on March 16, 2010.)
+10.12 | First Amendment to Asset Contribution Agreement, dated as of June 17, 2010, by and between the Company and Broad Street Funding LLC. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on July 19, 2010.)
+10.13 | Investment Management Agreement, dated as of March 10, 2010, by and between the Company and Broad Street Funding LLC. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on March 16, 2010.)
+10.14 | Amended and Restated Security Agreement, dated as of January 28, 2011, by and between Broad Street Funding LLC and Deutsche Bank AG, New York Branch. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on February 1, 2011.)
+10.15 | Amended and Restated Investment Management Agreement, dated as of August 29, 2012, by and between the Company and Arch Street Funding LLC. (Incorporated by reference to Exhibit 10.5 to the Company’s Current Report on Form 8-K filed on August 31, 2012.)
+10.16 | Asset Transfer Agreement, dated as of July 21, 2011, by and between the Company and Locust Street Funding LLC. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on July 27, 2011.)
+86
+Table of Contents
+10.17 | Amendment No. 1 to Asset Transfer Agreement, dated as of February 15, 2012, by and between the Company and Locust Street Funding LLC. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on February 21, 2012.)
+10.18 | Amended and Restated Asset Transfer Agreement, dated as of September 26, 2012, by and between the Company and Locust Street Funding LLC. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.19 | Loan Agreement, dated as of August 29, 2012 and amended as of March 31, 2014, by and between Arch Street Funding LLC, the financial institutions and other lenders from time to time party thereto and Citibank, N.A., as administrative agent. (Incorporated by reference to Exhibit 10.4 to the Company’s Current Report on Form 8-K filed on April 4, 2014.)
+10.20 | Account Control Agreement, dated as of August 29, 2012, by and between Arch Street Funding LLC, Citibank, N.A. and Virtus Group, LP. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on August 31, 2012.)
+10.21 | Security Agreement, dated as of August 29, 2012, by and between Arch Street Funding LLC and Citibank, N.A. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on August 31, 2012.)
+10.22 | Indenture, dated as of July 21, 2011, by and between Locust Street Funding LLC and Citibank, N.A., as trustee. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on July 27, 2011.)
+10.23 | Supplemental Indenture No. 1, dated as of February 15, 2012, by and between Locust Street Funding LLC and Citibank, N.A. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on February 21, 2012.)
+10.24 | Amended and Restated Indenture, dated as of September 26, 2012, by and between Locust Street Funding LLC and Citibank, N.A., as trustee. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.25 | Supplemental Indenture No. 1, dated as of April 23, 2013, by and between Locust Street Funding LLC and Citibank, N.A., as trustee. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on April 26, 2013.)
+10.26 | Locust Street Funding LLC Class A Floating Rate Secured Note, due 2021. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on February 21, 2012.)
+10.27 | Locust Street Funding LLC Class A Floating Rate Secured Note, due 2023. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.28 | Locust Street Funding LLC Class A Floating Rate Secured Note, due 2024. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on April 26, 2013.)
+10.29 | TBMA/ISMA 2000 Amended and Restated Global Master Repurchase Agreement by and between JPMorgan Chase Bank, N.A., London Branch and Race Street Funding LLC, together with the related Annex and Amended and Restated Confirmation thereto, each dated as of September 26, 2012. (Incorporated by reference to Exhibit 10.4 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.30 | TBMA/ISMA 2000 Amended and Restated Global Master Repurchase Agreement, by and between JPMorgan Chase Bank, N.A., London Branch and Race Street Funding LLC, together with the related Annex and Amended and Restated Confirmation thereto, each dated as of April 23, 2013. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on April 26, 2013.)
+87
+Table of Contents
+10.31 | Amended and Restated Confirmation, dated as of February 15, 2012, by and between Race Street Funding LLC and JPMorgan Chase Bank, N.A., London Branch. (Incorporated by reference to Exhibit 10.4 to the Company’s Current Report on Form 8-K filed on February 21, 2012.)
+10.32 | Revolving Credit Agreement, dated as of July 21, 2011, by and between the Company and Race Street Funding LLC. (Incorporated by reference to Exhibit 10.5 to the Company’s Current Report on Form 8-K filed on July 27, 2011.)
+10.33 | Amendment to Credit Agreement, dated as of September 26, 2012, by and between Race Street Funding LLC and the Company. (Incorporated by reference to Exhibit 10.5 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.34 | Asset Transfer Amendment, dated as of September 26, 2012, by and between the Company and Race Street Funding LLC. (Incorporated by reference to Exhibit 10.6 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.35 | Amendment Agreement, dated as of October 24, 2013, by and between JPMorgan Chase Bank, N.A., London Branch and Race Street Funding LLC. (Incorporated by references to Exhibit 10.1 to the Company’s Current Report in Form 8-K filed on October 28, 2013.)
+10.36 | Amended and Restated Collateral Management Agreement, dated as of September 26, 2012, by and between Locust Street Funding LLC and the Company. (Incorporated by reference to Exhibit 10.7 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.37 | Amended and Restated Collateral Administration Agreement, dated as of September 26, 2012, by and among Locust Street Funding LLC, the Company and Virtus Group, LP. (Incorporated by reference to Exhibit 10.8 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.38 | Collateral Management Agreement, dated as of September 26, 2012, by and between Race Street Funding LLC and the Company. (Incorporated by reference to Exhibit 10.9 to the Company’s Current Report on Form 8-K filed on October 1, 2012.)
+10.39 | Loan and Servicing Agreement, dated as of May 17, 2012, by and among Walnut Street Funding LLC, Wells Fargo Securities, LLC, Wells Fargo Bank, National Association, and the other lender parties thereto. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on May 18, 2012.)
+10.40 | Amendment No. 1 to Loan and Servicing Agreement, dated as of March 11, 2014, by and among Walnut Street Funding LLC, Wells Fargo Securities, LLC and Wells Fargo Bank, National Association. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on March 12, 2014).
+10.41 | Purchase and Sale Agreement, dated as of May 17, 2012, by and between the Company and Walnut Street Funding LLC. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on May 18, 2012.)
+10.42 | Collateral Management Agreement, dated as of May 17, 2012, by and between the Company and Walnut Street Funding LLC. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on May 18, 2012.)
+10.43 | Securities Account Control Agreement, dated as of May 17, 2012, by and between Walnut Street Funding LLC and Wells Fargo Bank, National Association. (Incorporated by reference to Exhibit 10.4 to the Company’s Current Report on Form 8-K filed on May 18, 2012.)
+10.44 | Senior Secured Revolving Credit Agreement, dated as of April 3, 2014, by and among FS Investment Corporation, ING Capital LLC, as administrative agent, and the lenders party thereto. (Incorporated by reference to Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on April 4, 2014.)
+88
+Table of Contents
+10.45 | Guarantee, Pledge and Security Agreement, dated as of April 3, 2014, by and among FS Investment Corporation, ING Capital LLC, as revolving administrative agent and collateral agent, the subsidiary guarantors party thereto and each financing agent and designated indebtedness holder party thereto. (Incorporated by reference to Exhibit 10.2 to the Company’s Current Report on Form 8-K filed on April 4, 2014.)
+10.46 | Control Agreement, dated as of April 3, 2014, by and among FS Investment Corporation, ING Capital LLC, as collateral agent, and State Street Bank and Trust Company. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on April 4, 2014.)
+10.47 | Trademark License Agreement, dated as of April 16, 2014, by and between FS Investment Corporation and Franklin Square Holdings, L.P. (Incorporated by reference to Exhibit 10.3 to the Company’s Current Report on Form 8-K filed on April 16, 2014.)
+31.1* | Certification of Chief Executive Officer pursuant to Rule 13a-14 of the Securities Exchange Act of 1934, as amended.
+31.2* | Certification of Chief Financial Officer pursuant to Rule 13a-14 of the Securities Exchange Act of 1934, as amended.
+32.1* | Certification of Chief Executive Officer and Chief Financial Officer pursuant to Section 1350, Chapter 63 of Title 18, United States Code, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002.
+* | Filed herewith.
+89
+Table of Contents
+SIGNATURES
+Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its
+behalf by the undersigned thereunto duly authorized on November 10, 2014.
+FS INVESTMENT CORPORATION
+By: | /s/ Michael C. Forman
+Michael C. Forman Chief Executive Officer (Principal Executive Officer)
+By: | /s/ William Goebel
+William Goebel Chief Financial Officer (Principal Financial and Accounting Officer)
+90

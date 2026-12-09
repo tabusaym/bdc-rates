@@ -1,0 +1,18 @@
+# ACSF 10-Q period 2017-03-31 filed 2017-05-10 acc 0001581934-17-000027
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. As of March 31, 2017, all of our debt investments bore interest at floating rates, and we expect that our investment portfolio will, in the future, primarily include floating rate debt investments. The interest rates on our debt investments are usually based on a floating LIBOR, and the debt investments typically contain interest rate reset provisions that adjust applicable interest rates to current rates on a periodic basis. As of March 31, 2017, 99% of the debt investments in our portfolio had interest rate floors between 0.75% and 1.50%. In contrast, our Credit Facility has a floating interest rate provision with no LIBOR floor, and therefore, our cost of funds will fluctuate with changes in short-term interest rates.
+Assuming no changes to our consolidated statement of assets and liabilities as of March 31, 2017, the following table shows the approximate annualized impact to the components of our results of operations from hypothetical base rate changes in interest rates to our Loan Portfolio and debt financing.
+($ in thousands except per share data)Basis point increase in base rate | Interest income | Interest expense | Net increase to Net Earnings | Net increase per share
+300 | 6,285 | 3,042 | 3,243 | 0.32
+200 | 4,192 | 2,028 | 2,164 | 0.22
+100 | 2,098 | 1,014 | 1,084 | 0.11
+(100) | (211 | (26 | (185 | (0.02
+(200) | (211 | (26 | (185 | (0.02
+(300) | (211 | (26 | (185 | (0.02
+Although management believes that this measure is indicative of our sensitivity to interest rates, it does not reflect any potential impact to the fair value of our investments as a result of changes to interest rates, nor does it adjust for potential changes in spreads or changes in the credit market, credit quality, size and composition of the assets in our consolidated statements of assets and liabilities and other business developments that could affect the net increase/(decrease) in net assets resulting from operations or net investment income. Accordingly, no assurances can be given that actual results would not differ materially from those shown above.
+The above sensitivity analysis does not include our CLO equity investments. CLO equity investments are levered structures that are collateralized primarily with first lien floating rate loans that may have LIBOR floors and are levered primarily with floating rate debt that does not have a LIBOR floor. The residual cash flows available to the equity holders of the CLOs will decline as interest rates increase until interest rates surpass the LIBOR floors on the floating rate loans. However, the revenue recognized on our CLO equity investments is calculated using the effective interest method which incorporates a forward LIBOR
+41
+curve in the projected cash flows. Any change to base interest rates that is not in-line with the forward LIBOR curve used in the projections, in either the timing or magnitude of the change, or change in spreads will cause actual distributions to differ from the current projections and will impact the related revenue recognized from these investments.
+The below graph illustrates the forward LIBOR curve utilized in the projected cash flows from our CLO equity investments as of March 31, 2017(1).
+(1) | Forward LIBOR curve used to develop the cash flows incorporated in the March 31, 2017 valuations and the cash flows used to calculate the effective yield at cost as of March 31, 2017. Source: Bloomberg as of April 26, 2017.
+

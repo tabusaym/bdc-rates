@@ -1,0 +1,49 @@
+# OCSL 10-K period 2011-09-30 filed 2011-11-29 acc 0001193125-11-324607
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial
+market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments, cash and cash equivalents and idle funds investments. Our risk management systems
+and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks and limits by means of reliable administrative and information systems and other policies and programs. Our
+investment income will be affected by changes in various interest rates, including LIBOR and prime rates, to the extent our debt investments include floating interest rates. In addition, our investments are carried at fair value as determined in
+good faith by our Board of Directors in accordance with the 1940 Act (See “Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations — Critical Accounting Policies — Investment
+Valuation”). Our valuation methodology utilizes discount rates in part in valuing our investments, and changes in those discount rates may have an impact on the valuation of our investments.
+As of September 30, 2011, 67.3% of our debt investment portfolio (at fair value) and 64.1% of our debt investment portfolio (at
+cost) bore interest at floating rates. The composition of our floating rate debt investments by cash interest rate floor (excluding PIK) as of September 30, 2011 and September 30, 2010 was as follows:
+September 30, 2011 | September 30, 2010
+Fair Value(thousands) | % of FloatingRate Portfolio | Fair Value(thousands) | % of FloatingRate Portfolio
+Under 1% | 125,453 | 16.96 | 10,648 | 5.82
+1% to under 2% | 261,878 | 35.40 | — | 0.00
+2% to under 3% | 168,928 | 22.83 | 36,950 | 20.19
+3% to under 4% | 176,976 | 23.92 | 125,254 | 68.45
+4% to under 5% | 757 | 0.10 | 1,247 | 0.68
+5% and over | 5,843 | 0.79 | 8,897 | 4.86
+Total | 739,835 | 100.00 | 182,996 | 100.00
+Based on our Consolidated Statement of Assets and Liabilities as of September 30, 2011, the
+following table shows the approximate increase (decrease) in components of net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes in our investment and capital structure.
+Basis point increase(1) | Interestincome(thousands) | Interestexpense(thousands) | Net increase(decrease)(thousands)
+100 | 1,000 | 2,000 | (1,000
+200 | 4,000 | 4,000 | —
+300 | 10,000 | 5,000 | 5,000
+400 | 18,000 | 7,000 | 11,000
+500 | 25,000 | 9,000 | 16,000
+(1) | A hypothetical decline in interest rates would not have a material impact on our financial statements.
+74
+Table of Contents
+We regularly measure exposure to interest rate risk. We assess interest rate risk and manage
+our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure
+to changes in interest rates. The following table shows a comparison of the interest rate base for our interest-bearing cash and outstanding investments, at principal, and our outstanding borrowings as of September 30, 2011 and September 30, 2010:
+September 30, 2011 | September 30, 2010
+Interest BearingCash andInvestments(thousands) | Borrowings(thousands) | Interest BearingCash andInvestments(thousands) | Borrowings(thousands)
+Money market rate | 67,644 | — | 76,765 | —
+Prime rate | 38,890 | 53,000 | — | —
+LIBOR
+30 day | 51,368 | 125,024 | — | —
+90 day | 654,932 | — | 188,884 | —
+Fixed rate | 418,981 | 285,000 | 417,197 | 73,000
+Total | 1,231,815 | 463,024 | 682,846 | 73,000
+On August 16, 2010, we entered into an interest rate swap agreement that expired on August 15,
+2013, for a total notional amount of $100 million, for the purposes of hedging the interest rate risk related to the Wells facility and the ING facility. Under the interest rate swap agreement, we paid a fixed interest rate of 0.99% and
+received a floating rate based on the prevailing one-month LIBOR. In August 2011, we terminated our interest rate swap agreement and realized a loss of $1.3 million, which included a reclassification of $0.8 million of prior unrealized depreciation.
+As of September 30, 2011, we were no longer party to any interest rate swap agreements.
+75
+Table of Contents
+

@@ -1,0 +1,18 @@
+# ICMB 10-Q period 2013-12-31 filed 2014-03-14 acc 0001193125-14-100053
+Quantitative and Qualitative Disclosure about Market Risk
+We are subject to financial
+market risks, including changes in interest rates. At December 31, 2013, 70.7% of our debt investments bore interest based on floating rates, such as LIBOR, EURIBOR, the Federal Funds Rate or the Prime Rate. The interest rates on such
+investments generally reset by reference to the current market index after one to six months. Floating rate investments subject to a floor generally reset by reference to the current market index after one to six months only if the index exceeds the
+floor. An additional 18.8% of our portfolio as of December 31, 2013 was invested in a fixed rate investment that matures within 12 months. Due to its short tenor, this investment is not significantly susceptible to changes in interest rates. As
+noted above, this investment was subsequently repaid.
+46
+Table of Contents
+Generally, we believe higher yielding assets such as those in our investment portfolio do not
+necessarily follow a linear interest rate relationship and are less sensitive in price to interest rate changes than many other debt investments. Assuming the composition of a portfolio similar to the December 31, 2013 portfolio, a 1% change in
+interest rates would not significantly impact the value of our portfolio. Variable-rate instruments subject to a floor generally reset periodically to the applicable floor and, in the case of investments in our portfolio, quarterly to a floor based
+on LIBOR, only if the floor exceeds the index. Under these loans, we do not benefit from increases in interest rates until such rates exceed the floor and thereafter benefit from market rates above any such floor.
+Although management believes that this analysis is indicative of our existing sensitivity to interest rate changes, it does not adjust for
+changes in the credit markets, the size, credit quality or composition of the assets in our portfolio and other business developments, including borrowing, that could affect the net increase in net assets resulting from operations, or net income. It
+also does not adjust for the effect of the time lag between a change in the relevant interest rate index and the rate adjustment under the applicable loan. Accordingly, we can offer no assurances that actual results would not differ materially from
+the statement above.
+

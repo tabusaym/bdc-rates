@@ -1,0 +1,34 @@
+# FSK 10-K period 2014-12-31 filed 2015-03-02 acc 0001193125-15-073274
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates. As of December 31, 2014, 69.0% of our portfolio investments (based on fair value) paid variable interest rates, 23.3%
+paid fixed interest rates, 2.9% were income producing equity or other investments, and the remaining 4.8% consisted of non-income producing equity or other investments. A rise in the general level of
+interest rates can be expected to lead to higher interest rates applicable to any variable rate investments we hold and to declines in the value of any fixed rate investments we hold. However, many of our variable rate investments provide for an
+interest rate floor, which may prevent our interest income from increasing until benchmark interest rates increase beyond a threshold amount. To the extent that a substantial portion of our investments may be in variable rate investments, an
+increase in interest rates beyond this threshold would make it easier for us to meet or exceed the hurdle rate applicable to the subordinated incentive fee on income, and may result in a substantial increase in our net investment income and to the
+amount of incentive fees payable to FB Advisor with respect to our increased pre-incentive fee net investment income.
+98
+Table of Contents
+Pursuant to the terms of the Broad Street credit facility and the ING credit facility, Broad
+Street and the Company, respectively, borrow at a floating rate based on a benchmark interest rate. Under the terms of the JPM Facility, Race Street pays interest to JPM at a fixed rate. Under the terms of the indenture governing the notes, the
+Company pays interest to the holders of the notes at a fixed rate. To the extent that any present or future credit facilities or other financing arrangements that we or any of our subsidiaries enter into are based on a floating interest rate, we
+will be subject to risks relating to changes in market interest rates. In periods of rising interest rates when we or our subsidiaries have such debt outstanding, or financing arrangements in effect, our interest expense would increase, which could
+reduce our net investment income, especially to the extent we hold fixed rate investments.
+The following table shows the
+effect over a twelve month period of changes in interest rates on our interest income, interest expense and net interest income, assuming no changes in the composition of our investment portfolio, including the accrual status of our investments, and
+our financing arrangements in effect as of December 31, 2014 (dollar amounts are presented in thousands):
+Basis Point Change in Interest Rates | Increase(Decrease)in InterestIncome(1) | Increase(Decrease)in InterestExpense | Increase(Decrease) inNet InterestIncome | PercentageChange in NetInterest Income
+Down 25 basis points | (824 | (474 | (350 | (0.1 | )%
+Current LIBOR | — | — | — | —
+Up 100 basis points | 5,478 | 1,895 | 3,583 | 1.0
+Up 300 basis points | 60,637 | 5,684 | 54,953 | 15.7
+Up 500 basis points | 118,453 | 9,474 | 108,979 | 31.1
+(1) | Assumes no defaults or prepayments by portfolio companies over the next twelve months.
+We expect that our long-term investments will be financed primarily with equity and debt. If deemed prudent, we may use interest rate
+risk management techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act. Adverse developments resulting from
+changes in interest rates or hedging transactions could have a material adverse effect on our business, financial condition and results of operations. During the years ended December 31, 2014, 2013 and 2012 we did not engage in interest rate
+hedging activities.
+In addition, we may have risk regarding portfolio valuation. See “Item 2. Management’s
+Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies—Valuation of Portfolio Investments.”
+99
+Table of Contents
+

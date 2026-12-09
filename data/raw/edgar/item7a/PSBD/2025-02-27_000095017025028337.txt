@@ -1,0 +1,16 @@
+# PSBD 10-K period 2024-12-31 filed 2025-02-27 acc 0000950170-25-028337
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, including changes in interest rates. Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income will be affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+Assuming that the consolidated statements of assets and liabilities as of December 31, 2024 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following table shows the annualized impact of hypothetical base rate changes in interest rate.
+Change in Interest Rates | Increase(Decrease) inInterest Income | Increase (Decrease)in Interest Expense | Net Increase (Decrease)in Net InvestmentIncome
+Down 300 basis points | (41,508,891 | (24,093,153 | (17,415,738
+Down 200 basis points | (27,567,766 | (16,062,102 | (11,505,664
+Down 100 basis points | (13,778,516 | (8,031,051 | (5,747,465
+Up 100 basis points | 13,778,516 | 8,031,051 | 5,747,465
+Up 200 basis points | 27,567,766 | 16,062,102 | 11,505,664
+Up 300 basis points | 41,508,891 | 24,093,153 | 17,415,738
+The data in the table are based on our current statements of assets and liabilities. As of December 31, 2024, the Company had $59.7 million in net purchases that had not yet settled and $21.6 million in unfunded commitments. After settlement of these purchases, the change in interest expense will be larger as a result of the increase in the amount borrowed under the BoA Credit Facility, WF Credit Facility or CLO Transaction, as applicable. The table does not include any change in dividend income from our money market investments.
+In addition, any investments we make that are denominated in a foreign currency will be subject to risks associated with changes in currency exchange rates. These risks include the possibility of significant fluctuations in the foreign currency markets, the imposition or modification of foreign exchange controls, and potential illiquidity in the secondary market. These risks will vary depending upon the currency or currencies involved.
+We measure exposure to interest rate and currency exchange rate fluctuations on an ongoing basis and may hedge against interest rate and currency exchange rate fluctuations by using standard hedging instruments such as futures, options, swaps and forward contracts and credit hedging contracts, such as credit default swaps, in each case, subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in benefits of lower interest rates with respect to our portfolio of investments with fixed interest rates.
+61
+

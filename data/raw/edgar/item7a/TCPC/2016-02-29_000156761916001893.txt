@@ -1,0 +1,15 @@
+# TCPC 10-K period 2015-12-31 filed 2016-02-29 acc 0001567619-16-001893
+Quantitative and qualitative disclosure about market risk
+We are subject to financial market risks, including changes in interest rates. At December 31, 2015, 80.4% of our debt investments bore interest based on floating rates, such as LIBOR, EURIBOR, the Federal Funds Rate or the Prime Rate. The interest rates on such investments generally reset by reference to the current market index after one to six months. At December 31, 2015, the percentage of our floating rate debt investments that bore interest based on an interest rate floor was 77.9%. Floating rate investments subject to a floor generally reset by reference to the current market index after one to six months only if the index exceeds the floor.
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We assess our portfolio companies periodically to determine whether such companies will be able to continue making interest payments in the event that interest rates increase. There can be no assurances that the portfolio companies will be able to meet their contractual obligations at any or all levels of increases in interest rates.
+Based on our December 31, 2015 balance sheet, the following table shows the annual impact on net income (excluding the related incentive compensation impact) of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+Basis Point Change | Interest income | Interest Expense | Net Income
+Up 300 basis points | 26,309,872 | (11,889,000 | 14,420,872
+Up 200 basis points | 16,437,191 | (7,926,000 | 8,511,191
+Up 100 basis points | 6,610,917 | (3,963,000 | 2,647,917
+Down 100 basis points | (1,506,885 | 2,137,246 | 630,361
+Down 200 basis points | (1,506,885 | 2,137,246 | 630,361
+Down 300 basis points | (1,506,885 | 2,137,246 | 630,361
+67
+TABLE OF CONTENTS
+

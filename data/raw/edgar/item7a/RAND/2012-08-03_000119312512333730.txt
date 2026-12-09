@@ -1,0 +1,19 @@
+# RAND 10-Q period 2012-06-30 filed 2012-08-03 acc 0001193125-12-333730
+Quantitative and Qualitative Disclosures about Market Risk
+The Corporation’s investment activities contain elements of risk. The portion of the Corporation’s investment portfolio consisting of equity and debt securities in private companies is subject
+to valuation risk. Because there is typically no public market for the equity and equity-linked debt securities in which it invests, the valuation of the equity interests in the portfolio is stated at “fair value” as determined in good
+faith by the management of the Corporation and submitted to the Board of Directors for approval. This is in accordance with the Corporation’s investment valuation policy. (The discussion of valuation policy contained in “Note
+3.—Investments” in the consolidated financial statements contained in Item 1 of this report is hereby incorporated herein by reference.) In the absence of readily ascertainable market values, the estimated value of the
+Corporation’s portfolio may differ significantly from the values that would be placed on the portfolio if a ready market for the investments existed. Any changes in valuation are recorded in the Corporation’s consolidated statement of
+operations as “Net unrealized appreciation on investments.”
+At times the Corporation’s portfolio may include
+marketable securities, including marketable securities traded in the over-the-counter market. In addition, there may be securities in the Corporation’s portfolio for which no regular trading market exists. In order to realize the full value of
+a security, the market must trade in an orderly fashion or a willing purchaser must be available when a sale is to be made. Should an economic or other event occur that would not allow markets to trade in an orderly fashion, the Corporation may not
+be able to realize the fair value of its marketable investments or other investments in a timely manner.
+Table of Contents
+At June 30, 2012 a portion of the Corporation’s investment portfolio includes a
+minority equity investment in a publicly traded company, Synacor, the value of which is subject to market price volatility. The Corporation recorded a $4.1 million increase in unrealized appreciation on the value of its holdings in Synacor based on
+the average closing bid price of the security for the last three trading days in June 2012. The security is restricted through August 11, 2012 and its market value will fluctuate from the Corporation’s June 30, 2012 valuation. The
+Synacor investment represents approximately 33% of the Corporations $30.7 million investment portfolio at June 30, 2012. See subsequent event footnote disclosure.
+As of June 30, 2012, the Corporation did not have any off-balance sheet arrangements or hedging or similar derivative financial instrument investments.
+

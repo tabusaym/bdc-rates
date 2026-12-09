@@ -1,0 +1,18 @@
+# PSEC 10-Q period 2016-09-30 filed 2016-11-08 acc 0001287032-16-000693
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates and equity price risk. Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates impacting some of the loans in our portfolio which have floating interest rates. Additionally, because we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. See “Risk Factors - Risks Relating to Our Business - Changes in interest rates may affect our cost of capital and net investment income.”
+Our debt investments may be based on floating rates or fixed rates. For our floating rate loans the rates are determined from the LIBOR, EURO Interbank Offer Rate, the Federal Funds Rate or the Prime Rate. The floating interest rate loans may be subject to a LIBOR floor. Our loans typically have durations of one to three months after which they reset to current market interest rates.
+125
+As of September 30, 2016, 90.1% of the interesting earning investments in our portfolio, at fair value, bore interest at floating rates.
+We also have a revolving credit facility and certain Prospect Capital InterNotes® issuances that are based on floating LIBOR rates. Interest on borrowings under the revolving credit facility is one-month LIBOR plus 225 basis points with no minimum LIBOR floor and there is no outstanding balance as of September 30, 2016. Interest on five Prospect Capital InterNotes® is three-month LIBOR plus a range of 350 to 300 basis points with no minimum LIBOR floor. The Convertible Notes, Public Notes and remaining Prospect Capital InterNotes® bear interest at fixed rates.
+The following table shows the approximate annual impact on net investment income of base rate changes in interest rates (considering interest rate flows for floating rate instruments, excluding our investments in CLO residual interests) to our loan portfolio and outstanding debt as of September 30, 2016, assuming no changes in our investment and borrowing structure:
+(in thousands)Basis Point Change | Interest Income | Interest Expense | Net Income | Net Investment Income (1)
+Up 300 basis points | 92,748 | 1,363 | 91,384 | 73,107
+Up 200 basis points | 54,474 | 909 | 53,565 | 42,852
+Up 100 basis points | 18,619 | 456 | 18,163 | 14,531
+Down 100 basis points | (220 | (246 | 26 | 21
+(1) | Includes the impact of income incentive fees. See Note 13 to our consolidated financial statements for the period ended
+September 30, 2016 for more information on the income incentive fees.
+(2) | As of September 30, 2016 one and three month LIBOR was 0.53% and 0.85%, respectively.
+We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of higher interest rates with respect to our portfolio of investments. During the three months ended September 30, 2016, we did not engage in hedging activities.
+

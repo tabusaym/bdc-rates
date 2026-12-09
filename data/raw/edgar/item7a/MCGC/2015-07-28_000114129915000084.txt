@@ -1,0 +1,23 @@
+# MCGC 10-Q period 2015-06-30 filed 2015-07-28 acc 0001141299-15-000084
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, including changes in interest rates. In the event of financial downturns affecting the banking system and financial markets, the financial position and results of operations of certain of the
+43
+middle-market companies in our portfolio could be affected adversely, which ultimately could lead to difficulty in their meeting debt service requirements and an increase in defaults.
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Our net interest income is affected by changes in various interest rates, including LIBOR, prime rates and commercial paper rates. As of June 30, 2015, our portfolio consisted of debt investments in three companies. Two of our debt investments bore interest at a spread to either the LIBOR or the prime rate and one of our debt investments had floors on the LIBOR-base index or prime rate. The three-month weighted-average LIBOR interest rate was 0.28% as of June 30, 2015. Thus, the LIBOR floors in these loan investments lessen the impact of such historically low LIBOR rates.
+We regularly measure exposure to interest rate risk. We assess interest rate risk and we manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+The following table shows a comparison of the interest rate base for our interest-bearing cash, outstanding commercial loans, at cost, and our outstanding borrowings as of June 30, 2015 and December 31, 2014:
+June 30, 2015 | December 31, 2014
+(in thousands) | Interest Bearing Cash and Commercial Loans | Borrowings | Interest Bearing Cash and Commercial Loans | Borrowings
+Money market rate | 139,799 | — | 77,392 | —
+LIBOR
+90-day | 18,900 | — | 52,771 | —
+Fixed rate | 9,056 | — | 8,926 | —
+Total | 167,755 | — | 139,089 | —
+In addition, as of June 30, 2015, we had $9.2 million of non-interest-bearing cash and cash equivalents.
+Based on our June 30, 2015 balance sheet, the following table shows the impact to net income of hypothetical base rate increases in interest rates, assuming no changes in our investment and borrowing structure. The impact to net income of hypothetical base rate decreases in interest rates is not shown in the following table because as of June 30, 2015, the quarterly average LIBOR was 0.28% and a 100-basis point decrease could not occur:
+(dollars in thousands) Basis Point Change | Interest Income | Interest Expense | Net Income
+100 | 1,412 | — | 1,412
+200 | 2,867 | — | 2,867
+300 | 4,454 | — | 4,454
+44
+

@@ -1,0 +1,27 @@
+# GLAD 10-Q period 2013-12-31 filed 2014-02-03 acc 0001193125-14-033085
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market
+changes that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the general
+economy; overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The
+primary risk we believe we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment income is dependent upon the difference between the rate at which we borrow funds and the rate at which we invest those
+funds. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We use a combination of debt and equity capital to finance our investing
+activities. We may use interest rate risk management techniques from time to time to limit our exposure to interest rate fluctuations. Such techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act.
+We target to have approximately 10.0% of the loans in our portfolio at fixed rates, with approximately 90.0% made at variable rates or
+variable rates with a floor. As of December 31, 2013, our portfolio consisted of the following:
+86.4% | variable rates
+13.6% | fixed rates
+100.0% | total
+All of our variable-rate debt investments have rates generally associated with either the current LIBOR or prime rate.
+In July 2013, we, through our wholly-owned subsidiary, Business Loan, entered into an interest rate cap agreement with Keybank, effective
+July 9, 2013 and expiring January 19, 2016, for a notional amount of $35.0 million that effectively limits the interest rate on a portion of our borrowings under our revolving line of credit pursuant to the terms of our Credit Facility.
+This agreement will entitle us to receive payments, if any, equal to the amount by which interest payments on the current notational amount at the one month
+52
+Table of Contents
+LIBOR exceed the payments on the current notional amount at 5.0%. The agreement therefore helps mitigate our exposure to increases in interest rates on our borrowings on our Credit Facility,
+which are at variable rates. The use of a cap agreement involves risks that are different from those associated with ordinary portfolio securities transactions. Cap agreements may be considered to be illiquid. Although we will not enter into any
+such agreements unless we believe that the other party to the transaction is credit worthy, we bear the risk of loss of the amount expected to be received under such agreements in the event of default or bankruptcy of the agreement counterparty. As
+of December 31, 2013, our interest rate cap agreement had a minimal fair value.
+There have been no material changes in the quantitative
+and qualitative market risk disclosures for the three months ended December 31, 2013 from that disclosed in our Annual Report on Form 10-K for the fiscal year ended September 30, 2013, as filed with the SEC on November 20, 2013.
+

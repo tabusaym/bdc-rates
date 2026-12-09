@@ -1,0 +1,51 @@
+# OCSL 10-Q period 2025-06-30 filed 2025-08-05 acc 0001414932-25-000016
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in the valuations of our investment portfolio and interest rates.
+Valuation Risk
+Our investments may not have a readily available market price, and we value these investments at fair value as determined by Oaktree, as our valuation designee. There is no single standard for determining fair value in good faith and valuation methodologies involve a significant degree of management judgment. In addition, our valuation methodology utilizes discount rates in part in valuing our investments, and changes in those discount rates may have an impact on the valuation of our investments. Accordingly, valuations by Oaktree do not necessarily represent the amounts which may eventually be realized from sales or other dispositions of investments. Estimated fair values may differ from the values that would have been used had a ready market for the investment existed, and the differences could be material to the financial statements.
+Interest Rate Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments, cash and cash equivalents and idle fund investments. Our risk management procedures are designed to identify and analyze our risk, to set appropriate policies and to continually monitor these risks. Our investment income will be affected by changes in various interest rates, including SOFR, EURIBOR, SONIA and prime rates, to the extent our debt investments include floating interest rates.
+As of June 30, 2025, 90.9% of our debt investment portfolio (at fair value) and 90.5% of our debt investment portfolio (at cost) bore interest at floating rates. As of September 30, 2024, 88.4% of our debt investment portfolio (at fair value) and 88.7% of our debt investment portfolio (at cost) bore interest at floating rates. The composition of our floating rate debt investments by interest rate floor as of June 30, 2025 and September 30, 2024, was as follows:
+June 30, 2025 | September 30, 2024
+($ in thousands) | Fair Value | % of Floating Rate Portfolio | Fair Value | % of Floating Rate Portfolio
+0% | 393,351 | 16.4 | 388,959 | 15.5
+>0% and <1% | 851,760 | 35.5 | 682,572 | 27.1
+1% | 1,040,641 | 43.3 | 1,230,504 | 48.9
+>1% | 115,829 | 4.8 | 214,281 | 8.5
+Total Floating Rate Investments | 2,401,581 | 100.0 | 2,516,316 | 100.0
+Based on our Consolidated Statement of Assets and Liabilities as of June 30, 2025, the following table shows the approximate annualized net increase (decrease) in net assets resulting from operations (excluding the impact of any potential incentive fees) of hypothetical base rate changes in interest rates, assuming no changes in our investment and capital structure. However, there can be no assurances our portfolio companies will be able to meet their contractual obligations at any or all levels on increases in interest rates.
+($ in thousands) Basis point increase | Increase in Interest Income | (Increase) in Interest Expense | Net increase in net assets resulting from operations
+250 | 60,355 | (36,500) | 23,855
+200 | 48,284 | (29,200) | 19,084
+150 | 36,213 | (21,900) | 14,313
+100 | 24,142 | (14,600) | 9,542
+50 | 12,071 | (7,300) | 4,771
+105
+($ in thousands) Basis point decrease | (Decrease) in Interest Income | Decrease in Interest Expense | Net (decrease) in net assets resulting from operations
+50 | (12,031) | 7,300 | (4,731)
+100 | (23,956) | 14,600 | (9,356)
+150 | (35,727) | 21,900 | (13,827)
+200 | (47,290) | 29,200 | (18,090)
+250 | (58,307) | 36,500 | (21,807)
+We regularly measure exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. The interest rate on the principal balance outstanding for primarily all floating rate loans is indexed to the SOFR and/or an alternate base rate, which typically resets semi-annually, quarterly, or monthly at the borrower's option. The borrower may also elect to have multiple interest reset periods for each loan. The following table shows a comparison of the interest rate base for our interest-bearing cash and outstanding investments, at principal, and our outstanding borrowings as of June 30, 2025 and September 30, 2024:
+June 30, 2025 | September 30, 2024
+($ in thousands) | Interest BearingCash andInvestments | Borrowings | Interest BearingCash andInvestments | Borrowings
+Money market rate | 19,679 | — | 34,597 | —
+Prime rate | 4,900 | — | 2,938 | —
+EURIBOR
+30 day | € | 24,375 | — | — | —
+90 day | 83,137 | — | € | 59,736 | —
+180 day | 29,685 | — | 16,817 | —
+SOFR
+30 day | 839,515 | 510,000 | 868,595 | 430,000
+90 day (a) | 1,422,247 | 950,000 | 1,569,212 | 930,000
+180 day | 87,747 | — | 42,058 | —
+SONIA | £ | 17,064 | — | £ | 41,394 | —
+CORRA
+30 day | 7,448 | — | — | —
+TONA | ¥ | 796,342 | — | — | —
+Fixed rate | 277,658 | — | 337,797 | 300,000
+__________
+(a)Borrowings include the 2027 Notes, 2029 Notes and 2030 Notes, which pay interest at a floating rate under the terms of the interest rate swap.
+106
+

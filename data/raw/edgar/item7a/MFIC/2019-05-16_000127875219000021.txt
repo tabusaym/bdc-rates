@@ -1,0 +1,13 @@
+# MFIC 10-K period 2019-03-31 filed 2019-05-16 acc 0001278752-19-000021
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. During the year ended March 31, 2019, many of the loans in our portfolio had floating interest rates. These loans are usually based on LIBOR and typically have durations of one to six months after which they reset to current market interest rates. The Company also has a Senior Secured Facility that is based on LIBOR rates.
+The following table shows the estimated annual impact on net investment income of base rate changes in interest rates (considering interest rate flows for variable rate instruments) to our loan portfolio and outstanding debt as of March 31, 2019, assuming no changes in our investment and borrowing structure:
+Basis Point Change | Net Investment Income | Net Investment Income Per Share
+Up 200 basis points | 14.2 | million | 0.207
+Up 100 basis points | 7.4 | million | 0.107
+Down 100 basis points | (7.3 | ) million | (0.106
+Down 200 basis points | (9.8 | ) million | (0.143
+We may hedge against interest rate fluctuations from time-to-time by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act and applicable commodities laws. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio of investments.
+66
+Table of Contents
+

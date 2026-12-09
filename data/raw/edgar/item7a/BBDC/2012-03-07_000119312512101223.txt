@@ -1,0 +1,72 @@
+# BBDC 10-K period 2011-12-31 filed 2012-03-07 acc 0001193125-12-101223
+Quantitative and Qualitative Disclosures About Market Risk
+During 2011, the United States economy continued to show modest improvement; however, during the third quarter of 2011, the financial
+markets experienced increased volatility and economic indicators suggested a further slowdown of the United States and European economies potentially leading to another recession. A prolonged slowdown in economic activity would likely have an
+adverse effect on a number of the industries in which some of our portfolio companies operate, and on certain of our portfolio companies as well. In addition, the recent sovereign debt crises may continue to impact the broader financial and credit
+markets and may continue to reduce the availability of debt and equity capital for the market as a whole and financial firms in particular.
+During 2009, we experienced write-downs in our portfolio, several of which were due to declines in the operating performance of certain portfolio companies. During 2010, we experienced a $10.9 million
+increase in the fair value of our investment portfolio related to unrealized appreciation of investments and in 2011, we experienced a $16.0 million increase in the fair value of our investment portfolio related to unrealized appreciation of
+investments, exclusive of $9.6 million of unrealized depreciation reclassification adjustments related to certain realized gains and losses discussed above in Item 7. “Management’s Discussion and Analysis of Financial Condition and
+Results of Operations” under “Results of Operations.”
+As of December 31, 2011, the fair value of our
+non-accrual assets was approximately $7.6 million, which comprised approximately 1.5% of the total fair value of our portfolio, and the cost of our non-accrual assets was approximately $11.0 million, or 2.2% of the total cost of our
+portfolio. In addition to these non-accrual assets, as
+75
+Table of Contents
+of December 31, 2011, we had, on a fair value basis, approximately $29.5 million of debt investments, or 5.8% of the total fair value of our portfolio, which were current with respect
+to scheduled principal and interest payments, but which were carried at less than cost. The cost of these assets as of December 31, 2011 was approximately $35.3 million, or 7.1% of the total cost of our portfolio.
+The volatile and stressed conditions of the equity and debt markets may continue for a prolonged period of time or worsen in the future.
+To the extent that recessionary conditions recur, the economy remains stagnate, any further downgrades to U.S. government’s sovereign credit rating occur, the European credit crisis continues, or the economy fails to return to pre-recession
+levels, the financial position and results of operations of certain of the middle-market companies in our portfolio could be further affected adversely, which ultimately could lead to difficulty in our portfolio companies meeting debt service
+requirements and lead to an increase in defaults. There can be no assurance that the performance of our portfolio companies will not be further impacted by economic conditions, which could have a negative impact on our future results.
+In addition, we are subject to interest rate risk. Interest rate risk is defined as the sensitivity of our current and future earnings to
+interest rate volatility, variability of spread relationships, the difference in re-pricing intervals between our assets and liabilities and the effect that interest rates may have on our cash flows. Changes in the general level of interest rates
+can affect our net interest income, which is the difference between the interest income earned on interest earning assets and our interest expense incurred in connection with our interest bearing debt and liabilities. Changes in interest rates can
+also affect, among other things, our ability to acquire and originate loans and securities and the value of our investment portfolio. Our investment income is affected by fluctuations in various interest rates, including LIBOR and prime rates. We
+regularly measure exposure to interest rate risk and determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. As of December 31, 2011, we were not a party to any hedging arrangements.
+As of December 31, 2011, approximately 96.1%, or $436.5 million (at cost) of our debt portfolio investments bore
+interest at fixed rates and approximately 3.9%, or $18.0 million (at cost) of our debt portfolio investments bore interest at variable rates, which are either Prime-based or LIBOR-based. A 200 basis point increase or decrease in the
+interest rates on our variable-rate debt investments would increase or decrease, as applicable, our investment income by approximately $0.4 million on an annual basis. All of our pooled SBA-guaranteed debentures bear interest at fixed rates.
+Our Credit Facility bears interest, subject to our election, on a per annum basis equal to (i) the applicable base rate plus 1.95% or ii) the applicable LIBOR rate plus 2.95%. The applicable base rate is equal to the greater of i) prime rate,
+ii) the federal funds rate plus 0.5% or iii) the adjusted one-month LIBOR plus 2.0%.
+Because we currently borrow, and plan to
+borrow in the future, money to make investments, our net investment income is dependent upon the difference between the rate at which we borrow funds and the rate at which we invest the funds borrowed. Accordingly, there can be no assurance that a
+significant change in market interest rates will not have a material adverse effect on our net investment income. In periods of rising interest rates, our cost of funds would increase, which could reduce our net investment income if there is not a
+corresponding increase in interest income generated by our investment portfolio.
+Related Party Transactions
+During the three years ending December 31, 2011 there were no related party transactions between Triangle Capital
+Corporation and any of its subsidiaries.
+76
+Table of Contents
+Contractual Obligations
+As of December 31, 2011, our future fixed commitments for cash payments are as follows:
+Total | 2012 | 2013 to2014 | 2015 to2016 | 2017 andThereafter
+SBA-guaranteed debentures payable | 224,237,504 | — | — | 7,037,504 | 217,200,000
+Interest due on SBA-guaranteed debentures payable | 87,908,121 | 10,651,811 | 21,316,221 | 21,345,422 | 34,594,667
+Credit facility | 15,000,000 | — | 15,000,000 | — | —
+Interest due on credit facility | 5,417 | 5,417 | — | — | —
+Unused commitments to extend credit(1) | 17,133,333 | 17,133,333 | — | — | —
+Operating lease payments(2) | 595,899 | 294,531 | 301,368 | — | —
+Total | 344,880,274 | 28,085,092 | 36,617,589 | 28,382,926 | 251,794,667
+(1) | We have commitments to extend credit, in the form of loans and additional equity contributions, to several of our portfolio companies which are undrawn as of December 31, 2011. Since these commitments may expire without being drawn upon, the total commitment amount does not necessarily represent future cash requirements, however we have chosen to present the amount of these unused commitments as obligations in this table.
+(2) | We lease our corporate office facility under an operating lease that terminates on December 31, 2013. We believe that our existing facilities will be adequate to meet our needs at least through 2012, and that we will be able to obtain additional space when, where and as needed on acceptable terms.
+Recent Developments
+In February 2012, our Board of Directors
+granted 227,631 restricted shares of our common stock to certain employees. These restricted shares had a total grant date fair value of approximately $4.3 million, which will be expensed on a straight-line basis over each respective award’s
+vesting period.
+In February 2012, we filed a prospectus supplement pursuant to which 3,700,000 shares of common stock
+were offered for sale at a price to the public of $19.00 per share. In addition, the underwriters involved were granted an overallotment option to purchase an additional 555,000 shares of our common stock at the same public offering price.
+Pursuant to this offering, all shares (including the overallotment option shares) were sold and delivered on February 13, 2012 resulting in net proceeds to us, after underwriting discounts and offering expenses, of approximately $77.1 million.
+In February 2012, we invested $6.3 million in subordinated debt with warrants of Stella Environmental Services, LLC
+(“Stella”). Stella manages waste transfer station operations. Under the terms of the investment, Stella will pay interest on the subordinated debt at a rate of 15.5% per annum.
+In February 2012, we filed a prospectus supplement pursuant to which $60.0 million in aggregate principal amount of 7.00% senior
+unsecured notes due 2019 were offered for sale to the public. The notes will mature on March 15, 2019, and may be redeemed in whole or in part at any time or from time to time at the Company’s option on or after March 15, 2015. The
+notes will bear interest at a rate of 7.00% per year payable quarterly on March 15, June 15, September 15 and December 15 of each year, beginning June 15, 2012. We also granted the underwriters a 30-day option
+to purchase up to an additional $9.0 million in aggregate principal amount of notes to cover overallotments, if any. Pursuant to this offering, the securities were sold and delivered on March 2, 2012 resulting in net proceeds to us, after
+underwriting discounts and offering expenses, of approximately $57.9 million.
+77
+Table of Contents
+In March 2012, we invested $12.0 million in first lien debt and equity of United Allergy
+Labs (“UAL”). UAL tests for and treats allergies using immunotherapy. Under the terms of the investment, UAL will pay interest on the debt at a rate of 14.0% per annum.
+In March 2012, we prepaid $10.4 million in SBA guaranteed debentures that had a weighted average interest rate of 6.2%.
+Item 7A. 

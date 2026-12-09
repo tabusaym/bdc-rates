@@ -1,0 +1,38 @@
+# TINY 10-Q period 2013-06-30 filed 2013-08-09 acc 0001144204-13-044081
+Quantitative and Qualitative
+Disclosures About Market Risk.
+Our business activities
+contain elements of risk. We consider the principal types of market risk to be interest rate risk and foreign currency risk. Although
+we are risk-seeking rather than risk-averse in our investments, we consider the management of risk to be essential to our business.
+Interest Rate Risk
+Interest rate sensitivity
+refers to the change in earnings that may result from changes in the level of interest rates. Because we have historically funded
+a portion of our venture debt investments with borrowings, our net investment income will be affected by the difference between
+the rate at which we invest and the rate at which we borrow. Our borrowings under our credit facility bear interest, at our option,
+based on either (a) LIBOR plus 1.25 percent or (2) the higher of the federal funds rate plus 50 basis points or the U.S. prime
+rate. The interest rates are fixed for the interest period selected. However, these interest periods renew approximately every
+three months. Therefore, variations in interest rates affect the rates at which we can borrow and may increase our interest expense
+during any given period. Additionally, in the future, we may fund a portion of our equity investments with borrowings. As a result,
+there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net
+investment income in future quarters. At June 30, 2013, we had no debt outstanding.
+93
+We may also invest
+in both short- and long-term U.S. government and agency securities. To the extent that we invest in short- and long-term U.S. government
+and agency securities, changes in interest rates result in changes in the value of these obligations that result in an increase
+or decrease of our net asset value. The level of interest rate risk exposure at any given point in time depends on the market environment,
+the expectations of future price and market movements, and the quantity and duration of long-term U.S. government and agency securities
+held by the Company, and it will vary from period to period. If the average interest rate on U.S. government securities at June
+30, 2013, were to increase by 25, 75 and 150 basis points, the average value of these securities held by us at June 30, 2013, would
+decrease by approximately $35,000, $105,000 and $210,000, respectively, and the portion of our net asset value attributable to
+such securities would decrease correspondingly.
+In addition, market
+interest rates for high-yield corporate debt are an input in determining value of our investments in debt securities of privately
+held and publicly traded companies. Significant changes in these market rates could affect the value of our debt securities as
+of the date of measurement of value. Our investment income could be adversely affected should such debt securities include floating
+interest rates. We do not currently have any investments in debt securities with floating interest rates.
+Foreign Currency Risk
+Most of our investments
+are denominated in U.S. dollars. We currently have one investment denominated in Canadian dollars. We are exposed to foreign currency
+risk related to potential changes in foreign currency exchange rates. The potential loss in fair value on this investment resulting
+from a 10 percent adverse change in quoted foreign currency exchange rates is $489,547 at June 30, 2013.
+

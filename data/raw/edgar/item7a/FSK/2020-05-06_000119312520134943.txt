@@ -1,0 +1,56 @@
+# FSK 10-Q period 2020-03-31 filed 2020-05-06 acc 0001193125-20-134943
+Quantitative and Qualitative Disclosures About Market Risk.
+Interest Rate Risk
+We are subject to financial market risks, including
+changes in interest rates. As of March 31, 2020, 65.4% of our portfolio investments (based on fair value) were debt investments paying variable interest rates and 12.1% were debt investments paying fixed interest rates while 12.5%
+were other income producing investments, 6.1% consisted of non-income producing investments, and the remaining 3.9% consisted of investments on non-accrual status.
+A rise in the general level of interest rates can be expected to lead to higher interest rates applicable to any variable rate investments we hold and to declines in the value of any fixed rate investments we hold. However, many of our variable rate
+investments provide for an interest rate floor, which may prevent our interest income from increasing until benchmark interest rates increase beyond a threshold amount. To the extent that a substantial portion of our investments may be in variable
+rate investments, an increase in interest rates beyond this threshold would make it easier for us to meet or exceed the hurdle rate applicable to the subordinated incentive fee on income, and may result in a substantial increase in our net
+investment income and to the amount of incentive fees payable to the Advisor with respect to our increased pre-incentive fee net investment income. In recent weeks, the U.S. Federal Reserve and other central
+banks have reduced certain interest rates in response to the COVID-19 pandemic and market conditions. A prolonged reduction in interest rates may reduce our net investment income.
+Pursuant to the terms of the CCT Tokyo Funding Credit Facility, Locust Street Funding Credit Facility, Senior Secured Revolving Credit
+Facility and the 2019-1 Notes, we borrow at a floating rate based on a benchmark interest rate. Under the indentures governing the 4.750% notes, the 5.000% notes, the 4.625% notes and the 4.125% notes, we pay
+interest to the holders of such notes at a fixed rate. To the extent that any present or future credit facilities or other financing arrangements that we or any of our subsidiaries enter into are based on a floating interest rate, we will be subject
+to risks relating to changes in market interest rates. In periods of rising interest rates when we or our subsidiaries have such debt outstanding, or financing arrangements in effect, our interest expense would increase, which could reduce our net
+investment income, especially to the extent we hold fixed rate investments.
+The following table shows the effect over a twelve
+month period of changes in interest rates on our interest income, interest expense and net interest income, assuming no changes in the composition of our investment portfolio, including the accrual status of our investments, and our financing
+arrangements in effect as of March 31, 2020 (dollar amounts are presented in millions):
+Basis Point Change in Interest Rates | Increase(Decrease)in InterestIncome(1) | Increase(Decrease)in InterestExpense | Increase(Decrease) inNet InterestIncome | PercentageChange in NetInterest Income
+Down 100 basis points | (20 | (27 | 7 | 1.9
+No change | — | — | — | —
+Up 100 basis points | 46 | 27 | 19 | 5.3
+Up 300 basis points | 142 | 81 | 61 | 16.8
+Up 500 basis points | 239 | 135 | 104 | 28.7
+(1) | Assumes no defaults or prepayments by portfolio companies over the next twelve months.
+We expect that our long-term investments will be financed primarily with equity and debt. If deemed prudent, we may use interest rate risk
+management techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act. Adverse developments resulting from changes in
+interest rates or hedging transactions could have a material adverse effect on our business, financial condition and results of operations. During the three months ended March 31, 2020 and 2019, we did not engage in interest rate hedging
+activities.
+Foreign Currency Risk
+From time to time, we may make investments that are denominated in a foreign currency that are subject to the effects of exchange rate movements between the foreign currency of each such investment and
+the U.S. dollar, which may affect future fair values and cash flows, as well as amounts translated into U.S. dollars for inclusion in our consolidated financial statements.
+The table below presents the effect that a 10% immediate, unfavorable change in the foreign currency exchange rates (i.e. strengthening of the U.S. dollar) would have on the fair value of our investments
+denominated in foreign currencies as of March 31, 2020, by foreign currency, all other valuation assumptions remaining constant. In addition, the table below presents the par value of our investments denominated in foreign currencies and the
+notional amount of foreign currency forward contracts in local currency in place as of March 31, 2020 to hedge against foreign currency risks.
+87
+Table of Contents
+Investments Denominated in Foreign CurrenciesAs of March 31, 2020 | Economic HedgingAs of March 31, 2020
+Cost in LocalCurrency | Costin US$ | Fair Value | Reduction in FairValue as ofMarch 31, 2020if 10% AdverseChange in ExchangeRate(1) | Net ForeignCurrency HedgeAmount inLocal Currency | Net ForeignCurrency HedgeAmount in U.S.Dollars
+Australian Dollars | A$ | 20.4 | 12.5 | 5.2 | 0.5 | — | —
+British Pound Sterling | £ | 136.1 | 169.5 | 158.8 | 15.9 | £ | 18.8 | 26.2
+Canadian Dollars | C$ | 76.4 | 54.1 | 49.4 | 4.9 | — | —
+Euros | € | 361.4 | 398.1 | 235.9 | 23.6 | € | 1.3 | 1.7
+Swedish Kronor | kr | 149.6 | 15.1 | 0.2 | 0.0 | — | —
+Total | 649.3 | 449.5 | 44.9 | 27.9
+(1) | Excludes effect, if any, of any foreign currency hedges.
+As illustrated in the table above, we use derivative instruments from time to time, including foreign currency forward contracts and cross
+currency swaps, to manage the impact of fluctuations in foreign currency exchange rates. In addition, we have the ability to borrow in foreign currencies under our Senior Secured Revolving Credit Facility, which provides a natural hedge with regard
+to changes in exchange rates between the foreign currencies and U.S. dollar and reduces our exposure to foreign exchange rate differences. We are typically a net receiver of these foreign currencies as related for our international investment
+positions, and, as a result, our investments denominated in foreign currencies, to the extent not hedged, benefit from a weaker U.S. dollar and are adversely affected by a stronger U.S. dollar.
+As of March 31, 2020, the net contractual amount of our foreign currency forward contracts totaled $27.9, all of which related to
+hedging of our foreign currency denominated debt investments. As of March 31, 2020, we had outstanding borrowings denominated in foreign currencies of €191, CAD $67, £127 and A$8 under our Senior Secured Revolving Credit Facility.
+In addition, we may have risk regarding portfolio valuation. See “Item 2. Management’s Discussion and Analysis of
+Financial Condition and Results of Operations—Critical Accounting Policies—Valuation of Portfolio Investments.”
+

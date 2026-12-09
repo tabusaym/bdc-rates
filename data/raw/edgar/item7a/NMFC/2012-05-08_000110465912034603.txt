@@ -1,0 +1,15 @@
+# NMFC 10-Q period 2012-03-31 filed 2012-05-08 acc 0001104659-12-034603
+Quantitative and Qualitative Disclosures About Market Risk
+NMF Holdings is subject to certain financial market risks, such as interest rate fluctuations. During the three months ended March 31, 2012, certain of the loans held in the Operating Company’s portfolio had floating interest rates. Interest rates on the loans held within the Operating Company’s portfolio of investments are typically based on floating LIBOR, with many of these assets also having a LIBOR floor. Additionally, the Operating Company’s senior secured revolving credit facilities are also subject to floating interest rates and are currently paid based on 1-month floating LIBOR rates.
+The following table estimates the potential changes in net cash flow generated from interest income and expenses, should interest rates increase by 100, 200 or 300 basis points, or decrease by 25 basis points. Interest income is calculated as revenue from interest generated from the Operating Company’s portfolio of investments held on March 31, 2012. Interest expense is calculated based on the terms of the Operating Company’s two outstanding revolving credit facilities. For the Operating Company’s floating rate credit facilities, NMF Holdings uses the outstanding balance as of March 31, 2012. Interest expense on the Operating Company’s floating rate credit facilities are calculated using the interest rate as of March 31, 2012, adjusted for the hypothetical changes in rates, as shown below. The base interest rate case assumes the rates on the Operating Company’s portfolio investments remain unchanged from the actual effective interest rates as of March 31, 2012. These hypothetical calculations are based on a model of the investments in our portfolio, held as of March 31, 2012, and are only adjusted for assumed changes in the underlying base interest rates.
+Actual results could differ significantly from those estimated in the table.
+Change in Interest Rates | Estimated Percentage Change in Interest Income Net of Interest Expense (unaudited)
+–25 Basis Points | 1.32
+Base Interest Rate | —
++100 Basis Points | (4.56 | )%
++200 Basis Points | 0.04
++300 Basis Points | 7.01
+64
+Table of Contents
+The Operating Company was not exposed to any foreign currency exchange risks as of March 31, 2012.
+

@@ -1,0 +1,26 @@
+# MSIF 10-Q period 2012-09-30 filed 2012-11-14 acc 0001144204-12-062771
+Quantitative and Qualitative Disclosures about Market
+Risk
+We are subject to financial market risks, in particular changes
+in interest rates. Changes in interest rates may affect both our cost of
+funding and our interest income from portfolio investments.
+Our investment income will be affected by changes in various interest rates, including LIBOR and prime rates, to the extent any
+of our debt investments include floating interest rates. As of September 30, 2012, approximately 73% of our portfolio investments
+(based on cost) contained variable interest rates. A rise in the general level of interest rates can be expected to lead to higher
+interest rates applicable to any variable rate investments we hold and to declines in the value of any fixed rate investments we
+hold. At September 30, 2012, based on our applicable levels of floating-rate debt investments, and assuming no changes to our investment
+portfolio, a 1% upward or downward change in interest rates for the next twelve months would change decrease or increase our interest
+income from debt investments by approximately $122,000.
+Pursuant to the terms of the Credit Facility which we maintain
+with Capital One, we currently borrow at a floating rate based on LIBOR. Given our current level of borrowing ($7 million), a 1%
+upward or downward change in interest rates for the next twelve months would increase or decrease our interest expense by approximately
+$70,000.We expect any future credit facilities, total return swap agreements or other financing arrangements that we may enter
+into will also be based on a floating interest rate. As a result, we are subject to risks relating to changes in market interest
+rates. In periods of rising interest rates when we have debt outstanding or swap agreements in effect, our interest expense would
+increase, which could reduce our net investment income, especially to the extent we hold fixed rate investments.
+If deemed prudent, we may use interest rate risk management
+techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may include various interest rate
+hedging activities to the extent permitted by the 1940 Act. Adverse developments resulting from changes in interest rates or hedging
+transactions could have a material adverse effect on our business, financial condition and results of operations. As of September
+30, 2012, we had not entered into any interest rate hedging arrangements.
+

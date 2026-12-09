@@ -1,0 +1,20 @@
+# SUNS 10-Q period 2012-03-31 filed 2012-05-01 acc 0001193125-12-201290
+Quantitative and Qualitative Disclosure about Market Risk
+We are subject to financial market risks, including changes in interest rates. During the period ended March 31, 2012, certain of the loans in our portfolio had floating interest rates. Interest
+rates on these types of loans are typically based on floating LIBOR and reset to current market rates every one to six months. A change in interest rates would not have a material effect on our net investment income. However, we may hedge against
+interest rate fluctuations from time-to-time by using standard hedging instruments such as futures, options, swaps, caps and forward contracts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse
+changes in interest rates, they may also limit our ability to participate in the benefits of higher interest rates with respect to our portfolio of investments. During the three months ended March 31, 2012, we did not engage in interest rate
+hedging activities.
+The following table quantifies the potential changes in interest income should interest rates increase by
+100 or 200 basis points or decrease by 25 basis points. Investment income is calculated as revenue from loans and other lending investments held at March 31, 2012. The base interest rate case assumes the rates on our portfolio investments
+remain as they were on March 31, 2012. All of the hypothetical calculations are based on a model of our portfolio for the twelve months subsequent to March 31, 2012 and assume no change to any input other than the underlying base interest
+rates.
+33
+Table of Contents
+Actual results could differ significantly from those estimated in the table.
+Change in Interest Rates | EstimatedPercentage Changein Interest IncomeNet of InterestExpense (unaudited)
+-25 Basis Points | 0.25
+Base Interest Rate | 0.00
++100 Basis Points | (0.85 | %)
++200 Basis Points | 8.92
+

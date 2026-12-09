@@ -1,0 +1,14 @@
+# BKCC 10-Q period 2019-03-31 filed 2019-05-01 acc 0001564590-19-014797
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. At March 31, 2019, 70% of our debt investments, at fair value, bore interest based on floating rates, such as LIBOR, the Federal Funds Rate or the Prime Rate. The interest rates on such investments generally reset by reference to the current market index after one to six months. Of those floating rate debt investments, 91% contained an interest rate floor. Floating rate investments subject to a floor generally reset by reference to the current market index after one to six months only if the index exceeds the floor. Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Since we fund a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. The Company’s Credit Facility bears interest at variable rates with no interest rate floors, while our 2022 Convertible Notes bears interest at a fixed rate. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+The following table shows the approximate annual impact on net investment income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) to our debt portfolio and outstanding borrowings as of March 31, 2019, assuming no changes to our investment and borrowing structure:
+Net Investment Income(1) | Net Investment Income Per Share(1)
+Basis Point Change ($ in millions, except per share data)
+Up 400 basis points | 10.6 | 0.15
+Up 300 basis points | 8.0 | 0.12
+Up 200 basis points | 5.3 | 0.08
+Up 100 basis points | 2.7 | 0.04
+Down 100 basis points | (2.7 | (0.04
+(1) | Excludes the impact of incentive management fees based on income
+While hedging activities may help to insulate us against adverse changes in interest rates, they also may limit our ability to participate in the beneficial interest rates with respect to our portfolio of investments. There can be no assurance that we will be able to effectively hedge our interest rate risk. During the three months ended March 31, 2019 and 2018, we did not engage in any interest rate hedging activity.
+

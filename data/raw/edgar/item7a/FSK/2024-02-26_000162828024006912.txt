@@ -1,0 +1,42 @@
+# FSK 10-K period 2023-12-31 filed 2024-02-26 acc 0001628280-24-006912
+Quantitative and Qualitative Disclosures About Market Risk.
+Interest Rate Risk
+We are subject to financial market risks, including changes in interest rates. As of December 31, 2023, 66.0% of our portfolio investments (based on fair value) were debt investments paying variable interest rates and 7.9% were debt investments paying fixed interest rates while 15.2% were other income producing investments, 5.4% consisted of non-income producing investments, and the remaining 5.5% consisted of investments on non-accrual status. A rise in the general level of interest rates can be expected to lead to higher interest rates applicable to any variable rate investments we hold and to declines in the value of any fixed rate investments we hold. However, many of our variable rate investments provide for an interest rate floor, which may prevent our interest income from increasing until benchmark interest rates increase beyond a threshold amount. To the extent that a substantial portion of our investments may be in variable rate investments, an increase in interest rates beyond this threshold would make it easier for us to meet or exceed the hurdle rate applicable to the subordinated incentive fee on income, and may result in a substantial increase in our net investment income and to the amount of incentive fees payable to the Adviser with respect to our increased pre-incentive fee net
+63
+Table of Contents
+investment income. Previously, the U.S. Federal Reserve and other central banks have reduced certain interest rates in response to the COVID-19 pandemic and market conditions. A prolonged reduction in interest rates may reduce our net investment income.
+Pursuant to the terms of the Ambler Credit Facility, CCT Tokyo Funding Credit Facility, Darby Creek Credit Facility, Meadowbrook Run Credit Facility, Senior Secured Revolving Credit Facility and the CLO-1 Notes, we borrow at a floating rate based on a benchmark interest rate. Under the indentures governing the 4.625% notes, the 1.650% notes, the 4.125% notes, the 4.250% notes, the 8.625% notes, the 3.400% notes, the 2.625% notes, the 3.250% notes, the 3.125% notes and the 7.875% notes, we pay interest to the holders of such notes at a fixed rate. To the extent that any present or future credit facilities or other financing arrangements that we or any of our subsidiaries enter into are based on a floating interest rate, we will be subject to risks relating to changes in market interest rates. In periods of rising interest rates when we or our subsidiaries have such debt outstanding, or financing arrangements in effect, our interest expense would increase, which could reduce our net investment income, especially to the extent we hold fixed rate investments.
+The following table shows the effect over a twelve month period of changes in interest rates on our interest income, interest expense and net interest income, assuming no changes in the composition of our investment portfolio, including the accrual status of our investments, and our financing arrangements in effect as of December 31, 2023 (dollar amounts are presented in millions):
+Basis Point Change in Interest Rates | Increase(Decrease)in InterestIncome(1) | Increase(Decrease)in InterestExpense | Increase(Decrease) inNet InterestIncome | PercentageChange in NetInterest Income
+Down 100 basis points | $(98) | $(31) | $(67) | (7.0)%
+Down 50 basis points | (49) | (15) | (34) | (3.6)%
+Up 50 basis points | 49 | 15 | 34 | 3.6%
+Up 100 basis points | 98 | 31 | 67 | 7.0%
+Up 150 basis points | 147 | 46 | 101 | 10.6%
+Up 200 basis points | 196 | 62 | 134 | 14.1%
+Up 250 basis points | 245 | 77 | 168 | 17.7%
+_______________
+(1)Assumes no defaults or prepayments by portfolio companies over the next twelve months.
+We expect that our long-term investments will be financed primarily with equity and debt. If deemed prudent, we may use interest rate risk management techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act. Adverse developments resulting from changes in interest rates or hedging transactions could have a material adverse effect on our business, financial condition and results of operations. During the years ended December 31, 2023, 2022 and 2021 we did not engage in interest rate hedging activities.
+Foreign Currency Risk
+From time to time, we may make investments that are denominated in a foreign currency that are subject to the effects of exchange rate movements between the foreign currency of each such investment and the U.S. dollar, which may affect future fair values and cash flows, as well as amounts translated into U.S. dollars for inclusion in our consolidated financial statements.
+The table below presents the effect that a 10% immediate, unfavorable change in the foreign currency exchange rates (i.e. strengthening of the U.S. dollar) would have on the fair value of our investments denominated in foreign currencies as of December 31, 2023, by foreign currency, all other valuation assumptions remaining constant. In addition, the table below presents the par value of our investments denominated in foreign currencies and the notional amount of foreign currency forward contracts in local currency in place as of December 31, 2023 to hedge against foreign currency risks.
+64
+Table of Contents
+Investments Denominated in Foreign CurrenciesAs of December 31, 2023 | Economically HedgedAs of December 31, 2023
+Cost in Local Currency | Cost in US$ | Fair Value | Reduction in Fair Value as of December 31, 2023 if 10% Adverse Change in Exchange Rate(1) | Net Foreign Currency Hedge Amount in Local Currency | Net Foreign Currency Hedge Amount in U.S. Dollars
+Australian Dollars | A$ | 52.6 | 35.9 | 34.3 | 3.4 | A$ | 12.8 | 8.8
+British Pounds Sterling | £ | 113.8 | 145.0 | 145.4 | 14.5 | £ | 36.7 | 46.8
+Canadian Dollars | C$ | 2.6 | 2.0 | 2.0 | 0.2 | C$ | 1.1 | 0.8
+Euros | € | 441.9 | 488.8 | 358.7 | 35.9 | € | — | —
+Icelandic Krona | ISK | 1,384.2 | 10.2 | 9.8 | 1.0 | ISK | — | —
+Swedish Krona | SEK | 1,587.2 | 157.9 | 135.8 | 13.6 | SEK | 1,115.8 | 111.1
+Total | 839.8 | 686.0 | 68.6 | 167.5
+_______________
+(1)Excludes effect, if any, of any foreign currency hedges.
+As illustrated in the table above, we use derivative instruments from time to time, including foreign currency forward contracts and cross currency swaps, to manage the impact of fluctuations in foreign currency exchange rates. In addition, we have the ability to borrow in foreign currencies under our Senior Secured Revolving Credit Facility, which provides a natural hedge with regard to changes in exchange rates between the foreign currencies and U.S. dollar and reduces our exposure to foreign exchange rate differences. We are typically a net receiver of these foreign currencies as related for our international investment positions, and, as a result, our investments denominated in foreign currencies, to the extent not hedged, benefit from a weaker U.S. dollar and are adversely affected by a stronger U.S. dollar.
+As of December 31, 2023, the net contractual amount of our foreign currency forward contracts totaled $167.5, all of which related to hedging of our foreign currency denominated debt investments. As of December 31, 2023, we had outstanding borrowings denominated in foreign currencies of €356, CAD4, £88 and AUD38 under our Senior Secured Revolving Credit Facility.
+In addition, we may have risk regarding portfolio valuation. See “Item 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies—Valuation of Portfolio Investments.”
+65
+Table of Contents
+

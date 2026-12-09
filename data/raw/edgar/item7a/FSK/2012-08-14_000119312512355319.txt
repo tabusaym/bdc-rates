@@ -1,0 +1,33 @@
+# FSK 10-Q period 2012-06-30 filed 2012-08-14 acc 0001193125-12-355319
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates. As of June 30, 2012, approximately
+27.5% of our portfolio investments (based on fair value) paid fixed interest rates, approximately 2.0% were non-income producing and the remainder paid variable interest rates. A rise in the general level of
+77
+Table of Contents
+interest rates can be expected to lead to higher interest rates applicable to any variable rate investments we hold and to declines in the value of any fixed rate investments we hold. To the
+extent that a majority of our investments may be in variable rate investments, an increase in interest rates would make it easier for us to meet or exceed the hurdle rate for the subordinated incentive fee on income payable to FB Advisor, and may
+result in a substantial increase in our net investment income and to the amount of incentive fees payable to FB Advisor with respect to our increased pre-incentive fee net investment income.
+Pursuant to the terms of the Broad Street credit facility and the Walnut Street credit facility, Broad Street and Walnut Street,
+respectively, borrow at a floating rate based on LIBOR. Under the terms of the TRS between Arch Street and Citibank, Arch Street pays fees to Citibank at a floating rate based on LIBOR in exchange for the right to receive the economic benefit of a
+pool of loans having a maximum notional amount of $615,000. Pursuant to the terms of the financing arrangement with JPM, borrowings under the Revolving Credit Agreement, pricing of repurchase transactions under the JPM Facility and interest on the
+Class A Notes are all subject to a floating rate based on LIBOR. We expect that any future credit facilities, total return swap agreements or other financing arrangements that we or any of our subsidiaries may enter into will also be based on a
+floating interest rate. As a result, we are subject to risks relating to changes in market interest rates. In periods of rising interest rates when we or our subsidiaries have debt outstanding or swap agreements in effect, our interest expense would
+increase, which could reduce our net investment income, especially to the extent we hold fixed rate investments.
+The
+following table shows the effect over a twelve month period of changes in interest rates on our interest income, interest expense and net interest income, assuming no changes in our investment portfolio and borrowing arrangements in effect as of
+June 30, 2012:
+LIBOR Basis Point Change | Increase(Decrease)in InterestIncome(1) | Increase(Decrease)in InterestExpense | Increase(Decrease) inNet InterestIncome | PercentageChange in NetInterest Income
+Down 50 basis points | 1,136 | (3,964 | 5,100 | 1.7
+Current LIBOR | — | — | — | —
+Up 100 basis points | (28 | 7,930 | (7,958 | (2.7 | )%
+Up 300 basis points | 17,949 | 15,859 | 2,090 | 0.7
+Up 500 basis points | 76,969 | 39,647 | 37,322 | 11.0
+(1) | Includes the net effect of the change in interest rates on the unrealized appreciation (depreciation) on the TRS. Pursuant to the TRS, Arch Street receives from Citibank all interest payable in respect of the loans included in the TRS and pays to Citibank interest at a rate equal to one-month LIBOR + 1.27% per annum on the full notional amount of loans subject to the TRS. As of June 30, 2012, all of the loans underlying the TRS paid variable interest rates. Assumes no defaults or prepayments by portfolio companies over the next twelve months.
+We expect that our long-term investments will be financed primarily with equity and debt. If deemed prudent, we may use interest rate risk management techniques in an effort to minimize our exposure to
+interest rate fluctuations. These techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act. Adverse developments resulting from changes in interest rates or hedging transactions could have a material
+adverse effect on our business, financial condition and results of operations. During the six months ended June 30, 2012 and 2011, we did not engage in interest rate hedging activities.
+In addition, we may have risk regarding portfolio valuation. See “Item 2. Management’s Discussion and Analysis of Financial
+Condition and Results of Operations—Critical Accounting Policies—Valuation of Portfolio Investments.”
+78
+Table of Contents
+

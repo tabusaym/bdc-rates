@@ -1,0 +1,20 @@
+# GLAD 10-Q period 2011-06-30 filed 2011-08-03 acc 0000950123-11-072245
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK.
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange
+rates, commodity prices, equity prices and other market changes that affect market sensitive
+instruments. The primary risk we believe we are exposed to is interest rate risk. While we expect
+that ultimately approximately 20% of the loans in our portfolio will be made at fixed rates, with
+approximately 80% made at variable rates or variables rates with a floor mechanism, all of our
+variable-rate loans have rates associated with either the current LIBOR or Prime Rate. At June 30,
+2011, our portfolio, at cost, consisted of the following breakdown in relation to all outstanding
+debt investments:
+85.6% | variable rates with a floor and no ceiling
+6.5% | variable rates without a floor or ceiling
+7.9% | fixed rate
+100.0% | total
+Our Credit Facility has a variable rate based on LIBOR with a 1.5% floor. If LIBOR increases, we
+could be subject to increased borrowing costs. There have been no material changes in the
+quantitative and qualitative market risk disclosures for the nine months ended June 30, 2011 from
+those disclosed in our Annual Report on Form 10-K for the fiscal year ended September 30, 2010, as
+filed with the SEC on November 22, 2010.
+

@@ -1,0 +1,29 @@
+# MAIN 10-K period 2022-12-31 filed 2023-02-24 acc 0001396440-23-000035
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates, and changes in interest rates may affect both our interest expense on the debt outstanding under our Credit Facilities and our interest income from portfolio investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks. Our investment income will be affected by changes in various interest rate indices, including LIBOR, SOFR and Prime rates, to the extent that any debt investments include floating interest rates. See Risk Factors—Risks Related to our Investments — The interest rates of some of our investments are priced using a spread over LIBOR, which will be phased out in the future., Risk Factors — Risks Related to our Business and Structure — We are subject to risks associated with the interest rate environment and changes in interest rates will affect our cost of capital, net investment income and the value of our investments. and Risk Factors — Risks Related to Leverage — Because we borrow money, the potential for gain or loss on amounts invested in us is magnified and may increase the risk of investing in us. included in Item 1A. Risk Factors of this Annual Report on Form 10-K for more information regarding risks associated with our debt investments and borrowings that utilize LIBOR, SOFR or Prime as a reference rate.
+The majority of our debt investments are made with either fixed interest rates or floating rates that are subject to contractual minimum interest rates for the term of the investment. As of December 31, 2022, 73% of our debt Investment Portfolio (at cost) bore interest at floating rates, 92% of which were subject to contractual minimum interest rates. As of December 31, 2022, 70% of our debt obligations bore interest at fixed rates. Our interest expense will be affected by changes in the published SOFR rate in connection with our Credit Facilities; however, the interest rates on our outstanding SBIC debentures, May 2024 Notes, July 2026 Notes and December 2025 Notes which collectively comprise the majority of our outstanding debt, are fixed for the life of such debt. As of December 31, 2022, we had not entered into any interest rate hedging arrangements. Due to our limited use of derivatives, we have claimed an exclusion from the definition of the term “commodity pool operator” under the Commodity Exchange Act and, therefore, are not subject to registration or regulation as a pool operator under such Act. The Company intends to operate as a “limited derivatives user” under Rule 18f-4 under the 1940 Act.
+63
+Table of contents
+The following table shows the approximate annualized increase or decrease in the components of net investment income due to hypothetical base rate changes in interest rates, assuming no changes in our investments and borrowings as of December 31, 2022.
+Basis Point Change | Increase(Decrease)in InterestIncome | (Increase)Decreasein InterestExpense | Increase(Decrease) in NetInvestmentIncome | Increase(Decrease) in NetInvestmentIncome per Share
+(dollars in thousands, except per share amounts)
+(200) | (46,771) | 12,747 | (34,024) | (0.43)
+(175) | (41,022) | 11,230 | (29,792) | (0.38)
+(150) | (35,273) | 9,712 | (25,561) | (0.33)
+(125) | (29,524) | 8,195 | (21,329) | (0.27)
+(100) | (23,775) | 6,677 | (17,098) | (0.22)
+(75) | (18,026) | 5,160 | (12,866) | (0.16)
+(50) | (12,277) | 3,642 | (8,635) | (0.11)
+(25) | (6,528) | 2,125 | (4,403) | (0.06)
+25 | 4,992 | (911) | 4,081 | 0.05
+50 | 10,720 | (2,428) | 8,292 | 0.11
+75 | 16,469 | (3,946) | 12,523 | 0.16
+100 | 22,218 | (5,463) | 16,755 | 0.21
+125 | 27,967 | (6,981) | 20,986 | 0.27
+150 | 33,716 | (8,498) | 25,218 | 0.32
+175 | 39,465 | (10,016) | 29,449 | 0.38
+200 | 45,214 | (11,533) | 33,681 | 0.43
+Although we believe that this analysis is indicative of the impact of interest rate changes to our Net Investment Income as of December 31, 2022, the analysis does not take into consideration future changes in the credit market, credit quality or other business or economic developments that could affect our Net Investment Income. Accordingly, we can offer no assurances that actual results would not differ materially from the analysis above. The hypothetical results assume that all LIBOR, SOFR and Prime rate changes would be effective on the first day of the period. However, the contractual LIBOR, SOFR and Prime rate reset dates would vary throughout the period. The majority of our investments are based on contracts which reset quarterly, while our Credit Facilities reset monthly. The hypothetical results would also be impacted by the changes in the amount of debt outstanding under our Credit Facilities (with an increase (decrease) in the debt outstanding under the Credit Facilities resulting in an (increase) decrease in the hypothetical interest expense).
+64
+Table of Contents
+

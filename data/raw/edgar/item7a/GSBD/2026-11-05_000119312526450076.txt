@@ -1,0 +1,23 @@
+# GSBD 10-Q period 2026-09-30 filed 2026-11-05 acc 0001193125-26-450076
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, most significantly changes in interest rates. Interest rate sensitivity refers to the change in our earnings that may result from changes in the level of interest rates. Because we expect to fund a portion of our investments with borrowings, our net investment income is expected to be affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, we can offer no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+As of September 30, 2026 and December 31, 2025, on a fair value basis, approximately 1.8% and 0.6% of our performing debt investments bore interest at a fixed rate (including income producing preferred stock investments), and approximately 98.2% and 99.4% of our performing debt investments bore interest at a floating rate. Our borrowings under our Revolving Credit Facility bear interest at a floating rate and our 2027 Notes, 2029 Notes and 2030 Notes bear interest at a fixed rate. We have entered into interest rate swaps in an effort to help mitigate the impact of changes in market interest rates on our net asset value.
+We regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities.
+Based on our September 30, 2026 and December 31, 2025 Consolidated Statements of Assets and Liabilities, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure. The table is not impacted by investments that are non-income producing, investments that are on non-accrual status, and assets and liabilities that are non-interest rate sensitive. Although we believe that this analysis is indicative of our sensitivity to interest rate changes as of September 30, 2026 and December 31, 2025, it does not adjust for potential changes in credit markets or the credit quality of our investments that could affect net income. Changes in interest rate risk exposure are primarily driven by changes in the size and composition of our investment portfolio and borrowing structure, as well as changes in the reference rates applicable to our performing debt investments (excluding investments on non-accrual status).
+As of September 30, 2026 | As of December 31, 2025
+Basis Point Change | InterestIncome | InterestExpense | NetIncome | InterestIncome | InterestExpense | NetIncome
+($ in millions)
+Up 300 basis points | 65.11 | (40.38 | 24.73 | 76.13 | (34.64 | 41.49
+Up 200 basis points | 43.41 | (26.92 | 16.49 | 50.75 | (23.09 | 27.66
+Up 100 basis points | 21.70 | (13.46 | 8.24 | 25.38 | (11.55 | 13.83
+Up 75 basis points | 16.28 | (10.10 | 6.18 | 19.03 | (8.66 | 10.37
+Up 50 basis points | 10.85 | (6.73 | 4.12 | 12.69 | (5.77 | 6.92
+Up 25 basis points | 5.43 | (3.37 | 2.06 | 6.34 | (2.89 | 3.45
+Down 25 basis points | (5.43 | 3.37 | (2.06 | (6.34 | 2.89 | (3.45
+Down 50 basis points | (10.84 | 6.73 | (4.11 | (12.63 | 5.77 | (6.86
+Down 75 basis points | (16.19 | 10.10 | (6.09 | (18.90 | 8.66 | (10.24
+Down 100 basis points | (21.53 | 13.46 | (8.07 | (25.17 | 11.55 | (13.62
+Down 200 basis points | (42.88 | 26.92 | (15.96 | (50.15 | 23.09 | (27.06
+Down 300 basis points | (63.88 | 40.38 | (23.50 | (69.24 | 34.64 | (34.60
+We have and may in the future hedge against interest rate fluctuations by using standard hedging instruments such as additional interest rate swaps, futures, options and forward contracts, subject to the requirements of the Investment Company Act, applicable CFTC regulations and in a manner consistent with SEC guidance. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in benefits of lower interest rates with respect to our portfolio of investments with fixed interest rates.
+

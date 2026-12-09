@@ -1,0 +1,47 @@
+# MRCC 10-K period 2021-12-31 filed 2022-03-03 acc 0001104659-22-029481
+QUANTITATIVE AND QUALITATIVE DISCLOSURES
+ABOUT MARKET RISK
+We are subject to financial market risks, including
+changes in interest rates and the valuations of our investment portfolio. Uncertainty with respect to the economic effects of the COVID-19
+outbreak has introduced significant volatility in the financial markets, and the effects of this volatility could materially impact our
+market risks. For additional information concerning the COVID-19 pandemic and its potential impact on our business and our operating
+results, see Part I, Item 1A. Risk Factors, “Risk Factors – Risks Relating to Our Business and Structure –
+The COVID-19 pandemic has caused severe disruptions in the global economy, which has had, and may continue to have, a negative impact
+on our portfolio companies and our business and operations.”
+The majority of the loans in our portfolio have
+floating interest rates, and we expect that our loans in the future may also have floating interest rates. These loans are usually based
+on a floating LIBOR or SOFR and typically have interest rate re-set provisions that adjust applicable interest rates under such loans
+to current market rates on a monthly or quarterly basis. The majority of the loans in our current portfolio have interest rate floors
+which will effectively convert the loans to fixed rate loans in the event interest rates decrease. In addition, our revolving credit facility
+has a floating interest rate provision, whereas our SBA debentures and the 2026 Notes have fixed interest rates until maturity. We expect
+that other credit facilities into which we may enter in the future may also have floating interest rate provisions. See “Risk Factors
+– Risks Relating to Our Business and Structure – The interest rates of our revolving credit facility and loans to our portfolio
+companies that extend beyond 2023 might be subject to change based on recent regulatory changes” for more information regarding
+risks associated with our portfolio loans and borrowings that utilize LIBOR as a reference rate.
+Assuming that the consolidated statement of assets
+and liabilities as of December 31, 2021 was to remain constant and that we took no actions to alter our existing interest rate sensitivity,
+the following table shows the annualized impact of hypothetical base rate changes in interest rates (in thousands):
+Change in Interest Rates | Increase (decrease) in interest income | Increase (decrease) in interest expense | Net increase (decrease) in investment income
+Down 25 basis points | — | (3 | 3
+Up 100 basis points | 440 | 917 | (477)
+Up 200 basis points | 4,610 | 2,427 | 2,183
+Up 300 basis points | 8,993 | 3,938 | 5,055
+Although we believe that this analysis is indicative
+of our existing sensitivity to interest rate changes, it does not adjust for changes in the credit market, credit quality, the size and
+composition of the assets in our portfolio and other business developments, including borrowing under the credit facility or other borrowings
+that could affect net increase in net assets resulting from operations, or net income. Accordingly, we can offer no assurances that actual
+results would not differ materially from the analysis above.
+We may in the future hedge against interest rate
+fluctuations by using standard hedging instruments such as futures, options and forward contracts to the extent permitted under the 1940
+Act and applicable commodities laws. While hedging activities may insulate us against adverse changes in interest rates, they may also
+limit our ability to participate in the benefits of lower interest rates with respect to the investments in our portfolio with fixed
+interest rates or interest rate floors.
+We may also have exposure to foreign currencies
+(currently the Great Britain pound and Australian dollar) related to certain investments. Such investments are translated into U.S. dollars
+based on the spot rate at each balance sheet date, exposing us to movements in the exchange rate. In order to reduce our exposure to
+fluctuations in exchange rates, we may borrow in foreign currency under our revolving credit facility to finance such investments or
+we may enter into foreign currency forward contracts. As of December 31, 2021, we have non-U.S. dollar borrowings denominated in
+Great Britain pounds of £3.4 million ($4.6 million U.S. dollars) outstanding under the revolving credit facility. As of December 31,
+2021, we had foreign currency forward contracts in place for £0.2 million and AUD 19.1 million associated with future principal
+and interest payments on certain investments.
+

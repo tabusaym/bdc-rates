@@ -1,0 +1,35 @@
+# PSBD 10-Q period 2020-09-30 filed 2020-11-13 acc 0001213900-20-036932
+Quantitative and Qualitative Disclosures About Market Risk.
+We
+are subject to financial market risks, including changes in interest rates. Interest rate sensitivity refers to the change in
+our earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings,
+our net investment income will be affected by the difference between the rate at which we invest and the rate at which we borrow.
+As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect
+on our net investment income.
+Assuming
+that the consolidated statement of assets and liabilities as of September 30, 2020 were to remain constant and that we took no
+actions to alter our existing interest rate sensitivity, the following table shows the annualized impact of hypothetical base
+rate changes in interest rate.
+Change in Interest Rates | Increase (Decrease) in Interest Income | Increase (Decrease) in Interest Expense | Net Increase (Decrease) in Net Investment Income
+Down 25 basis points | (1,587,907 | (937,500 | (650,407
+Up 100 basis points | 6,351,627 | 3,750,000 | 2,601,627
+Up 200 basis points | 12,703,254 | 7,500,000 | 5,203,254
+Up 300 basis points | 19,054,881 | 11,250,000 | 7,804,881
+The
+data in the table is based on the Company’s current statement of assets and liabilities. As of September 30, 2020, the Company
+had $41.3 million in net purchases that had not yet settled. After settlement of these purchases, the change in interest expense
+will be larger as a result of the increase in the amount borrowed under the credit facility. The table does not include any change
+in interest income from the Company’s money market investments.
+39
+In
+addition, any investments we make that are denominated in a foreign currency will be subject to risks associated with changes
+in currency exchange rates. These risks include the possibility of significant fluctuations in the foreign currency markets, the
+imposition or modification of foreign exchange controls, and potential illiquidity in the secondary market. These risks will vary
+depending upon the currency or currencies involved.
+We
+measure exposure to interest rate and currency exchange rate fluctuations on an ongoing basis and may hedge against interest rate
+and currency exchange rate fluctuations by using standard hedging instruments such as futures, options, swaps and forward contracts
+and credit hedging contracts, such as credit default swaps, in each case, subject to the requirements of the 1940 Act. While hedging
+activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in benefits
+of lower interest rates with respect to our portfolio of investments with fixed interest rates.
+

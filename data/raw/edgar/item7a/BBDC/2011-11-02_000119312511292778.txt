@@ -1,0 +1,35 @@
+# BBDC 10-Q period 2011-09-30 filed 2011-11-02 acc 0001193125-11-292778
+Quantitative and Qualitative Disclosures About Market Risk.
+During the first half of 2011, the United States economy continued to show modest improvement; however, during much of the third quarter
+of 2011, the financial markets experienced significantly increased volatility and economic indicators suggested a further slowdown of the United States economy potentially leading to another recession. A prolonged slowdown in economic activity would
+likely have an adverse effect on a number of the industries in which some of our portfolio companies operate, and on certain of our portfolio companies as well. In addition, the recent sovereign debt crises may continue to impact the broader
+financial and credit markets and may continue to reduce the availability of debt and equity capital for the market as a whole and financial firms in particular.
+During 2009, we experienced write-downs in our portfolio, several of which were due to declines in the operating performance of certain portfolio companies. During 2010, we experienced a $10.9 million
+increase in the fair value of our investment portfolio related to unrealized appreciation of investments and in the first nine months of 2011, we experienced a $13.9 million increase in the fair value of our investment portfolio related to
+unrealized appreciation of investments, exclusive of $8.9 million of unrealized depreciation reclassification adjustments related to certain realized gains and losses discussed above in Item 2. “Management’s Discussion and Analysis of
+Financial Condition and Results of Operations” under “Results of Operations.”
+As of September 30, 2011,
+the fair value of our non-accrual assets was approximately $7.3 million, which comprised approximately 1.6% of the total fair value of our portfolio, and the cost of our non-accrual assets was approximately $11.0 million, or 2.4% of the
+total cost of our portfolio. In addition to these non-accrual assets, as of September 30, 2011, we had, on a fair value basis, approximately $11.4 million of debt investments, or 2.4% of the total fair value of our portfolio, which were
+current with respect to scheduled principal and interest payments, but which were carried at less than cost. The cost of these assets as of September 30, 2011 was approximately $13.3 million, or 2.9% of the total cost of our portfolio.
+The volatile and stressed conditions of the equity and debt markets may continue for a prolonged period of time or worsen in
+the future. To the extent that recessionary conditions recur, the economy remains stagnate, any further downgrades to U.S. government’s sovereign credit rating occur, the European credit crisis continues, or the economy fails to return to
+pre-recession levels, the financial position and results of operations of certain of the middle-market companies in our portfolio could be further affected adversely, which ultimately could lead to difficulty in our portfolio companies meeting debt
+service requirements and lead to an increase in defaults. There can be no assurance that the performance of our portfolio companies will not be further impacted by economic conditions, which could have a negative impact on our future results.
+39
+Table of Contents
+In addition, we are subject to interest rate risk. Interest rate risk is defined as the
+sensitivity of our current and future earnings to interest rate volatility, variability of spread relationships, the difference in re-pricing intervals between our assets and liabilities and the effect that interest rates may have on our cash flows.
+Changes in the general level of interest rates can affect our net interest income, which is the difference between the interest income earned on interest earning assets and our interest expense incurred in connection with our interest bearing debt
+and liabilities. Changes in interest rates can also affect, among other things, our ability to acquire and originate loans and securities and the value of our investment portfolio. Our investment income is affected by fluctuations in various
+interest rates, including LIBOR and prime rates. We regularly measure exposure to interest rate risk and determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. As of September 30,
+2011, we were not a party to any hedging arrangements.
+As of September 30, 2011, approximately 97.7%, or
+$407.7 million of our debt portfolio investments bore interest at fixed rates and approximately 2.3%, or $9.6 million of our debt portfolio investments bore interest at variable rates, which are either Prime-based or LIBOR-based. A
+200 basis point increase or decrease in the interest rates on our variable-rate debt investments would increase or decrease, as applicable, our investment income by approximately $0.2 million on an annual basis. All of our pooled
+SBA-guaranteed debentures bear interest at fixed rates. Our credit facility bears interest at LIBOR plus 2.95%.
+Because we
+currently borrow, and plan to borrow in the future, money to make investments, our net investment income is dependent upon the difference between the rate at which we borrow funds and the rate at which we invest the funds borrowed. Accordingly,
+there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. In periods of rising interest rates, our cost of funds would increase, which could reduce our net
+investment income if there is not a corresponding increase in interest income generated by our investment portfolio.
+

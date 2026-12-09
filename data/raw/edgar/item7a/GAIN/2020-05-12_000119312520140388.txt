@@ -1,0 +1,38 @@
+# GAIN 10-K period 2020-03-31 filed 2020-05-12 acc 0001193125-20-140388
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market
+changes that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the general
+economy, including COVID-19 or other health emergencies; overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The primary risk we believe we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment income is dependent upon
+the difference between the rates at which we borrow funds, such as under the Credit Facility (which is variable) and our mandatorily redeemable preferred stock (which are fixed), and the rates at which we invest those funds. As a result, there can
+be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We use a combination of debt and equity capital to finance our investing activities. We may use interest rate
+risk management techniques to limit our exposure to interest rate fluctuations. Such techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act.
+We target to have approximately 10% of the loans in our portfolio at fixed rates, with approximately 90% at variable rates or variable rates with a floor
+mechanism. As of March 31, 2020 and 2019, all of our variable-rate loans have rates associated with the current 30-day LIBOR rate and our total debt investment portfolio consisted of the following
+breakdown based on the principal balance:
+Rates: | 2020 | 2019
+Variable rates with a floor | 97.5 | 97.4
+Fixed rates | 2.5 | 2.6
+Total | 100.0 | 100.0
+Our mandatorily redeemable preferred stock had an outstanding aggregate liquidation preference of $132.3 million as of
+both March 31, 2020 and 2019, and we had outstanding borrowings under the Credit Facility of $49.2 million and $53.0 million as of March 31, 2020 and 2019, respectively.
+Advances under the Credit Facility generally bear interest at 30-day LIBOR plus 2.85% per annum until August 21,
+2021, with the margin then increasing to 3.10% for the period from August 22, 2021 to August 21, 2022, and increasing further to 3.35% thereafter. The Credit Facility has an unused commitment fee on the daily unused commitment amount of
+0.50% per annum if the average unused commitment amount for the period is less than or equal to 50% of the total commitment amount, 0.75% per annum if the average unused commitment amount for the period is greater than 50% but less than or equal to
+65% of the total commitment amount, and 1.00% per annum if the average unused commitment amount for the period is greater than 65% of the total commitment amount.
+To illustrate the potential impact of changes in interest rates, we have performed the following hypothetical analysis, which assumes that our balance sheet
+and interest rates remain constant as of March 31, 2020 and no further actions are taken to alter our existing interest rate sensitivity.
+Basis Point Change(A) | Increase (Decrease)in Interest Income | Increase (Decrease)in Interest Expense | Net Increase (Decrease)in Net Assets Resultingfrom Operations
+Up 300 basis points | 7,830 | 1,498 | 6,332
+Up 200 basis points | 4,145 | 998 | 3,147
+Up 100 basis points | 792 | 499 | 293
+Down 99 basis points | — | (496 | 496
+(A) | As of March 31, 2020, our effective average LIBOR was 0.99%, therefore the largest decrease in basis points that could occur was 99 basis points.
+Although management believes that this analysis is indicative of our existing interest rate
+sensitivity, it does not adjust for potential changes in credit quality, size and composition of our loan portfolio on the balance sheet and other business developments, including portfolio company defaults, that could affect net increase (decrease)
+in net assets resulting from operations. Accordingly, actual results could differ significantly from those in the hypothetical analysis in the table above.
+We may also experience risk associated with investing in securities of companies with foreign operations. Some of our portfolio companies have operations
+located outside the U.S. These risks include, but are not limited to, fluctuations in foreign currency exchange rates, imposition of foreign taxes, changes in exportation regulations and political and social instability.
+68
+Table of Contents
+

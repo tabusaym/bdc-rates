@@ -1,0 +1,41 @@
+# OXSQ 10-Q period 2017-09-30 filed 2017-11-02 acc 0001615774-17-006165
+QUANTITATIVE AND
+QUALITATIVE DISCLOSURES ABOUT MARKET RISK.
+We are subject to financial
+market risks, including changes in interest rates. As of September
+30, 2017, one debt investment in our portfolio was at a fixed rate,
+and the remaining 25 debt investments were at variable rates,
+representing approximately $0.8 million and $243.6 million in
+principal debt, respectively. At September 30, 2017, all of our
+variable rate investments were income producing. The variable rates
+are based upon the five-year Treasury note, the Prime rate or
+LIBOR, and, in the case of our bilateral investments, are generally
+reset annually, whereas our non-bilateral investments generally
+reset quarterly. We expect that future debt investments will
+generally be made at variable rates. Many of the variable rate
+investments contain floors.
+To illustrate the potential impact of a change in the underlying
+interest rate on our net investment income as it pertains to our
+debt portfolio, we have assumed a 1% increase in the underlying
+five-year Treasury note, the Prime rate or LIBOR, and no other
+change in our portfolio as of September 30, 2017. We have also
+assumed no outstanding variable rate borrowings due to the repayment of the TICC CLO 2012-1 secured notes.
+Under this analysis, net investment income would increase by $2.4
+million on an annualized basis, reflecting the amount of
+investments in our portfolio which have implied floors that would
+be unaffected by a 1% change in the underlying interest rate. Although management
+believes that this analysis is indicative of our existing interest
+rate sensitivity, it does not adjust for changes in the credit
+quality, size and composition of our portfolio, and other business
+developments, including a change in the level of our borrowings,
+that could affect the net increase (or decrease) in net assets
+resulting from operations. Accordingly, no assurances can be given
+that actual results would not differ materially from the results
+under this hypothetical analysis.
+We may in the future hedge against interest rate fluctuations by
+using standard hedging instruments such as futures, options and
+forward contracts. While hedging activities may insulate us against
+adverse changes in interest rates, they may also limit our ability
+to participate in the benefits of lower interest rates with respect
+to the investments in our portfolio with fixed interest rates.
+

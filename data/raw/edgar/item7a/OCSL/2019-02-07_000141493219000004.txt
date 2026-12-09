@@ -1,0 +1,45 @@
+# OCSL 10-Q period 2018-12-31 filed 2019-02-07 acc 0001414932-19-000004
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in the valuations of our investment portfolio and interest rates.
+Valuation Risk
+Our investments may not have a readily available market price, and we value these investments at fair value as determined in good faith by our Board of Directors, with the assistance of the Audit Committee and Oaktree. There is no single standard for determining fair value in good faith and valuation methodologies involve a significant degree of management judgment. In addition, our valuation methodology utilizes discount rates in part in valuing our investments, and changes in those discount rates may have an impact on the valuation of our investments. Accordingly, valuations by us do not necessarily represent the amounts which may eventually be realized from sales or other dispositions of investments. Estimated fair values may differ from the values that would have been used had a ready market for the investment existed, and the differences could be material to the financial statements.
+Interest Rate Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments, cash and cash equivalents and idle funds investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks and limits by means of reliable administrative and information systems and other policies and programs. Our investment income will be affected by changes in various interest rates, including LIBOR and prime rates, to the extent our debt investments include floating interest rates.
+As of December 31, 2018, 86.6% of our debt investment portfolio (at fair value) and 84.0% of our debt investment portfolio (at cost) bore interest at floating rates. The composition of our floating rate debt investments by cash interest rate floor (excluding PIK) as of December 31, 2018 and September 30, 2018 was as follows:
+December 31, 2018 | September 30, 2018
+($ in thousands) | Fair Value | % of FloatingRate Portfolio | Fair Value | % of FloatingRate Portfolio
+Under 1% | 452,253 | 37.78 | 282,999 | 23.99
+1% to under 2% | 744,760 | 62.22 | 896,574 | 76.01
+2% to under 3% | — | — | — | —
+3% and over | — | — | — | —
+Total | 1,197,013 | 100.00 | 1,179,573 | 100.00
+Based on our Consolidated Statement of Assets and Liabilities as of December 31, 2018, the following table shows the approximate annualized increase (decrease) in components of net assets resulting from operations of hypothetical base rate changes in interest rates, assuming no changes in our investment and capital structure. However, there can be no assurances our portfolio companies will be able to meet their contractual obligations at any or all levels on increases in interest rates.
+($ in thousands)
+Basis point increase | Interestincome | Interestexpense | Net increase(decrease)
+300 | 33,553 | (6,300 | 27,253
+200 | 22,393 | (4,200 | 18,193
+100 | 11,232 | (2,100 | 9,132
+Basis point decrease | Interest Income | Interest Expense | Net increase (decrease)
+100 | (11,089 | 2,100 | (8,989
+200 (1) | (18,738 | 4,200 | (14,538
+__________
+(1) The effect of a greater than 200 basis point decrease is limited by interest rate floors on certain investments.
+94
+We regularly measure exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. The following table shows a comparison of the interest rate base for our interest-bearing cash and outstanding investments, at principal, and our outstanding borrowings as of December 31, 2018 and September 30, 2018:
+December 31, 2018 | September 30, 2018
+($ in thousands) | Interest BearingCash andInvestments | Borrowings | Interest BearingCash andInvestments | Borrowings
+Money market rate | 51,241 | — | 9,108 | —
+Prime rate | — | — | 1,011 | —
+LIBOR
+30 day | 701,021 | 211,000 | 609,755 | 241,000
+60 day | — | — | 55,949 | —
+90 day | 544,522 | 11,869 | 606,856 | 12,314
+180 day | — | — | 15,000 | —
+EURIBOR
+30 day | 20,005 | — | — | —
+UK LIBOR
+30 day | 22,925 | — | — | —
+Fixed rate | 250,648 | 390,075 | 296,031 | 390,075
+Total | 1,590,362 | 612,944 | 1,593,710 | 643,389
+95
+

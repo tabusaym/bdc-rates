@@ -1,0 +1,24 @@
+# NSLR 10-K period 2014-12-31 filed 2015-03-16 acc 0001144204-15-016355
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, which could include; to the extent we utilize leverage with variable rate structures, changes in interest rates. As we invest primarily in equity rather than debt instruments, we would not expect fluctuations in interest rates to directly impact our return on our portfolio investments, although any significant change in market interest rates could potentially have an indirect effect on the business, financial condition and results of operations of the portfolio companies in which we invest.
+As of December 31, 2014, all of our debt investments bore a fixed rate of interest. As of December 31, 2014, all of our borrowings bear a fixed rate of interest with the exception of the credit facility which is indexed to the prime rate. We do not expect a significant impact on net investment income, due to changes in the prime rate, based on its historical stability. The table below, however, indicates the impact on our net investment income should the prime rate rise.
+64
+TABLE OF CONTENTS
+Based on our December 31, 2014, balance sheet, the following table shows the annual impact on net income of changes in interest rates assuming no changes in our investment and borrowing structure:
+Basis Point Change | Interest Income | Interest Expense | Net Income
+Up 300 Basis points | — | 1,980,000 | (1,980,000
+Up 200 Basis points | — | 1,800,000 | (1,800,000
+Up 100 Basis points | — | 1,620,000 | (1,620,000
+Down 100 Basis points | — | — | —
+Down 200 Basis points | — | — | —
+Down 300 Basis points | — | — | —
+65
+TABLE OF CONTENTS
+MANAGEMENT’S REPORT ON INTERNAL CONTROL OVER FINANCIAL REPORTING
+Management is responsible for establishing and maintaining adequate internal control over financial reporting, and for performing an assessment of the effectiveness of internal control over financial reporting as of December 31, 2014. Internal control over financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of consolidated financial statements for external purposes in accordance with generally accepted accounting principles. The Company’s internal control over financial reporting includes those policies and procedures that (i)
+pertain to assets of the Company; (ii) provide reasonable assurance that transactions are recorded as necessary to permit preparation of consolidated financial statements in accordance with generally accepted accounting principles, and that receipts and expenditures of the Company are being made only in accordance with authorizations of management and directors of the Company; and (iii) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of the Company’s assets that could have a material effect on the consolidated financial statements.
+Management performed an assessment of the effectiveness of the Company’s internal control over financial reporting as of December 31, 2014 based upon criteria in Internal Control — Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (“COSO”). Based on our assessment, management determined that the Company’s internal control over financial reporting was effective as of December 31, 2014 based on the criteria on Internal Control — Integrated Framework (2013) issued by COSO.
+The effectiveness of the Company’s internal control over financial reporting as of December 31, 2014 has been audited by Grant Thornton LLP, an independent registered public accounting firm, as stated in their report which appears herein.
+66
+TABLE OF CONTENTS
+

@@ -1,0 +1,42 @@
+# ARCC 10-K period 2011-12-31 filed 2012-02-28 acc 0001047469-12-001679
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates and the valuations of our investment portfolio.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. Because we fund
+a portion of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no
+assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. See "Risk Factors—We are exposed to risks associated with
+changes in interest rates."
+As
+of December 31, 2011, approximately 20% of the investments at fair value in our portfolio were at fixed rates, approximately 67% were at variable rates, 12% were
+non-interest earning and 1% were on non-accrual status. Additionally, for the investments at variable rates, 64% of the investments contain interest rate floors (representing
+43% of total investments at fair value). The Revolving Credit Facility, the Revolving Funding Facility, the SMBC Funding Facility and the Debt Securitization all bear interest at variable rates with
+no interest rate floors, while the 2022 Notes, 2040 Notes, 2047 Notes and Convertible Notes bear interest at fixed rates.
+We
+regularly measure our exposure to interest rate risk. We assess interest rate risk and manage our interest rate exposure on an ongoing basis by comparing our interest rate sensitive
+assets to our interest rate sensitive liabilities. Based on that review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates.
+While
+hedging activities may mitigate our exposure to adverse fluctuations in interest rates, certain hedging transactions that we may enter into in the future, such as interest rate
+swap agreements, may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio investments. In addition, there can be no assurance that we will be
+able to effectively hedge our interest rate risk.
+91
+Based
+on our December 31, 2011 balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors
+for variable rate instruments) assuming no changes in our investment and borrowing structure:
+(in millions) Basis Point Change | Interest Income | Interest Expense | Net Income
+Up 300 basis points | 50.0 | 28.1 | 21.9
+Up 200 basis points | 28.0 | 18.7 | 9.3
+Up 100 basis points | 7.2 | 9.4 | (2.2
+Down 100 basis points | (1.0 | (3.1 | 2.1
+Down 200 basis points | (1.1 | (3.1 | 2.0
+Down 300 basis points | (1.3 | (3.1 | 1.8
+Based
+on our December 31, 2010 balance sheet, the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors
+for variable rate instruments) assuming no changes in our investment and borrowing structure:
+(in millions) Basis Point Change | Interest Income | Interest Expense | Net Income
+Up 300 basis points | 26.2 | 16.3 | 9.9
+Up 200 basis points | 14.8 | 10.9 | 3.9
+Up 100 basis points | 5.5 | 5.4 | 0.1
+Down 100 basis points | (1.5 | (1.6 | 0.1
+Down 200 basis points | (1.9 | (1.6 | (0.3
+Down 300 basis points | (2.3 | (1.6 | (0.7
+

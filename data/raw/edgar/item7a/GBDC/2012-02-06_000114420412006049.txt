@@ -1,0 +1,26 @@
+# GBDC 10-Q period 2011-12-31 filed 2012-02-06 acc 0001144204-12-006049
+Quantitative and Qualitative Disclosures About Market
+Risk.
+We are subject to financial market risks, including changes in interest
+rates. During the period covered by our predecessor’s financial statements, many of the loans in our portfolio had floating
+interest rates, and we expect that our loans in the future will also have floating interest rates. These loans are usually based
+on a floating LIBOR and typically have interest rate re-set provisions that adjust applicable interest rates under such loans to
+current market rates on a quarterly basis. In addition, the Class A Notes issued as a part of the Debt Securitization have a floating
+interest rate provision based on 3-month LIBOR that resets quarterly, and we expect that any other credit facilities into which
+we enter in the future may have floating interest rate provisions.
+Assuming that the balance sheet as of the periods covered by this
+analysis were to remain constant and that we took no actions to alter our existing interest rate sensitivity, a hypothetical immediate
+1% change in interest rates may affect net income by more than 1% over a one-year horizon. Although we believe that this analysis
+is indicative of our existing sensitivity to interest rate changes, it does not adjust for changes in the credit market, credit
+quality, the size and composition of the assets in our portfolio and other business developments, including borrowing under the
+Debt Securitization or other borrowings, that could affect net increase in net assets resulting from operations, or net income.
+Accordingly, we can offer no assurances that actual results would not differ materially from the statement above.
+We entered into ten-year U.S. Treasury futures contracts to mitigate
+our risks associated with a rising ten-year U.S. Treasury rate. These futures contracts insulate us against adverse changes in
+such rate, but also limit our ability to participate in the benefits of lower interest rates.
+We may in the future hedge against interest rate fluctuations by
+using standard hedging instruments such as futures, options and forward contracts. While hedging activities may insulate us against
+adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with
+respect to the investments in our portfolio with fixed interest rates.
+60
+

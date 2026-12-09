@@ -1,0 +1,14 @@
+# SUNS 10-Q period 2017-09-30 filed 2017-11-02 acc 0001193125-17-331055
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial
+market risks, including changes in interest rates. During the nine months ended September 30, 2017, most of the investments in our portfolio had floating interest rates. Our loans are primarily based on floating LIBOR and typically have
+durations of one to three months after which they reset to current market interest rates. Most of our loans to portfolio companies have LIBOR floors. The Company also has a revolving credit facility that is based on floating LIBOR and commercial
+paper rates. Assuming no changes to our balance sheet as of September 30, 2017 and no new defaults by portfolio companies, a hypothetical one-quarter of one percent decrease in LIBOR on our floating rate
+assets and liabilities would decrease our net investment income per average share by approximately two cents per average share over the next twelve months. Assuming no changes to our balance sheet as of September 30, 2017 and no new defaults by
+portfolio companies, a hypothetical one percent increase in LIBOR on our floating rate assets and liabilities would increase our net investment income per average share by approximately ten cents per average share over the next twelve months.
+However, we may hedge against interest rate fluctuations from time-to-time by using standard hedging instruments such as futures, options and forward contracts subject
+to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in any benefits of certain changes in interest rates with respect to our
+portfolio of investments.
+Increase (Decrease) in LIBOR | (0.25 | %) | 1.00
+Increase (Decrease) in Net Investment Income Per Share Per Year | (0.02 | 0.10
+

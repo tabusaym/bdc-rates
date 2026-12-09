@@ -1,0 +1,32 @@
+# FSKR 10-K period 2012-12-31 filed 2013-03-26 acc 0001193125-13-126959
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. As of December 31, 2012, 64.1% of our portfolio investments (based on fair value) paid variable interest rates, 1.0%
+were non-income producing and the remainder (34.9%) paid fixed interest rates. A rise in the general level of interest rates can be expected to lead to higher interest rates applicable to any variable rate investments we hold and to declines in
+the value of any fixed rate investments we hold. To the extent that a substantial portion of our investments may be in variable rate investments, an increase in interest rates would make it easier for us to meet or exceed our incentive fee hurdle
+rate, as described in the investment advisory and administrative services agreement we have entered into with FSIC II Advisor, and may result in a substantial increase in our net investment income and to the amount of incentive fees payable to FSIC
+II Advisor with respect to our increased pre-incentive fee net investment income.
+Under the terms of the TRS between Del
+River and Citibank, Del River pays fees to Citibank at a floating rate based on LIBOR in exchange for the right to receive the economic benefit of a pool of loans having a maximum notional amount of $425,000. Under the terms of the JPM Facility,
+Cobbs Creek pays interest to JPM at a fixed rate. To the extent that any present or future credit facilities, total return swap agreements or other financing arrangements that we or any of our subsidiaries enter into are based on a floating interest
+rate, we will be subject to risks relating to changes in market interest rates. In periods of rising interest rates when we or our subsidiaries have such debt outstanding or swap agreements in effect, our interest expense would increase, which could
+reduce our net investment income, especially to the extent we hold fixed rate investments.
+The following table shows the
+effect over a twelve month period of changes in interest rates on our net interest income, assuming no changes in our investment portfolio and borrowing arrangements in effect as of December 31, 2012:
+LIBOR Basis Point Change | Increase(Decrease)in Net InterestIncome(1) | PercentageChange in NetInterest Income
+Down 30 basis points | 1,002 | 1.6
+Current LIBOR | — | —
+Up 100 basis points | (2,995 | (4.8 | %)
+Up 300 basis points | 2,798 | 4.4
+Up 500 basis points | 9,060 | 14.4
+(1) | Includes the net effect of the change in interest rates on the unrealized appreciation (depreciation) on the TRS. Pursuant to the TRS, Del River receives from Citibank all interest payable in respect of the loans included in the TRS and pays to Citibank interest at a rate equal to one-month LIBOR plus 1.25% per annum on the full notional amount of the loans subject to the TRS. As of December 31, 2012, 100% of the loans underlying the TRS paid variable interest rates. Assumes no change in defaults or prepayments by portfolio companies over the next twelve months.
+89
+Table of Contents
+We expect that our long-term investments will be financed primarily with equity and
+long-term debt. If deemed prudent, we may use interest rate risk management techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may include various interest rate hedging activities to the extent permitted
+by the 1940 Act. Adverse developments resulting from changes in interest rates or hedging transactions could have a material adverse effect on our business, financial condition and results of operations. During the year ended December 31, 2012,
+we did not engage in interest rate hedging activities.
+In addition, we may have risk regarding portfolio valuation. See
+“Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations—Critical Accounting Policies—Valuation of Portfolio Investments.”
+90
+Table of Contents
+

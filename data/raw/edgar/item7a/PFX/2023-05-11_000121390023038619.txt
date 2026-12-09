@@ -1,0 +1,43 @@
+# PFX 10-Q period 2023-03-31 filed 2023-05-11 acc 0001213900-23-038619
+Quantitative and Qualitative Disclosures
+About Market Risk
+We are subject to financial market risks, including
+changes in interest rates. Changes in interest rates may affect both our cost of funding and our interest income from portfolio investments
+and cash and cash equivalents. Our investment income will be affected by changes in various interest rates, including LIBOR and SOFR,
+to the extent our debt investments include floating interest rates. In the future, we expect other loans in our portfolio will have floating
+interest rates. In addition, U.S. and global capital markets and credit markets have experienced a higher level of stress due to the global
+COVID-19 pandemic, which has resulted in an increase in the level of volatility across such markets. We may hedge against interest rate
+fluctuations by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940
+Act. For the three and six months ended March 31, 2023, we did not engage in hedging activities.
+51
+As of March 31, 2023, 75.9% of our income-bearing
+investment portfolio bore interest based on floating rates based upon fair value. A prolonged reduction in interest rates will reduce
+our gross investment income and could result in a decrease in our net investment income if such decreases in LIBOR, SOFR or similar reference
+rates are not offset by a corresponding increase in the spread over LIBOR, SOFR or similar reference rates that we earn on any portfolio
+investments, a decrease in our operating expenses, including with respect to any income incentive fee, or a decrease in the interest rate
+of our floating interest rate liabilities tied to LIBOR, SOFR or similar reference rates. In contrast, a rise in the general level of
+interest rates can be expected to lead to higher interest rates applicable to any variable rate investments we hold and to declines in
+the value of any fixed rate investments we hold. In addition, a rise in interest rates may increase the likelihood that a portfolio company
+defaults on a loan. However, many of our variable rate investments provide for an interest rate floor, which may prevent our interest
+income from increasing until benchmark interest rates increase beyond a threshold amount. The composition of our floating rate debt investments
+by cash interest rate LIBOR and SOFR floor as of March 31, 2023 was as follows (dollars in thousands):
+March 31, 2023
+LIBOR and SOFR Floor | Fair Value | % of Floating Rate Portfolio
+Under 1% | 41,582 | 45.9
+1% to under 2% | 44,537 | 49.2
+2% to under 3% | - | -
+No Floor | 4,452 | 4.9
+Total | 90,571 | 100.0
+Based on our Consolidated Statements of Assets
+and Liabilities as of March 31, 2023, the following table (dollars in thousands) shows the approximate increase/(decrease) in components
+of net assets resulting from operations of hypothetical LIBOR and SOFR base rate changes in interest rates, assuming no changes in our
+investment and capital structure.
+Change in Interest Rates | Interest Income(1) | Interest Expense | Net Increase/ (Decrease)
+Up 300 basis points | 6,900 | (1,700 | 5,200
+Up 200 basis points | 4,600 | (1,200 | 3,400
+Up 100 basis points | 2,300 | (600 | 1,700
+Down 100 basis points | (2,300 | 600 | (1,700
+Down 200 basis points | (4,600 | 1,200 | (3,400
+Down 300 basis points | (6,900 | 1,700 | (5,200
+(1) | Assumes no defaults or prepayments by portfolio companies over the next twelve months.
+

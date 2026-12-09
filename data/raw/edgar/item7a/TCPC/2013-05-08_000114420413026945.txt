@@ -1,0 +1,24 @@
+# TCPC 10-Q period 2013-03-31 filed 2013-05-08 acc 0001144204-13-026945
+Quantitative and qualitative disclosure about market risk
+We are subject to financial market risks,
+including changes in interest rates. At March 31, 2013, 69.3% of our debt investments bore interest based on floating rates, such
+as LIBOR, EURIBOR, the Federal Funds Rate or the Prime Rate. The interest rates on such investments generally reset by reference
+to the current market index after one to six months. At March 31, 2013, the percentage of our floating rate debt investments that
+bore interest based on an interest rate floor was 96.4%. Floating rate investments subject to a floor generally reset by reference
+to the current market index after one to six months only if the index exceeds the floor.
+Interest rate sensitivity refers to the
+change in earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments with
+borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we
+borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse
+effect on our net investment income.
+Based on our March 31, 2013 balance sheet,
+the following table shows the annual impact on net income of base rate changes in interest rates (considering interest rate floors
+for variable rate instruments) assuming no changes in our investment and borrowing structure:
+Basis Point Change | Interest income | Interest Expense | Net Income
+Up 300 basis points | 6,414,658 | (6,120,000 | 294,658
+Up 200 basis points | 3,087,323 | (4,080,000 | (992,677
+Up 100 basis points | 290,343 | (2,040,000 | (1,749,657
+Down 100 basis points | (47,569 | 563,244 | 515,675
+Down 200 basis points | (47,569 | 563,244 | 515,675
+Down 300 basis points | (47,569 | 563,244 | 515,675
+

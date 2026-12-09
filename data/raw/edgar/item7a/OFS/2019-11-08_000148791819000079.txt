@@ -1,0 +1,18 @@
+# OFS 10-Q period 2019-09-30 filed 2019-11-08 acc 0001487918-19-000079
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. As of September 30, 2019, 90% of our debt investments bore interest at floating interest rates, at fair value. The interest rates on our debt investments bearing floating interest rates are usually based on a floating LIBOR, and the debt investments typically contain interest rate re-set provisions that adjust applicable interest rates to current market rates on a periodic basis. A significant portion of our loans that are subject to the floating LIBOR rates are also subject to a minimum base rate, or floor, that we charge on our loans if the current market rates are below the respective floors. As of September 30, 2019, substantially all of our floating rate loans were based on a floating LIBOR (not subject to a floor).
+Our outstanding SBA debentures and Unsecured Notes bear interest at fixed rates. Our PWB Credit Facility and BNP Facility have floating interest rate provisions based on the Prime Rate and LIBOR, respectively, with effective interest rates of 5.63% and 6.39%, respectively, as of September 30, 2019.
+Assuming that the interim and unaudited consolidated balance sheet as of September 30, 2019 were to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following tables show the annualized impact of hypothetical base rate changes in interest rates (in thousands).
+Basis point increase | Interest income | Interest expense | Net increase
+50 | 1,764 | (410 | 1,354
+100 | 3,823 | (879 | 2,944
+150 | 5,883 | (1,348 | 4,535
+200 | 7,942 | (1,817 | 6,125
+250 | 10,002 | (2,285 | 7,717
+Basis point decrease | Interest income | Interest expense | Net decrease
+50 | (2,338 | 295 | (2,043
+100 | (4,288 | 532 | (3,756
+150 | (5,148 | 768 | (4,380
+200 | (5,802 | 1,005 | (4,797
+250 | (5,866 | 1,044 | (4,822
+

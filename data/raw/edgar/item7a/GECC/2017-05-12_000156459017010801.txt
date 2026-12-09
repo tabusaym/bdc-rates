@@ -1,0 +1,15 @@
+# GECC 10-Q period 2017-03-31 filed 2017-05-12 acc 0001564590-17-010801
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates. As of March 31, 2017, 8 debt investments in our portfolio bore interest at a fixed rate, and the remaining 15 debt investments were at variable rates, representing approximately $79,484 and $70,117 in principal debt, respectively. The variable rates are based upon LIBOR.
+To illustrate the potential impact of a change in the underlying interest rate on our net investment income, we have assumed a 1%, 2%, and 3% increase and 1%, 2%, and 3% decrease in the underlying Prime Rate or LIBOR, and no other change in our portfolio as of March 31, 2017. We have also assumed there are no outstanding floating rate borrowings by the Company. See the below table for the effect the rate changes would have on net investment income.
+LIBOR or Prime Rate Increase (Decrease) | Increase (decrease) of Net Investment Income
+3.00 | 2,162
+2.00 | 1,434
+1.00 | 706
+-1.00 | (278
+-2.00 | (278
+-3.00 | (278
+This analysis does not adjust for changes in the credit quality, size and composition of our portfolio, and other business developments that could affect the net increase in net assets resulting from operations. Accordingly, no assurances can be given that actual results would not differ materially from the results under this hypothetical analysis.
+9
+We may in the future hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in our portfolio with fixed interest rates.
+

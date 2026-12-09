@@ -1,0 +1,47 @@
+# MCGC 10-Q period 2011-06-30 filed 2011-08-04 acc 0001193125-11-209995
+QUANTITATIVE AND QUALITATIVE
+DISCLOSURES ABOUT MARKET RISK
+There were a number of indicators of modest
+growth in the United States’ economy during the first six months of 2011. However, certain leading and lagging indicators suggest near-term volatility and a slowdown of the United States’ economy. In the event of renewed financial turmoil
+affecting the banking system and financial markets, the financial position and results of operations of certain of the middle-market companies in our portfolio could be affected adversely, which ultimately could lead to difficulty in their meeting
+debt service requirements and an increase in defaults.
+Interest rate sensitivity refers to the change in earnings that may result from
+changes in the level of interest rates. Our net interest income is affected by changes in various interest rates, including LIBOR, prime rates and commercial paper rates. As of June 30, 2011, approximately 87.5% of our loan portfolio, at fair
+value, bore interest at a spread to LIBOR or prime rate, and 12.5% at a fixed interest rate. As of June 30, 2011, approximately 75.0% of our loan portfolio, at fair value, had LIBOR floors between 1.0% and 3.0% on the LIBOR base index and prime
+floors between 2.25% and 6.0%. The three-month weighted-average LIBOR interest rate was 0.29% as of June 30, 2011. Thus, the LIBOR floors in these loan investments lessen the impact of such historically low LIBOR rates.
+We regularly measure exposure to interest rate risk. We assess interest rate risk and we manage our interest rate exposure on an ongoing basis by
+comparing our interest rate sensitive assets to our interest rate sensitive liabilities. Based on this review, we determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. We also enter into
+derivative transactions in connection with our financing vehicles. During the quarter ended March 31, 2009, in connection with our financing vehicle requirements, we entered into two interest rate swaps, expiring in August 2011, having
+notional amounts of $8.7 million and $12.5 million at interest rates of 9.0% and 13.0%, respectively.
+The following table shows a
+comparison of the interest rate base for our interest-bearing cash, outstanding commercial loans, at cost, and our outstanding borrowings as of June 30, 2011 and December 31, 2010:
+June 30, 2011 | December 31, 2010
+(in thousands) | Interest BearingCash andCommercial Loans | Borrowings | Interest BearingCash andCommercial Loans | Borrowings
+33,262 | — | 23,244 | —
+Prime rate | 41,176 | — | 49,227 | —
+LIBOR
+30-day | 37,894 | — | 92,787 | —
+60-day | 389 | — | — | —
+90-day | 518,630 | 316,880 | 478,896 | 311,880
+180-day | 18,951 | — | — | —
+Commercial paper | — | 77,013 | — | 100,251
+Fixed rate | 129,387 | 117,317 | 257,536 | 134,751
+Total | 779,689 | 511,210 | 901,690 | 546,882
+82
+Table of Contents
+Based on our June 30, 2011 balance sheet, the following table shows the impact to net income of
+hypothetical base rate increases in interest rates, assuming no changes in our investment and borrowing structure. The impact to net income of hypothetical base rate decreases in interest rates is not shown in the following table because as of
+June 30, 2011, the quarterly average LIBOR was 0.29% and a 100-basis point decrease could not occur:
+(dollars in thousands) | Unrealized
+Basis Point Change | InterestIncome | InterestExpense | (Depreciation) /Appreciation | Net Income(Loss)
+100 | 1,524 | 3,939 | (59 | (2,474
+200 | 5,827 | 7,878 | 1 | (2,050
+300 | 12,249 | 11,817 | 63 | 495
+We maintain a portion of our excess cash in secure interest-bearing accounts. As we redeploy additional cash into
+interest-bearing accounts and we originate new investments, our sensitivity to interest rate fluctuations and our net loss from a hypothetical increase in interest rates should decrease. As of June 30, 2011, we had a total of
+$201.5 million of unrestricted cash, restricted cash and cash in securitization accounts of which $168.3 million was in non-interest bearing accounts. On October 20, 2011, the next reporting date for our Commercial Loan Trust 2006-1
+facility, we will be required to use at least $55.9 million of securitized cash in that facility (primarily representing previous principal collections) to repay a portion of that facility. Subsequent collections of principal that we receive from
+collateral held by Commercial Loan Trust 2006-1 will be used to repay that facility.
+For each $10.0 million of cash in non-interest
+bearing accounts that we redeploy into variable interest rate investments, the net loss from our sensitivity to interest rate fluctuations will decrease by approximately $100,000 for each 100 basis point increase in interest rates.
+

@@ -1,0 +1,41 @@
+# HTGC 10-Q period 2012-03-31 filed 2012-05-08 acc 0001193125-12-218681
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+We are subject to financial market risks, including changes in interest rates. Interest rate risk is defined as the sensitivity of our current and future earnings to interest rate volatility, variability
+of spread relationships, the difference in re-pricing intervals between our assets and liabilities and the effect that interest rates may have on our cash flows. Changes in the general level of interest rates can affect our net investment income,
+which is the difference between the interest income earned on interest earning assets and our interest expense incurred in connection with our interest bearing debt and liabilities. Changes in interest rates can also affect, among other things, our
+ability to acquire and originate loans and securities and the value of our investment portfolio.
+As of March 31, 2012,
+approximately 91.1% of our portfolio loans were at variable rates or variable rates with a floor and 8.9% of our loans were at fixed rates. Over time additional investments may be at variable rates. We do not currently engage in any hedging
+activities. However, we may, in the future, hedge against interest rate fluctuations by using standard hedging instruments such as futures, options, and forward contracts. While hedging activities may insulate us against changes in interest rates,
+they may also limit our ability to participate in the benefits of lower interest rates with respect to our borrowed funds and higher interest rates with respect to our portfolio of investments. Interest rates on our borrowings are based primarily on
+LIBOR. Borrowings under our SBA program are fixed at the ten year treasury rate every March and September for borrowings of the preceding six months. Borrowings under the program are charged interest based on ten year treasury rates plus a spread
+and the rates are generally set for a pool of debentures issued by the SBA in six-month periods. The rates of borrowings under the various draws from the SBA beginning in April 2007 and set semiannually in March and September range from 2.77% to
+5.73%. In addition, the SBA charges a fee that is set annually, depending on the Federal fiscal year the leverage commitment was delegated by the SBA, regardless of the date that the leverage was drawn by the SBIC. The annual fees related to HT II
+debentures that pooled on September 22, 2010 were 0.406% and 0.285%, depending upon the year in which the underlying commitment was closed. The annual fees related to HT III debentures that pooled on March 21, 2012 were 0.285% and 0.515%
+depending upon the year in which the underlying commitment was closed. The annual fees on other debentures have been set at 0.906%. The average amount of debentures outstanding for the quarter ended March 31, 2012 for HT II was approximately
+$115.4 million with an average interest rate of approximately 6.0%. The average amount of debentures outstanding for the quarter ended March 31, 2012 for HT III was approximately $100.0 million with an average interest rate of approximately
+2.9%. Interest is payable semiannually and there are no principal payments required on these issues prior to maturity. Debentures under the SBA generally mature ten years after being borrowed. Based on the initial draw down date of April 2007, the
+initial maturity of SBA debentures will occur in April 2017.
+Borrowings under the Wells Facility will generally bear interest
+at a rate per annum equal to LIBOR plus 3.50%, with a floor of 5.00% and an advance rate of 50% against eligible loans. The Wells Facility is secured by loans in the borrowing base. The Wells Facility requires the monthly payment of a non-use fee of
+0.3% for each payment date on or before September 1, 2011. The monthly payment of a non-use fee thereafter shall depend on the average balance that was outstanding on a scale between 0.0% and 0.75%. For the three-month period ended March 31, 2012,
+this non-use fee was approximately $137,000. On June 20, 2011 we paid an additional $1.1 million in structuring fees in connection with the Wells Facility which is being amortized through June 2014. In January 2012, we repaid the entire principal
+balance outstanding as of December 31, 2011 under the Wells Facility, approximately $10.2 million. At March 31, 2012, there were no borrowings outstanding under the Wells Facility.
+Borrowings under the Union Bank Facility will generally bear interest at a rate per annum equal to LIBOR plus 2.25% with a floor of 4.0%.
+The Union Bank Facility required the payment of an unused fee of 0.50% annually. For the three-month period ended March 31, 2012, this non-use fee was approximately $70,000. The Union Bank Facility is collateralized by debt investments in our
+portfolio companies, and includes an advance rate equal to 50% of eligible loans placed in the collateral pool. The Union Bank Facility generally requires payment of interest on a monthly basis. All outstanding principal is due upon maturity. There
+were no outstanding borrowings under this facility at March 31, 2012. On November 2, 2011, we renewed and amended the Union Bank Facility. The other terms of the Union Bank Facility generally remain unchanged, including the stated interest
+rate. The Union Bank Facility will mature on November 2, 2014, revolving through the first 24 months with a term out provision for the remaining 12 months.
+80
+Table of Contents
+Borrowings under the Convertible Senior Notes mature on April 15, 2016 (the
+“Maturity Date”), unless previously converted or repurchased in accordance with their terms. The Convertible Senior Notes bear interest at a rate of 6.00% per year payable semiannually in arrears on April 15 and October 15
+of each year, commencing on October 15, 2011. The Convertible Senior Notes are our senior unsecured obligations and rank senior in right of payment to the our existing and future indebtedness that is expressly subordinated in right of payment
+to the Convertible Senior Notes; equal in right of payment to our existing and future unsecured indebtedness that is not so subordinated; effectively junior in right of payment to any of our secured indebtedness (including unsecured indebtedness
+that we later secure) to the extent of the value of the assets securing such indebtedness; and structurally junior to all existing and future indebtedness (including trade payables) incurred by our subsidiaries, financing vehicles or similar
+facilities.
+Because we currently borrow, and plan to borrow in the future, money to make investments, our net investment
+income is dependent upon the difference between the rate at which we borrow funds and the rate at which we invest the funds borrowed. Accordingly, there can be no assurance that a significant change in market interest rates will not have a material
+adverse effect on our net investment income. In periods of rising interest rates, our cost of funds would increase, which could reduce our net investment income if there is not a corresponding increase in interest income generated by variable rate
+assets in our investment portfolio.
+

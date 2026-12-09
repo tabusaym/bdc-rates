@@ -1,0 +1,27 @@
+# ICMB 10-Q period 2021-12-31 filed 2022-02-07 acc 0001193125-22-029658
+Quantitative and Qualitative
+Disclosure About Market Risk
+We are subject to financial market risks, including changes in interest rates. Because we fund a portion
+of our investments with borrowings, our net investment income is affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can be no assurance that a change in market interest rates will not
+have a material adverse effect on our net investment income.
+54
+Generally, we believe higher yielding assets such as those in our investment portfolio do
+not necessarily follow a linear interest rate relationship and are less sensitive in price-to-interest rate changes than many other debt investments. Our investments in
+fixed-rate assets are generally exposed to changes in value due to interest rate fluctuations, and our floating-rate assets are generally exposed to cash-flow variability from fluctuation in rates. At December 31, 2021, 99.5% of our debt
+investments bore interest based on floating rates, such as LIBOR, the Euro Interbank Offered Rate, the Federal Funds Rate or the Prime Rate. The interest rates on such investments generally reset by reference to the current market index after one to
+three months.
+Consequently, our net interest income (interest income less interest expense) is exposed to risks related to interest-rate
+fluctuations. Variable-rate instruments subject to a floor generally reset periodically to the applicable floor and, in the case of investments in our portfolio, quarterly to a floor based on LIBOR, only if the index exceeds the floor. As of
+December 31, 2021, 100.0% of our floating-rate portfolio was subject to interest-rate floors set at or above the current applicable rate. Under these loans, we do not benefit from increases in interest rates until such rates exceed the floor
+and thereafter benefit from market rates above any such floor. In addition, our interest expense will be affected by changes in the published interest rates in connection with our Capital One Revolving Financing to the extent it goes above the
+floor; however, our 2026 Notes bear interest at a fixed rate. As of December 31, 2021, our floating rate borrowings totaled $295,391,108 million in principal amount, which represented 99% of our outstanding debt.
+Based on our investment portfolio as of December 31, 2021, with certain interest rate floors and our financing at December 31, 2021,
+a 1.00% increase in interest rates would decrease our net interest income by approximately 3.1% and a 2.00% increase in interest rates would increase our net interest income by approximately 4.62%.
+Although management believes that this analysis is indicative of our existing sensitivity, as of December 31, 2021, to interest rate
+changes, it does not adjust for changes in the credit markets, the size, credit quality or composition of the assets in our portfolio and other business developments, including additional borrowing, that could affect the net increase in net assets
+resulting from operations or net investment income. It also does not adjust for the effect of the time lag between a change in the relevant interest rate index and the rate adjustment under the applicable loans or borrowings. Accordingly, we can
+offer no assurances that actual results would not differ materially from the analysis included herein.
+Because it is our intention to
+hold loans to maturity, the fluctuating relative value of these loans that may occur due to changes in interest rates may have an impact on unrealized gains and losses during quarterly reporting periods. Based on our assessment of the interest rate
+risk, as of December 31, 2021, we had no hedging transactions in place as we deemed the risk acceptable, and we did not believe it was necessary to mitigate this risk at that time.
+

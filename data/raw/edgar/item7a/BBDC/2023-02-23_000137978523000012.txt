@@ -1,0 +1,210 @@
+# BBDC 10-K period 2022-12-31 filed 2023-02-23 acc 0001379785-23-000012
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to market risk. Market risk includes risks that arise from changes in interest rates, commodity prices, equity prices and other market changes that affect market sensitive instruments. The fair value of securities held by us may decline in response to certain events, including those directly involving the companies we invest in; conditions affecting the general economy; overall market changes; global pandemics; legislative reform; local, regional, national or global political, social or economic instability; and interest rate fluctuations.
+In addition, we are subject to interest rate risk. Interest rate risk is defined as the sensitivity of our current and future earnings to interest rate volatility, variability of spread relationships, the difference in re-pricing intervals between our assets and liabilities and the effect that interest rates may have on our cash flows. Changes in the general level of interest rates can affect our net interest income, which is the difference between the interest income earned on interest earning assets and our interest expense incurred in connection with our interest bearing debt and liabilities. Changes in interest rates can also affect, among other things, our ability to acquire and originate loans and securities and the value of our investment portfolio. Our net investment income is affected by fluctuations in various interest rates, including LIBOR, EURIBOR, BBSY, STIBOR, CDOR, SOFR, SONIA, SARON, NIBOR and BKBM. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies and limits and to continually monitor these risks. We regularly measure exposure to interest rate risk and determine whether or not any hedging transactions are necessary to mitigate exposure to changes in interest rates. As of December 31, 2022, we were not a party to any interest rate hedging arrangements.
+In March 2021, the U.K.’s Financial Conduct Authority publicly announced that all U.S. Dollar LIBOR settings will either cease to be provided by any administrator or no longer be representative (i) immediately after December 31, 2021 for one-week and two-month U.S. Dollar LIBOR settings and (ii) immediately after June 30, 2023 for the remaining U.S. Dollar LIBOR settings. Although most U.S. dollar LIBOR rates will continue to be published through June 30, 2023, the Financial Conduct Authority no longer compels panel banks to continue to contribute to LIBOR and the Federal Reserve Board, the Office of the Comptroller of the Currency, and the Federal Deposit Insurance Corporation have encouraged banks to cease entering into new contracts that use U.S. dollar LIBOR as a reference rate. The U.S. Federal Reserve, in conjunction with the Alternative Reference Rates Committee, a steering committee comprised of large U.S. financial institutions, supports replacing U.S.-dollar LIBOR with the Secured Overnight Financing Rate, or SOFR, a new index calculated by short-term repurchase agreements backed by Treasury securities. Some regulators have prohibited the use of any LIBOR benchmarks in new contracts and have required that regulated entities transition existing contracts to another benchmark prior to June 30, 2023.
+Although settings of such LIBOR benchmarks may continue to be available, such prohibitions and requirements may adversely affect the value of floating-rate debt securities in our portfolio or issued by us. Moreover, at this time, no consensus exists as to what rate or rates will become accepted alternatives to LIBOR. Although there are an increasing number of issuances utilizing SOFR or the Sterling Over Night Index Average, or SONIA, an alternative reference rate that is based on transactions, these alternative reference rates may not attain market acceptance as replacements for LIBOR. All of our loan agreements with our portfolio companies include fallback language in the event that LIBOR becomes unavailable. This language generally either includes a clearly defined alternative reference rate after LIBOR’s discontinuation or provides that the administrative agent may identify a replacement reference rate, typically with the consent of (or prior consultation with) the borrower. In certain cases, the administrative agent will be required to obtain the consent of either a majority of the lenders under the facility, or the consent of each lender, prior to identifying a replacement reference rate. In addition, any further changes or reforms to the determination or supervision of LIBOR may result in a sudden or prolonged increase or decrease in reported LIBOR, which could have an adverse impact on the market value for or value of any LIBOR-linked securities, loans, and other financial obligations or extensions of credit held by or due to us and could have a material adverse effect on our business, financial condition and results of operations.
+The transition away from LIBOR to alternative reference rates is complex and could have a material adverse effect on our business, financial condition and results of operations, including as a result of any changes in the pricing of our investments, changes to the documentation for certain of our investments and the pace of such
+98
+changes, disputes and other actions regarding the interpretation of current and prospective loan documentation or modifications to processes and systems.
+The U.S. Federal Reserve is currently embarking on an aggressive campaign of raising interest rates to address significant and persistent inflation. The goal of these interest rate increases is to slow economic growth and reduce price pressure. There is a significant chance that this central bank tightening cycle could force the U.S. into a recession, at which point interest rates and base rates would likely decrease. A prolonged reduction in interest rates will reduce our gross investment income and could result in a decrease in our net investment income if such decreases in SOFR are not offset by a corresponding increase in the spread over SOFR that we earn on any portfolio investments, a decrease in in our operating expenses, including with respect to our income incentive fee, or a decrease in the interest rate of our floating interest rate liabilities tied to SOFR.
+As of December 31, 2022, approximately $1,904.1 million (principal amount) of our debt portfolio investments bore interest at variable rates, which generally are either LIBOR-based or SOFR-based (or based on an equivalent applicable currency rate), and many of which are subject to certain floors.
+Based on our December 31, 2022 Consolidated Balance Sheet, the following table shows the annual impact on net income of hypothetical base rate changes in interest rates on our debt investments and borrowings (considering interest rate floors for variable rate instruments) assuming no changes in our investment and borrowing structure:
+(in thousands)Basis Point Change(1) | Interest Income | Interest Expense | Net Income(2)
+Up 300 basis points | 57,123 | 21,874 | 35,249
+Up 200 basis points | 38,082 | 14,583 | 23,499
+Up 100 basis points | 19,041 | 7,291 | 11,750
+Down 25 basis points | (4,760) | (1,823) | (2,937)
+Down 50 basis points | (9,521) | (3,646) | (5,875)
+(1) Excludes the impact of foreign currency exchange.
+(2) Excludes the impact of income based fees. See Note 2 to our Consolidated Financial Statements for more information on the income based fees.
+We may also have exposure to foreign currencies related to certain investments. Such investments are translated into U.S. dollars based on the spot rate at the relevant balance sheet date, exposing us to movements in the exchange rate. In order to reduce our exposure to fluctuations in exchange rates, we generally borrow in local foreign currencies under the February 2019 Credit Facility to finance such investments. As of December 31, 2022, we had borrowings denominated in Swedish kronas of 12.8kr million ($1.2 million U.S. dollars) with an interest rate of 4.375%, borrowings denominated in British pounds sterling of £68.6 million ($82.5 million U.S. dollars) with an interest rate of 4.960%, and borrowings denominated in Euros of €138.6 million ($147.9 million U.S. dollars) with an interest rate of 3.625%.
+Unused Commitments
+In the normal course of business, we are party to financial instruments with off-balance sheet risk, consisting primarily of unused commitments to extend financing to our portfolio companies. Since commitments may expire without being drawn upon, the total commitment amount does not necessarily represent future cash requirements. The balance of unused commitments to extend financing as of December 31, 2022 was as follows:
+Portfolio Company($ in thousands) | Investment Type | December 31, 2022
+Accurus Aerospace Corporation(1)(2) | Revolver | 1,152
+Amtech LLC(1) | Delayed Draw Term Loan | 1,527
+Amtech LLC(1) | Revolver | 545
+AnalytiChem Holding GmbH(1)(2)(3) | Bridge Revolver | 366
+99
+Portfolio Company($ in thousands) | Investment Type | December 31, 2022
+APC1 Holding(1)(3) | Delayed Draw Term Loan | 354
+Aquavista Watersides 2 LTD(1)(4) | Capex / Acquisition Facility | 2,543
+Arc Education(1)(3) | Delayed Draw Term Loan | 1,900
+Argus Bidco Limited(1)(4) | CAF Term Loan | 789
+Argus Bidco Limited(1)(2)(4) | RCF Bridge Term Loan | 168
+ASC Communications(2) | Revolver | 1,089
+Astra Bidco Limited(1)(4) | Delayed Draw Term Loan | 876
+ATL II MRO Holdings, Inc.(1)(2) | Revolver | 1,667
+Avance Clinical Bidco Pty Ltd(1)(5) | Delayed Draw Term Loan | 1,295
+Azalea Buyer, Inc.(1) | Delayed Draw Term Loan | 962
+Azalea Buyer, Inc.(1) | Revolver | 481
+Bariacum S.A.(1)(3) | Acquisition Facility | 2,028
+Beyond Risk Management, Inc.(1)(2) | Delayed Draw Term Loan | 2,423
+Biolam Group(1)(2)(3) | Delayed Draw Term Loan | 4,783
+Black Angus Steakhouses, LLC(1) | Delayed Draw Term Loan | 417
+Bounteous, Inc.(1) | Delayed Draw Term Loan | 2,840
+Brightpay Limited(1)(2)(3) | Delayed Draw Term Loan | 135
+BrightSign LLC(1)(2) | Revolver | 1,329
+CAi Software, LLC(1)(2) | Revolver | 943
+Canadian Orthodontic Partners Corp.(1)(2)(6) | Delayed Draw Term Loan | 110
+Catawba River Limited(1)(4) | Structured Junior Note | 12,635
+Centralis Finco S.a.r.l.(1)(3) | Incremental CAF Term Loan | 1,028
+CGI Parent, LLC(1) | Revolver | 1,653
+Classic Collision (Summit Buyer, LLC)(1) | Delayed Draw Term Loan | 78
+Comply365, LLC(1) | Revolver | 935
+Coyo Uprising GmbH(1)(2)(3) | Delayed Draw Term Loan | 419
+CSL Dualcom(1)(4) | Capex / Acquisition Term Loan | 142
+DataServ Integrations, LLC(1)(2) | Revolver | 481
+DecksDirect, LLC(1) | Revolver | 218
+DISA Holdings Corp.(1)(2) | Delayed Draw Term Loan | 1,368
+DISA Holdings Corp.(1)(2) | Revolver | 416
+DreamStart Bidco SAS (d/b/a SmartTrade)(1)(2)(3) | Acquisition Facility | 579
+Dune Group(1)(3) | Delayed Draw Term Loan | 624
+Dwyer Instruments, Inc.(1) | Delayed Draw Term Loan | 5,164
+Eclipse Business Capital, LLC(1) | Revolver | 17,455
+EMI Porta Holdco LLC(1)(2) | Delayed Draw Term Loan | 9,272
+EMI Porta Holdco LLC(1)(2) | Revolver | 1,471
+EPS NASS Parent, Inc.(1) | Delayed Draw Term Loan | 257
+eShipping, LLC(1) | Delayed Draw Term Loan | 1,650
+eShipping, LLC(1) | Revolver | 1,486
+Eurofins Digital Testing International LUX Holding SARL(1)(2)(3) | Delayed Draw Term Loan | 2,639
+Eurofins Digital Testing International LUX Holding SARL(1)(2)(3) | Delayed Draw Term Loan | 528
+Events Software BidCo Pty Ltd(1)(2) | Delayed Draw Term Loan | 640
+100
+Portfolio Company($ in thousands) | Investment Type | December 31, 2022
+Express Wash Acquisition Company, LLC(1) | Revolver | 115
+F24 (Stairway BidCo GmbH)(1)(2)(3) | Acquisition Term Loan | 246
+Fineline Technologies, Inc.(1)(2) | Delayed Draw Term Loan | 180
+Footco 40 Limited(1)(4) | Delayed Draw Term Loan | 766
+Fortis Payment Systems, LLC(1)(2) | Delayed Draw Term Loan | 925
+FragilePak LLC(1) | Delayed Draw Term Loan | 2,354
+GB Eagle Buyer, Inc.(1)(2) | Revolver | 2,581
+Global Academic Group Limited(1)(7) | Term Loan | 451
+GPZN II GmbH(1)(2)(3) | CAF Term Loan | 560
+Greenhill BV(1)(3) | Capex Acquisition Facility | 255
+Groupe Product Life(1)(2)(3) | Delayed Draw Term Loan | 441
+Gusto Aus BidCo Pty Ltd(1)(2)(5) | Delayed Draw Term Loan | 223
+HeartHealth Bidco Pty Ltd(1)(2)(5) | Delayed Draw Term Loan | 313
+Heartland Veterinary Partners, LLC(1)(2) | Delayed Draw Term Loan | 267
+Heavy Construction Systems Specialists, LLC(1) | Revolver | 2,632
+HEKA Invest(1)(2)(3) | Delayed Draw Term Loan | 555
+HTI Technology & Industries(1)(2) | Delayed Draw Term Loan | 2,045
+HTI Technology & Industries(1)(2) | Revolver | 1,364
+HW Holdco, LLC (Hanley Wood LLC)(1) | Delayed Draw Term Loan | 913
+Innovad Group II BV(1)(2)(3) | Delayed Draw Term Loan | 1,261
+INOS 19-090 GmbH(1)(3) | Acquisition Facility | 2,380
+Interstellar Group B.V.(1)(2)(3) | Delayed Draw Term Loan | 1,310
+Interstellar Group B.V.(1)(3) | Delayed Draw Term Loan | 55
+Isolstar Holding NV (IPCOM)(1)(2)(3) | Delayed Draw Term Loan | 744
+ITI Intermodal, Inc.(1) | Delayed Draw Term Loan | 103
+ITI Intermodal, Inc.(1) | Revolver | 118
+Jaguar Merger Sub Inc.(1) | Delayed Draw Term Loan | 422
+Jaguar Merger Sub Inc.(1) | Revolver | 490
+Jocassee Partners LLC | Joint Venture | 65,000
+Jon Bidco Limited(1)(7) | Capex & Acquisition Facility | 1,441
+Jones Fish Hatcheries & Distributors LLC(1) | Revolver | 418
+Kano Laboratories LLC(1) | Delayed Draw Term Loan | 153
+Kano Laboratories LLC(1) | Delayed Draw Term Loan | 2,830
+Kemmerer Operations, LLC(1) | Delayed Draw Term Loan | 908
+Lambir Bidco Limited(1)(2)(3) | Delayed Draw Term Loan | 1,766
+Lattice Group Holdings Bidco Limited(1)(2) | Delayed Draw Term Loan | 298
+LeadsOnline, LLC(1) | Revolver | 2,603
+Lifestyle Intermediate II, LLC(1)(2) | Revolver | 2,500
+LivTech Purchaser, Inc.(1)(2) | Delayed Draw Term Loan | 138
+Marmoutier Holding B.V.(1)(3) | Delayed Draw Term Loan | 24
+Marmoutier Holding B.V.(1)(2)(3) | Revolver | 106
+Marshall Excelsior Co.(1) | Revolver | 413
+MC Group Ventures Corporation(1) | Delayed Draw Term Loan | 296
+Mercell Holding AS(1)(8) | Capex Acquisition Facility | 797
+101
+Portfolio Company($ in thousands) | Investment Type | December 31, 2022
+Modern Star Holdings Bidco Pty Limited(1)(2)(5) | Term Loan | 968
+Murphy Midco Limited(1)(2)(4) | Delayed Draw Term Loan | 407
+Narda Acquisitionco., Inc.(1)(2) | Revolver | 1,180
+Nexus Underwriting Management Limited(1)(2)(4) | Acquisition Facility | 443
+Novotech Aus Bidco Pty Ltd(1)(2) | Capex & Acquisition Facility | 809
+NPM Investments 28 B.V.(1)(3) | Delayed Draw Term Loan | 463
+OA Buyer, Inc.(1) | Revolver | 1,331
+OAC Holdings I Corp.(1) | Revolver | 607
+Omni Intermediate Holdings, LLC(1)(2) | Delayed Draw Term Loan | 2,289
+OSP Hamilton Purchaser, LLC(1)(2) | Revolver | 187
+PDQ.Com Corporation(1) | Delayed Draw Term Loan | 6,885
+Polara Enterprises, L.L.C.(1) | Revolver | 545
+Premium Invest(1)(3) | Delayed Draw Term Loan | 2,882
+Profit Optics, LLC(1) | Revolver | 484
+Protego Bidco B.V.(1)(2)(3) | Delayed Draw Term Loan | 792
+PSP Intermediate 4, L.L.C.(1)(2)(3) | Delayed Draw Term Loan | 727
+R1 Holdings, LLC(1) | Delayed Draw Term Loan | 2,623
+R1 Holdings, LLC(1) | Revolver | 1,601
+RA Outdoors, LLC (1)(2) | Revolver | 1,235
+Randys Holdings, Inc.(1)(2) | Delayed Draw Term Loan | 4,412
+Randys Holdings, Inc.(1)(2) | Revolver | 1,571
+Rep Seko Merger Sub LLC(1) | Delayed Draw Term Loan | 725
+Reward Gateway (UK) Ltd(1)(2)(4) | Acquisition Facility | 600
+Royal Buyer, LLC(1) | Delayed Draw Term Loan | 2,209
+Royal Buyer, LLC(1) | Revolver | 1,340
+RTIC Subsidiary Holdings, LLC(1)(2) | Revolver | 2,381
+Sanoptis S.A.R.L.(1)(3) | Acquisition Capex Facility | 1,751
+Scaled Agile, Inc.(1) | Delayed Draw Term Loan | 416
+Scaled Agile, Inc.(1) | Revolver | 336
+Scout Bidco B.V.(1)(3) | Delayed Draw Term Loan | 2,270
+Scout Bidco B.V.(1)(3) | Revolver | 1,030
+Security Holdings B.V.(1)(3) | Delayed Draw Term Loan | 2,134
+Security Holdings B.V.(1)(3) | Revolver | 1,067
+Sereni Capital NV(1)(3) | Term Loan | 109
+Smartling, Inc.(1)(2) | Delayed Draw Term Loan | 1,978
+Smartling, Inc.(1)(2) | Revolver | 1,176
+Smile Brands Group, Inc.(1)(2) | Delayed Draw Term Loan | 38
+Soho Square III Debtco II SARL(1)(2)(4) | Delayed Draw Term Loan | 3,383
+Solo Buyer, L.P.(1)(2) | Revolver | 1,995
+Sparus Holdings, LLC (f/k/a Sparus Holdings, Inc.)(1)(2) | Delayed Draw Term Loan | 666
+Sparus Holdings, LLC (f/k/a Sparus Holdings, Inc.)(1)(2) | Revolver | 156
+Spatial Business Systems LLC(1)(2) | Delayed Draw Term Loan | 7,500
+Spatial Business Systems LLC(1)(2) | Revolver | 1,406
+SSCP Pegasus Midco Limited(1)(4) | Delayed Draw Term Loan | 4,664
+102
+Portfolio Company($ in thousands) | Investment Type | December 31, 2022
+Superjet Buyer, LLC(1) | Revolver | 1,825
+Syntax Systems Ltd(1)(2) | Delayed Draw Term Loan | 1,933
+Syntax Systems Ltd(1)(2) | Revolver | 337
+Tank Holding Corp (1)(2) | Revolver | 698
+Tanqueray Bidco Limited(1)(2)(4) | Capex Facility | 1,088
+Techone B.V.(1)(2)(3) | Revolver | 203
+Tencarva Machinery Company, LLC(1) | Revolver | 1,129
+The Caprock Group, Inc. (aka TA/TCG Holdings, LLC)(1) | Delayed Draw Term Loan | 2,811
+The Caprock Group, Inc. (aka TA/TCG Holdings, LLC)(1) | Revolver | 827
+The Cleaver-Brooks Company, Inc.(1) | Revolver | 2,826
+The Hilb Group, LLC(1)(2) | Delayed Draw Term Loan | 1,182
+Trader Corporation(1)(2)(6) | Revolver | 345
+TSYL Corporate Buyer, Inc.(1)(2) | Delayed Draw Term Loan | 1,681
+TSYL Corporate Buyer, Inc.(1)(2) | Revolver | 177
+Turbo Buyer, Inc.(1)(2) | Delayed Draw Term Loan | 1,350
+Union Bidco Limited(1)(2)(4) | Acquisition Facility | 78
+United Therapy Holding III GmbH(1)(2)(3) | Acquisition Facility | 1,170
+USLS Acquisition, Inc. (f/k/a US Legal Support, Inc.)(1)(2) | Delayed Draw Term Loan | 3,629
+W2O Holdings, Inc.(1) | Delayed Draw Term Loan | 2,622
+Waccamaw River LLC(2) | Joint Venture | 2,480
+Woodland Foods, Inc.(1)(2) | Line of Credit | 456
+WWEC Holdings III Corp(1)(2) | Delayed Draw Term Loan | 3,106
+WWEC Holdings III Corp(1)(2) | Revolver | 1,366
+Xeinadin Bidco Limited(1)(2)(4) | CAF Term Loan | 3,109
+ZB Holdco LLC(1)(2) | Delayed Draw Term Loan | 1,352
+ZB Holdco LLC(1) | Revolver | 845
+Zeppelin Bidco Limited(1)(2)(4) | Capex / Acquisition Facility | 2,516
+Total unused commitments to extend financing | 308,532
+(1)The Adviser’s estimate of the fair value of the current investments in these portfolio companies includes an analysis of the fair value of any unfunded commitments.
+(2)Represents a commitment to extend financing to a portfolio company where one or more of our current investments in the portfolio company are carried at less than cost.
+(3)Actual commitment amount is denominated in Euros. Commitment was translated into U.S. dollars based on the spot rate at the relevant balance sheet date.
+(4)Actual commitment amount is denominated in British pounds sterling. Commitment was translated into U.S. dollars based on the spot rate at the relevant balance sheet date.
+(5)Actual commitment amount is denominated in Australian dollars. Commitment was translated into U.S. dollars based on the spot rate at the relevant balance sheet date.
+(6)Actual commitment amount is denominated in Canadian dollars. Commitment was translated into U.S. dollars based on the spot rate at the relevant balance sheet date.
+(7)Actual commitment amount is denominated in New Zealand dollars. Commitment was translated into U.S. dollars based on the spot rate at the relevant balance sheet date.
+(8)Actual commitment amount is denominated in Norwegian Kroner. Commitment was translated into U.S. dollars based on the spot rate at the relevant balance sheet date.
+In the normal course of business, we guarantee certain obligations in connection with our portfolio companies (in particular, certain controlled portfolio companies). Under these guarantee arrangements, payments may be required to be made to third parties if such guarantees are called upon or if the portfolio companies were to default on their related obligations, as applicable. As of December 31, 2022 and 2021, we had guaranteed €9.9 million ($10.6 million U.S. dollars and $11.3 million U.S. dollars, respectively) relating to credit facilities among Erste Bank
+103
+and MVC Automotive Group Gmbh, or MVC Auto that matures in December 2025. We would be required to make payments to Erste Bank if MVC Auto were to default on their related payment obligations. None of the credit facility guarantees are recorded as a liability on our Consolidated Balance Sheets. As such, the credit facility liabilities are considered in the valuation of our investments in MVC Auto. The guarantees denominated in foreign currencies were translated into U.S. dollars based on the spot rate at the relevant balance sheet date.
+Recent Developments
+Subsequent to December 31, 2022, we made approximately $118.9 million of new commitments, of which $74.0 million closed and funded. The $74.0 million of investments consists of $18.1 million of first lien senior secured debt investments, $10.9 million of equity investments and a $45.0 million preferred equity co-investment alongside certain affiliates in a portfolio company focused on directly originated, litigation finance loans to mass tort law firms. The weighted average yield of the debt investments was 10.8%. In addition, we funded $4.4 million of previously committed revolvers and delayed draw term loans.
+On February 23, 2023, the Board declared a quarterly distribution of $0.25 per share payable on March 15, 2023 to holders of record as of March 8, 2023.
+Item 7A. 

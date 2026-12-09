@@ -1,0 +1,37 @@
+# OFS 10-Q period 2014-03-31 filed 2014-05-09 acc 0001144204-14-029066
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks,
+including changes in interest rates. At March 31, 2014, 84% of our debt investments bore interest at floating interest rates and
+16% of our debt investments bore fixed interest rates. The interest rates on our debt investments bearing floating interest rates
+are usually based on a floating LIBOR, and the debt investments typically contain interest rate re-set provisions that adjust applicable
+interest rates to current rates on a periodic basis. All of the debt investments bearing floating interest rates in our portfolio
+as of March 31, 2014 had interest rate floors, which have effectively converted those debt investments to fixed rate debt investments
+in the current interest rate environment.
+In addition, the OFS Capital WM Facility
+has a floating interest rate provision, and we expect that other credit facilities into which we may enter in the future may have
+floating interest rate provisions.
+Assuming that our consolidated balance
+sheet as of March 31, 2014 was to remain constant, and that we took no actions to alter our existing interest rate sensitivity,
+the following table shows the annualized impact of hypothetical base rate changes in interest rates.
+Interest | Interest | Net increase
+Basis point increase(1) | income | expense | (decrease)
+(Amounts in thousands)
+100 | 169 | (1,049 | (880
+200 | 1,841 | (2,098 | (257
+300 | 3,724 | (3,147 | 577
+400 | 5,607 | (4,196 | 1,411
+500 | 7,490 | (5,245 | 2,245
+(1) | A decline in interest rates would not have a material impact on our consolidated financial statements.
+Although we believe that the foregoing
+analysis is indicative of our sensitivity to interest rate changes, it does not adjust for potential changes in the credit market,
+credit quality, size and composition of the assets in our portfolio, and other business developments, including borrowings under
+our credit facility, that could affect net increase in net assets resulting from operations, or net income. Accordingly, no assurances
+can be given that actual results would not differ materially from the statement above.
+We are subject to financial market risks,
+including changes in interest rates. Changes in interest rates affect both our cost of funding and the valuation of our investment
+portfolio. Our risk management systems and procedures are designed to identify and analyze our risk, to set appropriate policies
+and limits and to continually monitor these risks and limits by means of reliable administrative and information systems and other
+policies and programs. Our investment portfolio and investment income may be affected by changes in various interest rates, including
+LIBOR and prime rates.
+52
+

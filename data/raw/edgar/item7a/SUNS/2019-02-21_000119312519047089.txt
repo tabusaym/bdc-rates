@@ -1,0 +1,15 @@
+# SUNS 10-K period 2018-12-31 filed 2019-02-21 acc 0001193125-19-047089
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. During the fiscal year ended December 31, 2018, certain of
+the investments in our comprehensive investment portfolio had floating interest rates. These floating rate investments were primarily based on floating LIBOR and typically have durations of one to three months after which they reset to current
+market interest rates. Additionally, some of these investments have LIBOR floors. The Company also has revolving credit facilities that are generally based on floating LIBOR. Assuming no changes to our balance sheet as of December 31, 2018 and
+no new defaults by portfolio companies, a hypothetical one-quarter of one percent decrease in LIBOR on our comprehensive floating rate assets and liabilities would reduce our net investment income by three
+cents per average share over the next twelve months. Assuming no changes to our balance sheet as of December 31, 2018 and no new defaults by portfolio companies, a hypothetical one percent increase in LIBOR on our comprehensive floating rate
+assets and liabilities would increase our net investment income by approximately eleven cents per average share over the next twelve months. However, we may hedge against interest rate fluctuations from time-to-time by using standard hedging instruments such as futures, options, swaps and forward contracts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse
+changes in interest rates, they may also limit our ability to participate in any benefits of certain changes in interest rates with respect to our portfolio of investments. At December 31, 2018, we have no interest rate hedging instruments
+outstanding on our balance sheet.
+Increase (Decrease) in LIBOR | (0.25 | %) | 1.00
+Increase (Decrease) in Net Investment Income Per Share Per Year | (0.03 | 0.11
+76
+Table of Contents
+

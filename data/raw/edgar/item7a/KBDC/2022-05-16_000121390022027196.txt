@@ -1,0 +1,25 @@
+# KBDC 10-Q period 2022-03-31 filed 2022-05-16 acc 0001213900-22-027196
+Quantitative and Qualitative Disclosures About Market Risk.
+We
+are subject to financial market risks, including changes in interest rates. Interest rate sensitivity refers to the change in our earnings
+that may result from changes in the level of interest rates. Because we fund a portion of our investments with borrowings, our net investment
+income will be affected by the difference between the rate at which we invest and the rate at which we borrow. As a result, there can
+be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+Assuming
+that the consolidated statement of assets and liabilities as of March 31, 2022 were to remain constant and that we took no actions to
+alter our existing interest rate sensitivity, the following table shows the annualized impact ($ in millions) of hypothetical base rate
+changes in interest rate (considering interest rate floors for floating rate instruments).
+Change in Interest Rates | Increase (Decrease) in Interest Income | Increase (Decrease) in Interest Expense | Net Increase (Decrease) in Net Investment Income
+Down 25 basis points | - | (0.6 | 0.6
+Up 75 basis points | 4.4 | 1.8 | 2.6
+Up 100 basis points | 6.0 | 2.4 | 3.6
+Up 200 basis points | 12.1 | 4.8 | 7.3
+Up 300 basis points | 18.3 | 7.3 | 11.0
+The
+data in the table is based on the Company’s current statement of assets and liabilities.
+We
+may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts subject
+to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also
+limit our ability to participate in benefits of lower interest rates with respect to our portfolio of investments with fixed interest
+rates.
+

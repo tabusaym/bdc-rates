@@ -1,0 +1,29 @@
+# FSKR 10-Q period 2013-09-30 filed 2013-11-14 acc 0001193125-13-442187
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates. As of September 30, 2013, 69.7% of our portfolio investments (based on fair value) paid variable interest rates, 29.3%
+paid fixed interest rates, 0.8% were non-income producing equity or other investments and the remainder (0.2%) were income-producing equity or other investments. A rise in the general level of interest rates can be expected to lead to higher
+interest rates applicable to any variable rate investments we hold and to declines in the value of any fixed rate investments we hold. To the extent that a substantial portion of our investments may be in variable rate investments, an increase in
+interest rates would make it easier for us to meet or exceed our incentive fee hurdle rate, as described in the investment advisory and administrative services agreement we have entered into with FSIC II Advisor, and may result in a substantial
+increase in our net investment income and to the amount of incentive fees payable to FSIC II Advisor with respect to our increased pre-incentive fee net investment income.
+Pursuant to the terms of the credit facility which Cooper River maintains with Citibank, Cooper River borrows at a floating rate based on LIBOR. Under the terms of the JPM Facility, Cobbs Creek pays
+interest to JPM at a fixed rate. To the extent that any present or future credit facilities, total return swap agreements or other financing arrangements that we or any of our subsidiaries enter into are based on a floating interest rate, we will be
+subject to risks relating to changes in market interest rates. In periods of rising interest rates when we or our subsidiaries have such debt outstanding or financing arrangements in effect, our interest expense would increase, which could reduce
+our net investment income, especially to the extent we hold fixed rate investments.
+73
+Table of Contents
+The following table shows the effect over a twelve month period of changes in interest rates
+on our interest income, interest expense and net interest income, assuming no changes in our investment portfolio and borrowing arrangements in effect as of September 30, 2013 (dollar amounts are presented in thousands):
+LIBOR Basis Point Change | Increase(Decrease) in InterestIncome(1) | Increase(Decrease) in InterestExpense | Increase(Decrease) inNet InterestIncome | PercentageChange in NetInterest Income
+Down 25 basis points | (171 | (417 | 246 | 0.1
+Current LIBOR | — | — | — | —
+Up 100 basis points | 1,245 | 1,670 | (425 | (0.2 | )%
+Up 300 basis points | 30,485 | 5,009 | 25,476 | 12.5
+Up 500 basis points | 60,167 | 8,349 | 51,818 | 25.4
+(1) | Assumes no defaults or prepayments by portfolio companies over the next twelve months.
+We expect that our long-term investments will be financed primarily with equity and debt. If deemed prudent, we may use interest rate
+risk management techniques in an effort to minimize our exposure to interest rate fluctuations. These techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act. Adverse developments resulting from
+changes in interest rates or hedging transactions could have a material adverse effect on our business, financial condition and results of operations. During the nine months ended September 30, 2013, we did not engage in interest rate hedging
+activities.
+In addition, we may have risk regarding portfolio valuation. See “Item 2. Management’s Discussion and
+Analysis of Financial Condition and Results of Operations—Critical Accounting Policies—Valuation of Portfolio Investments.”
+

@@ -1,0 +1,42 @@
+# MAIN 10-K period 2019-12-31 filed 2020-02-28 acc 0001047469-20-001108
+Quantitative and Qualitative Disclosures about Market Risk
+We are subject to financial market risks, including changes in interest rates. Changes in interest rates may affect both our interest expense on
+the debt outstanding under our Credit Facility and our interest income from portfolio investments. Our risk management systems and procedures are designed to identify and analyze our risk, to set
+appropriate policies and limits and to continually monitor these risks. Our investment
+75
+Table of Contents
+income
+will be affected by changes in various interest rates, including LIBOR and prime rates, to the extent that any debt investments include floating interest rates. See "Risk
+Factors — Risks Relating to Our Business and Structure — The interest rates of our floating-rate loans to our portfolio companies and for any of our borrowings
+that extend beyond 2021 might be subject to change based on recent regulatory changes." for more information regarding risks associated with our debt investments and borrowings that utilize LIBOR as a
+reference rate.
+The
+majority of our debt investments are made with either fixed interest rates or floating-rates that are subject to contractual minimum interest rates for the term of the investment. As
+of December 31, 2019, approximately 74% of our debt investment portfolio (at cost) bore interest at floating rates, 88% of which were subject to contractual minimum interest rates. Our interest
+expense will be affected by changes in the published LIBOR rate in connection with our Credit Facility; however, the interest rates on our outstanding SBIC debentures, 4.50% Notes due 2022 and 5.20%
+Notes, which collectively comprise the majority of our outstanding debt, are fixed for the life of such debt. As of December 31, 2019, we had not entered into any interest rate hedging
+arrangements. Due to our limited use of derivatives, we have claimed an exclusion from the definition of the term "commodity pool operator" under the Commodity Exchange Act and, therefore, are not
+subject to registration or regulation as a pool operator under such Act. The following table shows the approximate annualized increase or decrease in the components of net investment income due to
+hypothetical base rate changes in interest rates, assuming no changes in our investments and borrowings as of December 31, 2019.
+Basis Point Change | Increase (Decrease) in Interest Income | (Increase) Decrease in Interest Expense | Increase (Decrease) in Net Investment Income | Increase (Decrease) in Net Investment Income per Share
+(dollars in thousands)
+(200) | (13,324 | 5,288 | (8,036 | (0.13
+(175) | (13,175 | 5,250 | (7,925 | (0.12
+(150) | (12,724 | 4,500 | (8,224 | (0.13
+(125) | (12,236 | 3,750 | (8,486 | (0.13
+(100) | (11,734 | 3,000 | (8,734 | (0.14
+(75) | (10,017 | 2,250 | (7,767 | (0.12
+(50) | (6,747 | 1,500 | (5,247 | (0.08
+(25) | (3,414 | 750 | (2,664 | (0.04
+25 | 3,455 | (750 | 2,705 | 0.04
+50 | 7,007 | (1,500 | 5,507 | 0.09
+100 | 14,112 | (3,000 | 11,112 | 0.17
+200 | 28,322 | (6,000 | 22,322 | 0.35
+The
+hypothetical results assume that all LIBOR and prime rate changes would be effective on the first day of the period. However, the contractual LIBOR and prime rate reset dates would
+vary throughout the period, on
+either a monthly or quarterly basis, for both our investments and our Credit Facility. The hypothetical results would also be impacted by the changes in the amount of debt outstanding under our Credit
+Facility (with an increase (decrease) in the debt outstanding under the Credit Facility resulting in an (increase) decrease in the hypothetical interest expense).
+76
+Table of Contents
+

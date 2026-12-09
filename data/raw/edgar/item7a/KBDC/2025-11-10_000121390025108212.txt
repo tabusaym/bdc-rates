@@ -1,0 +1,34 @@
+# KBDC 10-Q period 2025-09-30 filed 2025-11-10 acc 0001213900-25-108212
+Quantitative and Qualitative Disclosures
+About Market Risk.
+We are subject to financial market risks, including
+valuation risk and changes in interest rates.
+Valuation Risk. The majority of our investments
+are in instruments that do not have readily ascertainable market prices and the Adviser, as our valuation designee, will value these securities
+at fair value as determined in good faith under procedures approved by our Board of Directors. There is no single standard for determining
+fair value in good faith. As a result, determining fair value requires that judgment be applied to the specific facts and circumstances
+of each portfolio investment while employing a consistently applied valuation process for the types of investments we make. If we were
+required to liquidate a portfolio investment in a forced or liquidation sale, we may realize amounts that are different from the amounts
+presented and such differences could be material.
+Interest Rate Risk. Interest rate sensitivity
+refers to the change in our earnings that may result from changes in the level of interest rates. Because we fund a portion of our investments
+with borrowings, our net investment income will be affected by the difference between the rate at which we invest and the rate at which
+we borrow. As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse
+effect on our net investment income.
+Assuming that the consolidated statement of assets
+and liabilities as of September 30, 2025 were to remain constant and that we took no actions to alter our existing interest rate sensitivity,
+the following table shows the annualized impact ($ in millions) of hypothetical base rate changes in interest rate (considering interest
+rate floors for floating rate instruments). We do not include investments on non-accrual status and classified as non-income producing
+as of September 30, 2025 in this calculation.
+Change in Interest Rates | Increase (Decrease) in Interest Income | Increase (Decrease) in Interest Expense | Net Increase (Decrease) in Net Investment Income
+Down 200 basis points | (42.1 | (21.6 | (20.5
+Down 100 basis points | (21.1 | (10.8 | (10.3
+Up 100 basis points | 21.1 | 10.8 | 10.3
+Up 200 basis points | 42.1 | 21.6 | 20.5
+The data in the table is based on the Company’s
+current statement of assets and liabilities.
+We may hedge against interest rate fluctuations
+by using standard hedging instruments such as futures, options and forward contracts subject to the requirements of the 1940 Act. While
+hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in benefits
+of lower interest rates with respect to our portfolio of investments with fixed interest rates.
+

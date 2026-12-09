@@ -1,0 +1,21 @@
+# SCM 10-Q period 2024-09-30 filed 2024-11-07 acc 0001558370-24-014910
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. In September 2024, the U.S. Federal Reserve (the "Federal Reserve") reduced interest rates for the first time since March 2020 amidst the COVID-19 pandemic, bringing the target for the federal funds rate down to 4.75% - 5.00% from 5.25% - 5.50%. As of September 30, 2024 and December 31, 2023, 95% and 98% of the loans in our portfolio bore interest at a floating rate, respectively. These floating rate loans typically bear interest in reference to SOFR, which is indexed to 30-day or 90-day SOFR rates, subject to an interest rate floor. As of September 30, 2024 and December 31, 2023, the weighted average interest rate floor on our floating rate loans was 1.44% and 1.26%, respectively.
+Assuming that the consolidated statement of assets and liabilities as of September 30, 2024 was to remain constant and no actions were taken to alter the existing interest rate sensitivity, the following table shows the annual impact on net income of changes in interest rates:
+| | | | | | | | |
+| | ($ in millions)
+| Interest | | Interest | | Net Interest
+Change in Basis Points(2) | | Income | | | Expense(3) | | | Income(1)
+Up 200 basis points | | 15.6 | | (3.1) | | 12.5
+Up 150 basis points | | 11.7 | | | (2.4) | | 9.3
+Up 100 basis points | | 7.8 | | | (1.6) | | 6.2
+Up 50 basis points | | | 3.9 | | | (0.8) | | 3.1
+Down 50 basis points | | | (3.9) | | | 0.8 | | | (3.1)
+Down 100 basis points | | | (7.8) | | | 1.6 | | | (6.2)
+Down 150 basis points | | | (11.7) | | | 2.4 | | | (9.3)
+Down 200 basis points | | | (15.6) | | | 3.1 | | | (12.5)
+(1) | Excludes the impact of incentive fees based on pre-incentive fee net investment income. See Note 2 to the consolidated financial statements contained herein for more information on the incentive fee.
+(2) | At September 30, 2024, the three-month SOFR rate was 459 basis points. This table assumes floating rates would not fall below zero.
+(3) | Includes the impact of the 25 bps SOFR floor in place on the Credit Facility.
+Although we believe that this measure is indicative of our sensitivity to interest rate changes, it does not adjust for potential changes in credit quality, size and composition of the assets on the balance sheet and other business developments that could affect net increase in net assets resulting from operations. Accordingly, no assurances can be given that actual results would not differ materially from the potential outcome simulated by this estimate. We may hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contacts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to our portfolio of investments. For the three months ended September 30, 2024 and 2023, we did not engage in hedging activities.
+

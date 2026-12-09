@@ -1,0 +1,14 @@
+# GECC 10-K period 2018-12-31 filed 2019-03-13 acc 0001564590-19-007451
+Quantitative and Qualitative Disclosures About Market Risk.
+We are subject to financial market risks, including changes in interest rates. As of December 31, 2018, six debt investments in our portfolio bore interest at a fixed rate, and the remaining 20 debt investments were at variable rates, representing approximately $74.8 million and $103.2 million in principal debt, respectively. As of December 31, 2017, seven debt investments in our portfolio bore interest at a fixed rate, and the remaining 17 debt investments were at variable rates, representing approximately $85.4 million and $79.2 million in principal debt, respectively. The variable rates are based upon LIBOR.
+To illustrate the potential impact of a change in the underlying interest rate on our net investment income, we have assumed a 1%, 2%, and 3% increase and 1%, 2%, and 3% decrease in the underlying LIBOR rate, and no other change in our portfolio as of December 31, 2018. We have also assumed there are no outstanding floating rate borrowings by the Company. See the below table for the effect the rate changes would have on net investment income.
+LIBOR Increase (Decrease) | Increase (decrease) of Net Investment Income
+3.00% | $3,453
+2.00% | 2,302
+1.00% | 1,151
+(1.00)% | (1,145)
+(2.00)% | (2,094)
+(3.00)% | (2,626)
+Although we believe that this analysis is indicative of our existing interest rate sensitivity at December 31, 2018, it does not adjust for changes in the credit quality, size and composition of our portfolio, and other business developments, including borrowing under a credit facility, that could affect the net increase in net assets resulting from operations. Accordingly, no assurances can be given that actual results would not differ materially from the results under this hypothetical analysis.
+We may in the future hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in our portfolio with fixed interest rates.
+

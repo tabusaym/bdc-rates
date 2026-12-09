@@ -1,0 +1,17 @@
+# GLAD 10-Q period 2019-06-30 filed 2019-08-05 acc 0001193125-19-212962
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market
+changes that affect market sensitive instruments. The prices of securities held by us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the general
+economy; overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The primary risk we
+believe we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment income is dependent upon the difference between the rate at which we borrow funds and the rate at which we invest those funds. As a
+result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We use a combination of debt and equity capital to finance our investing activities. We may
+use interest rate risk management techniques from time to time to limit our exposure to interest rate fluctuations. Such techniques may include various interest rate hedging activities to the extent permitted by the 1940 Act.
+All of our variable-rate debt investments have rates generally associated with either the current LIBOR or prime rate. As of June 30, 2019, our portfolio
+of debt investments on a principal basis consisted of the following:
+Variable rates | 88.2
+Fixed rates | 11.8
+Total: | 100.0
+There have been no material changes in the quantitative and qualitative market risk disclosures for the nine months ended
+June 30, 2019 from that disclosed in our Annual Report.
+

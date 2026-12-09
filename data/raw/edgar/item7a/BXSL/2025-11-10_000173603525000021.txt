@@ -1,0 +1,17 @@
+# BXSL 10-Q period 2025-09-30 filed 2025-11-10 acc 0001736035-25-000021
+Quantitative and Qualitative Disclosures About Market Risk.
+Uncertainty with respect to the economic conditions has introduced significant volatility in the financial markets, and the effect of the volatility could materially impact our market risks. We are subject to financial market risks, including valuation risk and interest rate risk. Our exposure to valuation risk has not materially changed from what was previously disclosed in our Annual Report on Form 10-K for the year ended December 31, 2024.
+Interest Rate Risk
+Interest rate sensitivity refers to the change in earnings that may result from changes in the level of interest rates. We intend to fund portions of our investments with borrowings, and at such time, our net investment income will be affected by the difference between the rate at which we invest and the rate at which we borrow. Accordingly, we cannot assure shareholders that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+In a declining interest rate environment, the difference between the total interest income earned on interest earning assets and the total interest expense incurred on interest bearing liabilities may be compressed, reducing our net income and potentially adversely affecting our operating results. Conversely, in a rising interest rate environment, such difference could potentially increase thereby increasing our net income as indicated per the table below. Until September 2025, the Federal Reserve had held interest rates steady this year. Despite the interest rate reductions in September 2025 and October 2025, rates remain elevated relative to the interest rate environment prior to the inflationary spike in 2022-2023.
+As of September 30, 2025, 99.4% of our performing debt investments based on fair value in our portfolio were at floating rates. Based on our Condensed Consolidated Statements of Assets and Liabilities as of September 30, 2025, the following table shows the annualized impact on net income of hypothetical base rate changes in interest rates (considering interest rate floors and ceilings for floating rate instruments assuming no changes in our investment and borrowing structure) (dollar amounts in thousands):
+Interest Income | Interest Expense | Net Income (1)
+Up 300 basis points | 417,780 | (95,015) | 322,765
+Up 200 basis points | 278,520 | (63,343) | 215,177
+Up 100 basis points | 139,260 | (31,672) | 107,588
+Down 100 basis points | (139,253) | 31,672 | (107,581)
+Down 200 basis points | (277,773) | 63,343 | (214,430)
+Down 300 basis points | (410,406) | 95,015 | (315,391)
+(1)Excludes the impact of incentive fees. See “Item 1. Financial Statements—Notes to Condensed Consolidated Financial Statements—Note 3. Agreements and Related Party Transactions” for further information.
+We may in the future hedge against interest rate fluctuations by using hedging instruments such as additional interest rate swaps, futures, options and forward contracts. While hedging activities may mitigate our exposure to adverse fluctuations in interest rates, certain hedging transactions that we may enter into in the future, such as interest rate swap agreements, may also limit our ability to participate in the benefits of changes in interest rates with respect to our portfolio investments.
+

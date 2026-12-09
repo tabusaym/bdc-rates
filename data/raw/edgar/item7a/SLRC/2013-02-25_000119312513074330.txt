@@ -1,0 +1,18 @@
+# SLRC 10-K period 2012-12-31 filed 2013-02-25 acc 0001193125-13-074330
+Quantitative and Qualitative Disclosure about Market Risk
+We are subject to financial market risks, including changes in interest rates. During the fiscal year ended December 31, 2012, certain of the investments in our portfolio had floating interest rates.
+These floating rate investments were primarily based on floating LIBOR and typically have durations of one to three months after which they reset to current market interest rates. Additionally, some of these investments have LIBOR floors. The
+Company also has revolving credit facilities that are based on floating LIBOR. Assuming no changes to our balance sheet as of December 31, 2012, a hypothetical one percent increase in LIBOR on our floating rate assets and liabilities would
+decrease our earnings by approximately six cents per average share over the next twelve months. Assuming no changes to our balance sheet as of December 31, 2012, a hypothetical one-quarter of one percent decrease in LIBOR on our floating rate
+assets and liabilities would increase our earnings by approximately two cents per average share over the next twelve months. However, we may hedge against interest rate fluctuations from time-to-time by using standard hedging instruments such as
+futures, options and forward contracts subject to the requirements of the 1940 Act. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest
+rates with respect to our portfolio of investments. During the year ended December 31, 2011, we purchased two 1.00% LIBOR caps on a total of $150 million of notional for 3 years. If during the three year contract period LIBOR exceeds 1.00%, we
+will receive payments from the counterparty equal to the difference between LIBOR and 1.00% on $150 million. The cost of the caps was $2.9 million.
+Increase (Decrease) in LIBOR | (0.25 | %) | 1.00
+Increase (Decrease) in Net Investment Income Per Share Per Year | 0.02 | ($ | 0.06
+We also have exposure to foreign currencies (Australian Dollar, Canadian Dollar and Euro) through various
+investments. These investments are converted into U.S. dollars at the balance sheet date, exposing us to movements in exchange rates. In order to reduce our exposure to fluctuations in exchange rates, we have outstanding borrowings in Canadian
+Dollars and Euros under our multi-currency revolving credit facility at December 31, 2012. See Note 6 to our consolidated financial statements.
+65
+Table of Contents
+

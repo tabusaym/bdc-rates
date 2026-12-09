@@ -1,0 +1,36 @@
+# GLAD 10-K period 2011-09-30 filed 2011-11-14 acc 0001193125-11-311480
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK (DOLLAR AMOUNTS IN THOUSANDS, UNLESS OTHERWISE INDICATED)
+Market risk includes risks that arise from changes in interest rates, foreign currency exchange rates, commodity prices, equity prices and other market
+changes that affect market sensitive instruments. The prices of securities held by the us may decline in response to certain events, including those directly involving the companies whose securities are owned by us; conditions affecting the general
+economy; overall market changes; local, regional or global political, social or economic instability; and interest rate fluctuations.
+The
+primary risk we believe we are exposed to is interest rate risk. Because we borrow money to make investments, our net investment is dependent upon the difference between the rate at which we borrow funds and the rate at which we invest those funds.
+As a result, there can be no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income. We use a combination of debt and equity capital to finance our investing activities. We
+may use interest rate risk management techniques to limit our exposure to interest rate fluctuations. Such techniques may
+62
+Table of Contents
+include various interest rate hedging activities to the extent permitted by the 1940 Act. We have analyzed the potential impact of changes in interest rates on interest income net of interest
+expense.
+We target to have approximately 10% of the loans in our portfolio at fixed rates, with approximately 90% made at variable rates. As
+of September 30, 2011, our portfolio consisted of the following:
+86.0% | variable rates with a floor
+6.3% | variable rates without a floor or ceiling
+7.7% | fixed rates
+100.0% | total
+All of our variable-rate loans have rates associated with either the current LIBOR or prime rate.
+To illustrate the potential impact of changes in interest rates on our net increase in net assets resulting from operations, we have performed the
+following analysis, which assumes that our balance sheet remains constant and no further actions are taken to alter our existing interest rate sensitivity.
+Basis Point Change (a) | Increase inInterest Income | Increase inInterest Expense | Net Increase in Net Assets Resultingfrom Operations
+Up 300 basis points | 2,825 | 1,729 | 1,096
+Up 200 basis points | 985 | 735 | 250
+Up 100 basis points | 149 | — | 149
+(a) | As of September 30, 2011, our effective average LIBOR was 0.24%; thus, a 100 basis point decrease could not occur.
+Although management believes that this analysis is indicative of our existing interest rate sensitivity, it does not adjust for potential changes in
+credit quality, size and composition of our loan portfolio on the balance sheet and other business developments that could affect net increase in net assets resulting from operations. Accordingly, no assurances can be given that actual results would
+not differ materially from the results under this hypothetical analysis.
+We may also experience risk associated with investing in securities
+of companies with foreign operations. We currently do not anticipate investing in debt or equity of foreign companies, however, some potential portfolio companies may have operations located outside the U.S. These risks include, but are not limited
+to, fluctuations in foreign currency exchange rates, imposition of foreign taxes, changes in exportation regulations and political and social instability.
+63
+Table of Contents
+

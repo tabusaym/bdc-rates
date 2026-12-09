@@ -1,0 +1,27 @@
+# EQS 10-Q period 2012-06-30 filed 2012-08-14 acc 0001391609-12-000267
+Quantitative
+and Qualitative Disclosure about Market Risk
+We are subject to financial market
+risks, including changes in interest rates with respect to investments in debt securities and outstanding debt payable, as well
+as changes in marketable equity security prices. The Fund has invested in a company outside of the United States which has given
+rise to exposure to foreign currency value fluctuations. We do not use derivative financial instruments to mitigate any of these
+risks. The return on investments is generally not affected by foreign currency fluctuations.
+Our investments in portfolio securities
+consist of some fixed-rate debt securities. Since the debt securities are generally priced at a fixed rate, changes in interest
+rates do not directly affect interest income. In addition, changes in market interest rates are not typically a significant factor
+in the determination of fair value of these debt securities, since the securities are generally held to maturity. We determine
+their fair values based on the terms of the relevant debt security and the financial condition of the issuer.
+A portion of our investment portfolio
+consists of debt and equity investments in private companies. Modest changes in public market equity prices generally do not significantly
+impact the estimated fair value of these investments. However, volatility in stock markets, particularly as such fluctuations may
+affect Orco Property Group and other European issuers, may affect the quoted price for such stock and may therefore impact their
+estimated fair value. In addition, significant changes in market equity prices can have a longer-term effect on valuations of private
+companies, which could affect the carrying value and the amount and timing of gains or losses realized on these investments.
+We are classified as a “non-diversified”
+investment company under the Investment Company Act, which means we are not limited in the proportion of our assets that may be
+invested in the securities of a single user. The value of one segment called Real Estate includes one portfolio company and was
+17.1% of the net asset value and 89% of our investments in portfolio company securities (at fair value) as of June 30, 2012. Changes
+in business or industry trends or in the financial condition, results of operations, or the market’s assessment of any single
+portfolio company will affect the net asset value and the market price of our common stock to a greater extent than would be the
+case if we were a “diversified” company holding numerous investments.
+

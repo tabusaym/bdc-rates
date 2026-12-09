@@ -1,0 +1,28 @@
+# WHF 10-Q period 2024-03-31 filed 2024-05-08 acc 0001558370-24-007193
+Quantitative and Qualitative Disclosures About Market Risk
+We are subject to financial market risks, including changes in interest rates. During the period covered by our financial statements, many of the loans in our portfolio had floating interest rates, and we expect that many of our loans to portfolio companies in the future will also have floating interest rates. These floating rate loans are usually based on a base rate, such as SOFR, that resets on a periodic basis. Interest rate fluctuations may have a substantial negative impact on our investments, the value of our common stock and our rate of return on invested capital. Since we plan to use debt to finance investments, our net investment income will depend, in part, upon the difference between the rate at which we borrow funds and the rate at which we invest those funds. As a result, we can offer no assurance that a significant change in market interest rates will not have a material adverse effect on our net investment income.
+86
+Assuming that the consolidated statement of assets and liabilities as of March 31, 2024 was to remain constant and that we took no actions to alter our existing interest rate sensitivity, the following table shows the annualized impact of hypothetical base rate changes in interest rates (dollars in thousands).
+| | | | | | | | |
+| | Increase (Decrease) | | Increase (Decrease) | | Net Increase
+Basis Point Increase (Decrease) | in Interest Income | in Interest Expense | (Decrease)(1)
+(300) | | (19,369) | (5,999) | (13,370)
+(200) | | (12,969) | | (3,999) | | (8,970)
+(100) | | (6,484) | | (2,000) | | (4,484)
+100 | | 6,484 | | 2,000 | | 4,484
+200 | | 12,969 | | 3,999 | | 8,970
+300 | | 19,453 | | 5,999 | | 13,454
+(1) | Excludes the impact of incentive fees. See “Item 8. Consolidated Financial Statements and Supplementary Data—Notes to the Consolidated Financial Statements—Note 7 - Related Party Transactions” for further information.
+As of March 31, 2024, nearly all of the performing floating rate investments in our portfolio had interest rate floors. Variable-rate investments subject to a floor generally reset periodically to the applicable floor and, in the case of investments in our portfolio, quarterly to a floor based on base rates, only if the floor exceeds the index. Under these loans, we do not benefit from increases in interest rates until such rates exceed the floor and thereafter benefit from market rates above any such floor.
+For a discussion of the risks associated with the discontinuation of LIBOR, see “Item 1A. Risk Factors — Risks Relating to Our Business and Structure — Since we are using debt to finance our investments, and we may use additional debt or preferred stock financing going forward, changes in interest rates may affect our cost of capital, net investment income, value of our common stock and our rate of return on invested capital” in our most recent Annual Report on Form 10-K.
+Although management believes that this analysis is indicative of our existing sensitivity to interest rate changes, it does not adjust for changes in the credit markets, the size, credit quality or composition of the assets in our portfolio and other business developments, including borrowing, that could affect net increase in net assets resulting from operations or net income. It also does not adjust for the effect of the time-lag between a change in the relevant interest rate index and the rate adjustment under the applicable loan. Accordingly, we can offer no assurances that actual results would not differ materially from the statement above.
+We may in the future hedge against interest rate fluctuations by using standard hedging instruments such as futures, options and forward contracts to the extent permitted under the 1940 Act and applicable commodities laws. While hedging activities may insulate us against adverse changes in interest rates, they may also limit our ability to participate in the benefits of lower interest rates with respect to the investments in our portfolio with fixed interest rates.
+We may enter into foreign currency forward contracts from time to time to facilitate settlement of purchases and sales of investments denominated in foreign currencies and to hedge economically the impact that an adverse change in foreign exchange rates would have on the value of our investments denominated in foreign currencies. We currently utilize forward foreign currency exchange contracts to protect ourselves against fluctuations in exchange rates. See Note 3 to our consolidated financial statements. The following table provides a breakdown of our forward currency contracts for the three months ended March 31, 2024 and 2023:
+| | | | | |
+| | | Three months ended March 31,
+($ in thousands) | | | 2024 | | | 2023
+Realized gain (loss) on forward currency contracts | | (28) | | (7)
+Unrealized appreciation (depreciation) on forward currency contracts | | | 52 | | | 6
+Total net realized and unrealized gains (losses) on forward currency contracts | | 24 | | (1)
+87
+

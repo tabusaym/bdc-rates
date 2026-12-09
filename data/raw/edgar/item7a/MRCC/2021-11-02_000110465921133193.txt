@@ -1,0 +1,59 @@
+# MRCC 10-Q period 2021-09-30 filed 2021-11-02 acc 0001104659-21-133193
+QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT
+MARKET RISK
+We are subject to financial market risks, including
+changes in interest rates and the valuations of our investment portfolio. Uncertainty with respect to the economic effects of the COVID-19
+outbreak has introduced significant volatility in the financial markets, and the effects of this volatility could materially impact our
+market risks. For additional information concerning the COVID-19 pandemic and its potential impact on our business and our operating results,
+see Part II – Other Information, Item 1A. Risk Factors, “Risk Factors – The COVID-19 pandemic has caused severe
+disruptions in the global economy, which has had, and may continue to have, a negative impact on our portfolio companies and our business
+and operations.”
+The majority of the loans in our portfolio have
+floating interest rates, and we expect that our loans in the future may also have floating interest rates. These loans are usually based
+on a floating LIBOR and typically have interest rate re-set provisions that adjust applicable interest rates under such loans to current
+market rates on a monthly or quarterly basis. The majority of the loans in our current portfolio have interest rate floors which will
+effectively convert the loans to fixed rate loans in the event interest rates decrease. In addition, our revolving credit facility has
+a floating interest rate provision, whereas our SBA debentures and the 2026 Notes have fixed interest rates until maturity. We expect
+that other credit facilities into which we may enter in the future may also have floating interest rate provisions.
+The United Kingdom’s Financial Conduct Authority,
+which regulates LIBOR, has announced that it intends to phase out LIBOR. It is unclear if at that time LIBOR will cease to exist or if
+new methods of calculating LIBOR will be established such that it continues to exist. At this time, it is not possible to predict the
+effect of any such changes, any establishment of alternative reference rates or any other reforms to LIBOR that may be enacted. The elimination
+of LIBOR or any other changes or reforms to the determination or supervision of LIBOR could have an adverse impact on the market for or
+value of any LIBOR-linked securities, loans, and other financial obligations or extensions of credit held by or due to us or on our overall
+financial condition or results of operations. In addition, if LIBOR ceases to exist, we may need to renegotiate agreements with our portfolio
+companies that utilize LIBOR as a factor in determining the interest rate, in order to replace LIBOR with the new standard that is established,
+which may have an adverse effect on our overall financial condition or results of operations. Following the replacement of LIBOR, some
+or all of these agreements may bear interest a lower interest rate, which could have an adverse impact on our results of operations. Moreover,
+if LIBOR ceases to exist, we may need to renegotiate certain terms of our credit facilities. If we are unable to do so, amounts drawn
+under our credit facilities may bear interest at a higher rate, which would increase the cost of our borrowings and, in turn, affect our
+results of operations.
+Assuming that the consolidated statement of assets
+and liabilities as of September 30, 2021 was to remain constant and that we took no actions to alter our existing interest rate sensitivity,
+the following table shows the annualized impact of hypothetical base rate changes in interest rates (in thousands):
+Increase (decrease) in | Increase (decrease) in | Net increase (decrease) in net
+Change in Interest Rates | interest income | interest expense | investment income
+Down 25 basis points | — | (27 | 27
+Up 100 basis points | 353 | 881 | (528
+Up 200 basis points | 4,469 | 2,326 | 2,143
+Up 300 basis points | 8,808 | 3,770 | 5,038
+Although we believe that this analysis is indicative
+of our existing sensitivity to interest rate changes, it does not adjust for changes in the credit market, credit quality, the size and
+composition of the assets in our portfolio and other business developments, including borrowing under the credit facility or other borrowings
+that could affect net increase in net assets resulting from operations, or net income. Accordingly, we can offer no assurances that actual
+results would not differ materially from the analysis above.
+We may in the future hedge against interest rate
+fluctuations by using standard hedging instruments such as futures, options and forward contracts to the extent permitted under the 1940
+Act and applicable commodities laws. While hedging activities may insulate us against adverse changes in interest rates, they may also
+limit our ability to participate in the benefits of lower interest rates with respect to the investments in our portfolio with fixed interest
+rates or interest rate floors.
+We may also have exposure to foreign currencies
+(currently the Great Britain pound and Australian dollar) related to certain investments. Such investments are translated into U.S. dollars
+based on the spot rate at each balance sheet date, exposing us to movements in the exchange rate. In order to reduce our exposure to fluctuations
+in exchange rates, we may borrow in foreign currency under our revolving credit facility to finance such investments or we may enter into
+foreign currency forward contracts. As of September 30, 2021, we have non-U.S. dollar borrowings denominated in Great Britain pounds
+of £3.4 million ($4.6 million U.S. dollars) outstanding under the revolving credit facility. As of September 30, 2021, we had
+foreign currency forward contracts in place for £0.3 million and AUD 19.6 million associated with future principal and interest
+payments on certain investments.
+77
+
