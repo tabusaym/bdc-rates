@@ -5,8 +5,9 @@
 | Table | Rows | Coverage | Key columns |
 | --- | --- | --- | --- |
 | `data/processed/nav_pit.parquet` | 3,227 quarter-ends, 74 BDCs | 2,893 of 2,998 quarters needed for the listed-and-BDC windows (96.5%) | `nav_ps` as originally reported, `known_date`, `nav_source`, `nav_ok` |
-| `data/processed/nii_pit.parquet` | 1,427 quarters | ~48% of needed quarters (partial, see below) | `nii_ps`, `known_date`, `nii_source` |
+| `data/processed/nii_pit.parquet` | 2,278 quarters | 72% of credit-BDC quarters (95%+ since 2023, ~60-70% for 2012-2021) | `nii_ps`, `known_date`, `nii_source`, `nii_ok` |
 | `data/processed/dividends_ex.parquet` | 3,903 ex-dates, 67 BDCs | all priced names | raw amount, `irregular` screen |
+| `data/processed/dividends.parquet` | same ex-dates + `declared_date`, `declared_kind` | 24% of in-window payments have a declaration date | matched only when the release's record date sits next to the ex-date |
 | `data/processed/prices_daily.parquet` | 71 of 74 BDCs | survivors from Yahoo, 17 dead names from Tiingo | see M1 notes |
 
 ## How `known_date` is set (the look-ahead rule)
@@ -30,8 +31,8 @@
 
 ## Known gaps and caveats
 
-- **NII is partial (about 48%).** XBRL plus 10-Q text plus 10-K fiscal-year-minus-9-months. Needs another pass before M6 (forward coverage). Alternative: total NII divided by weighted shares from XBRL.
-- **Dividend declaration dates** are not built yet (only ex-dates). They are needed for the M8 dividend-cut event study. The source will be 8-K dividend announcements.
+- **NII coverage is 72%.** The sources, in order: XBRL quarterly from the period's own filing; XBRL year-to-date differences; the 10-Q statement-of-operations row; the 10-Q financial-highlights table (de-cumulated per company when it is year-to-date, which validated 28/28 against XBRL); and 10-K fiscal year minus three quarters. `nii_ok` screens out 67 implausible values. Gaps are mostly 2012-2021 filings whose wording the parsers miss. For M6, use a trailing-four-quarter run rate that tolerates a missing quarter.
+- **Dividend declaration dates** cover 24% of payments: those announced inside earnings releases with a record date that matches the ex-date. Regular dividends repeat the same amount for years, so a looser amount-only match would date payments wrongly. M8 needs stand-alone dividend 8-Ks (items 8.01/7.01) for the rest.
 - **Split basis.** Per-share data is usually restated for splits before the filing is issued, but not always (GLAD 3/31/2024 was reported pre-split). The M3 discount step must convert NAV to the price's share basis explicitly. Cases are listed in `config/corporate_actions.yaml`.
 - Remaining NAV gaps (105 quarters) are mostly Rand (venture), plus a few quarters each for Stellus, Logan Ridge, Alcentra and ACSF.
 - Missing prices: Solar Senior (SUNS), Alcentra (ABDC), Harris & Harris.
@@ -44,7 +45,8 @@ python scripts/fetch_periodic_docs.py   # 10-Q/10-K for periods without own-fili
 python scripts/fetch_restated_docs.py
 python scripts/parse_releases.py
 python scripts/parse_periodic.py
-python scripts/build_nav.py && python scripts/build_dividends.py
+python scripts/fetch_nii_gap_docs.py
+python scripts/build_nav.py && python scripts/build_dividends.py && python scripts/build_dividend_declarations.py
 python scripts/build_nii.py
 python scripts/m2_checks.py
 pytest
