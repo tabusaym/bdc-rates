@@ -1,0 +1,31 @@
+# Hand review of automatically found dividend-cut candidates (M8), 2012-2024 only.
+# Key: cik and ex_date of the candidate. drop = not a regular-dividend cut or the
+# announcement date could not be pinned down. Reviewed 2026-12-09 from the
+# declaration snippets in data/processed/dividend_cuts.parquet.
+drop:
+- {cik: 17313,   ex_date: 2013-05-15, reason: "semi-annual payer; not comparable to quarterly run rate"}
+- {cik: 1287750, ex_date: 2014-06-12, reason: "regular $0.38 unchanged; prior payments included additional dividends"}
+- {cik: 1377936, ex_date: 2015-01-29, reason: "resumption of cash dividend after stock dividends"}
+- {cik: 1377936, ex_date: 2020-07-24, reason: "resumption after 2020 suspension; matched text is from 2016"}
+- {cik: 1379785, ex_date: 2018-09-19, reason: "first dividend after externalization to Barings (partial quarter)"}
+- {cik: 1508655, ex_date: 2020-11-27, reason: "supplemental dividend, not the base"}
+- {cik: 1513363, ex_date: 2024-03-19, reason: "total of base + supplemental; base unchanged"}
+- {cik: 1513363, ex_date: 2024-09-19, reason: "total of base + supplemental; base unchanged"}
+- {cik: 1587987, ex_date: 2022-03-18, reason: "release says a 30% increase; prior total included specials"}
+- {cik: 1587987, ex_date: 2022-09-19, reason: "matched a history table; prior total included specials"}
+- {cik: 1786108, ex_date: 2023-03-30, reason: "release says a dividend increase; prior total included supplementals"}
+- {cik: 1786108, ex_date: 2023-12-28, reason: "prior total included supplementals"}
+- {cik: 1655050, ex_date: 2020-06-29, reason: "per-share adjustment for a rights offering"}
+- {cik: 1321741, ex_date: 2023-12-15, reason: "monthly $0.08 unchanged; prior run rate included supplementals"}
+- {cik: 1571329, ex_date: 2016-01-20, reason: "unclear whether the prior level included specials"}
+- {cik: 1571329, ex_date: 2023-08-21, reason: "first distribution after a suspension"}
+- {cik: 1414932, ex_date: 2013-12-11, reason: "unclear whether $0.05 was regular"}
+- {cik: 1578348, ex_date: 2021-06-17, reason: "only matched an older history table; date unreliable"}
+- {cik: 1141299, ex_date: 2012-08-15, reason: "only matched a history table in a 10-Q; date unreliable"}
+- {cik: 1141299, ex_date: 2013-03-13, reason: "only matched a history table in a 10-Q; date unreliable"}
+- {cik: 1544206, ex_date: 2020-03-30, reason: "regular $0.37 unchanged; prior total included supplemental"}
+- {cik: 1675033, ex_date: 2022-06-22, reason: "2022 reverse split and switch to quarterly; not comparable"}
+- {cik: 1675033, ex_date: 2023-03-14, reason: "prior level unclear around reverse split"}
+# corrections: cut size where the payment frequency changed at the cut
+fix_cut_pct:
+- {cik: 1487428, ex_date: 2013-01-16, cut_pct: -0.233, reason: "quarterly $0.45 -> monthly $0.115"}

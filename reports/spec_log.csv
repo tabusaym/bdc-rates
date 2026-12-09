@@ -65,3 +65,70 @@ date,milestone,hypothesis,spec_id,dependent,regressors,sample,frequency,se_type,
 2026-12-09,M7,H3,dl8_dE_implied_12m_lags_joint,y,dE_implied_12m lags 1-8,2012-2024,weekly,driscoll-kraay(4),27863,sum_lags=0.6305,0.42,wald p=0.200,joint test lags 1-8 = 0
 2026-12-09,M7,H3,dl8_dE_dgs2_contemporaneous,y,dE_dgs2+dE_dgs2_l1+dE_dgs2_l2+dE_dgs2_l3+dE_dgs2_l4+dE_dgs2_l5+dE_dgs2_l6+dE_dgs2_l7+dE_dgs2_l8+spy_ret+hyg_ret+bkln_ret+d_baa10y+d_vix+disc_lag+log_adv_lag+nav_age_lag+nav_changed_f,2012-2024 credit BDCs,weekly,dk,27863,dE_dgs2=1.2632,1.91,not significant (p=0.056),
 2026-12-09,M7,H3,dl8_dE_dgs2_lags_joint,y,dE_dgs2 lags 1-8,2012-2024,weekly,driscoll-kraay(4),27863,sum_lags=1.0710,0.61,wald p=0.121,joint test lags 1-8 = 0
+2026-12-09,M8,H4-FOMC,fomc_car_s_12m_h1,mean CAR[-1;1] (pct),s_12m,2012-2024 meetings,daily,HC1,98,s_12m=-0.214,-0.12,p=0.907,market model SPY+HYG
+2026-12-09,M8,H4-FOMC,fomc_car_s_12m_h10,mean CAR[-1;10] (pct),s_12m,2012-2024 meetings,daily,HC1,98,s_12m=6.238,0.98,p=0.326,market model SPY+HYG
+2026-12-09,M8,H4-FOMC,fomc_car_s_12m_h30,mean CAR[-1;30] (pct),s_12m,2012-2024 meetings,daily,HC1,98,s_12m=9.297,1.61,p=0.108,market model SPY+HYG
+2026-12-09,M8,H4-FOMC,fomc_car_s_12m_h60,mean CAR[-1;60] (pct),s_12m,2012-2024 meetings,daily,HC1,98,s_12m=8.691,1.53,p=0.125,market model SPY+HYG
+2026-12-09,M8,H4-FOMC,fomc_car_s_2y_h1,mean CAR[-1;1] (pct),s_2y,2012-2024 meetings,daily,HC1,98,s_2y=5.039,1.00,p=0.316,market model SPY+HYG
+2026-12-09,M8,H4-FOMC,fomc_car_s_2y_h10,mean CAR[-1;10] (pct),s_2y,2012-2024 meetings,daily,HC1,98,s_2y=14.749,1.33,p=0.185,market model SPY+HYG
+2026-12-09,M8,H4-FOMC,fomc_car_s_2y_h30,mean CAR[-1;30] (pct),s_2y,2012-2024 meetings,daily,HC1,98,s_2y=9.444,1.12,p=0.264,market model SPY+HYG
+2026-12-09,M8,H4-FOMC,fomc_car_s_2y_h60,mean CAR[-1;60] (pct),s_2y,2012-2024 meetings,daily,HC1,98,s_2y=3.102,0.39,p=0.693,market model SPY+HYG
+2026-12-09,M9,H5,m9_dd_4_A_disc,dd_4,disc,"2012-2024 monthly, week FE",weekly,dk,7022,disc=-0.0153,-3.76,significant (p=0.000),
+2026-12-09,M9,H5,m9_dd_4_B_cov,dd_4,disc+cov_fwd+d_cov+dcov_fwd_4w,"2012-2024 monthly, week FE",weekly,dk,4220,cov_fwd=0.0276,0.22,not significant (p=0.828),
+2026-12-09,M9,H5,m9_xr_4_A_disc,xr_4,disc,"2012-2024 monthly, week FE",weekly,dk,6994,disc=-0.0063,-1.54,not significant (p=0.124),
+2026-12-09,M9,H5,m9_xr_4_B_cov,xr_4,disc+cov_fwd+d_cov+dcov_fwd_4w,"2012-2024 monthly, week FE",weekly,dk,4220,cov_fwd=0.0926,0.57,not significant (p=0.566),
+2026-12-09,M9,H5,m9_dd_13_A_disc,dd_13,disc,"2012-2024 monthly, week FE",weekly,dk,6893,disc=-0.0427,-3.87,significant (p=0.000),
+2026-12-09,M9,H5,m9_dd_13_B_cov,dd_13,disc+cov_fwd+d_cov+dcov_fwd_4w,"2012-2024 monthly, week FE",weekly,dk,4110,cov_fwd=0.1842,0.59,not significant (p=0.554),
+2026-12-09,M9,H5,m9_xr_13_A_disc,xr_13,disc,"2012-2024 monthly, week FE",weekly,dk,6865,disc=-0.0122,-1.01,not significant (p=0.313),
+2026-12-09,M9,H5,m9_xr_13_B_cov,xr_13,disc+cov_fwd+d_cov+dcov_fwd_4w,"2012-2024 monthly, week FE",weekly,dk,4110,cov_fwd=-0.1118,-0.23,not significant (p=0.818),
+2026-12-09,M9,H5,m9_dd_26_A_disc,dd_26,disc,"2012-2024 monthly, week FE",weekly,dk,6655,disc=-0.0670,-3.16,significant (p=0.002),
+2026-12-09,M9,H5,m9_dd_26_B_cov,dd_26,disc+cov_fwd+d_cov+dcov_fwd_4w,"2012-2024 monthly, week FE",weekly,dk,3906,cov_fwd=-0.2002,-0.34,not significant (p=0.735),
+2026-12-09,M9,H5,m9_xr_26_A_disc,xr_26,disc,"2012-2024 monthly, week FE",weekly,dk,6627,disc=-0.0062,-0.24,not significant (p=0.811),
+2026-12-09,M9,H5,m9_xr_26_B_cov,xr_26,disc+cov_fwd+d_cov+dcov_fwd_4w,"2012-2024 monthly, week FE",weekly,dk,3906,cov_fwd=-0.9291,-1.11,not significant (p=0.268),
+2026-12-09,M9,H5,oos_dd_13_A_disc,dd_13,A_disc,2016-2024 OOS expanding,monthly,IC t across years,,ic=0.099,3.01,oos_r2=-0.012,
+2026-12-09,M9,H5,oos_dd_13_B_cov,dd_13,B_cov,2016-2024 OOS expanding,monthly,IC t across years,,ic=0.085,3.29,oos_r2=-0.016,
+2026-12-09,M9,H5,oos_dd_26_A_disc,dd_26,A_disc,2016-2024 OOS expanding,monthly,IC t across years,,ic=0.105,1.89,oos_r2=-0.026,
+2026-12-09,M9,H5,oos_dd_26_B_cov,dd_26,B_cov,2016-2024 OOS expanding,monthly,IC t across years,,ic=0.073,1.28,oos_r2=-0.033,
+2026-12-09,M9,H5,oos_dd_4_A_disc,dd_4,A_disc,2016-2024 OOS expanding,monthly,IC t across years,,ic=0.034,1.60,oos_r2=0.001,
+2026-12-09,M9,H5,oos_dd_4_B_cov,dd_4,B_cov,2016-2024 OOS expanding,monthly,IC t across years,,ic=0.025,1.55,oos_r2=-0.000,
+2026-12-09,M9,H5,oos_xr_13_A_disc,xr_13,A_disc,2016-2024 OOS expanding,monthly,IC t across years,,ic=-0.027,-0.77,oos_r2=-0.010,
+2026-12-09,M9,H5,oos_xr_13_B_cov,xr_13,B_cov,2016-2024 OOS expanding,monthly,IC t across years,,ic=-0.039,-1.64,oos_r2=-0.022,
+2026-12-09,M9,H5,oos_xr_26_A_disc,xr_26,A_disc,2016-2024 OOS expanding,monthly,IC t across years,,ic=0.020,0.30,oos_r2=-0.020,
+2026-12-09,M9,H5,oos_xr_26_B_cov,xr_26,B_cov,2016-2024 OOS expanding,monthly,IC t across years,,ic=-0.020,-0.53,oos_r2=-0.048,
+2026-12-09,M9,H5,oos_xr_4_A_disc,xr_4,A_disc,2016-2024 OOS expanding,monthly,IC t across years,,ic=0.019,0.83,oos_r2=-0.000,
+2026-12-09,M9,H5,oos_xr_4_B_cov,xr_4,B_cov,2016-2024 OOS expanding,monthly,IC t across years,,ic=-0.002,-0.19,oos_r2=-0.005,
+2026-12-09,M9,H5,cut_logit_A_disc,cut in 26w,A_disc,2016-2024 OOS expanding,monthly,AUC,3724,auc=0.621,,,
+2026-12-09,M9,H5,cut_logit_B_disc_cov,cut in 26w,B_disc_cov,2016-2024 OOS expanding,monthly,AUC,3724,auc=0.593,,,
+2026-12-09,M9,H5,cut_logit_C_cov_only,cut in 26w,C_cov_only,2016-2024 OOS expanding,monthly,AUC,3724,auc=0.456,,,
+2026-12-09,M9,H5,cut_logit_D_full,cut in 26w,D_full,2016-2024 OOS expanding,monthly,AUC,3724,auc=0.622,,,
+2026-12-09,M9,H5,cut_logit_E_market_nav,cut in 26w,E_market_nav,2016-2024 OOS expanding,monthly,AUC,3724,auc=0.655,,,
+2026-12-09,M8,H4,cut_car_all_[-5;-2],CAR [-5;-2] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,47,mean=0.807,1.44,,sector model
+2026-12-09,M8,H4,cut_car_all_[-1;1],CAR [-1;1] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,47,mean=-5.949,-5.04,,sector model
+2026-12-09,M8,H4,cut_car_all_[2;10],CAR [2;10] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,47,mean=-0.222,-0.34,,sector model
+2026-12-09,M8,H4,cut_car_all_[11;30],CAR [11;30] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,47,mean=-1.763,-1.71,,sector model
+2026-12-09,M8,H4,cut_car_all_[31;60],CAR [31;60] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,47,mean=-0.294,-0.35,,sector model
+2026-12-09,M8,H4,cut_car_all_[-1;60],CAR [-1;60] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,47,mean=-8.229,-3.87,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_predicted_[-5;-2],CAR [-5;-2] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,18,mean=0.114,0.19,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_predicted_[-1;1],CAR [-1;1] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,18,mean=-5.570,-3.76,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_predicted_[2;10],CAR [2;10] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,18,mean=-0.066,-0.09,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_predicted_[11;30],CAR [11;30] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,18,mean=-0.656,-0.53,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_predicted_[31;60],CAR [31;60] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,18,mean=-0.346,-0.27,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_predicted_[-1;60],CAR [-1;60] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,18,mean=-6.638,-2.73,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_surprise_[-5;-2],CAR [-5;-2] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,14,mean=1.272,0.89,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_surprise_[-1;1],CAR [-1;1] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,14,mean=-6.818,-4.22,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_surprise_[2;10],CAR [2;10] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,14,mean=-0.046,-0.04,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_surprise_[11;30],CAR [11;30] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,14,mean=-1.726,-0.78,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_surprise_[31;60],CAR [31;60] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,14,mean=0.065,0.04,,sector model
+2026-12-09,M8,H4,cut_car_group_fwd_surprise_[-1;60],CAR [-1;60] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,14,mean=-8.525,-2.40,,sector model
+2026-12-09,M8,H4,cut_car_group_now_predicted_[-5;-2],CAR [-5;-2] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,26,mean=0.673,1.08,,sector model
+2026-12-09,M8,H4,cut_car_group_now_predicted_[-1;1],CAR [-1;1] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,26,mean=-5.766,-4.12,,sector model
+2026-12-09,M8,H4,cut_car_group_now_predicted_[2;10],CAR [2;10] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,26,mean=-0.216,-0.32,,sector model
+2026-12-09,M8,H4,cut_car_group_now_predicted_[11;30],CAR [11;30] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,26,mean=-1.870,-2.02,,sector model
+2026-12-09,M8,H4,cut_car_group_now_predicted_[31;60],CAR [31;60] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,26,mean=-1.216,-1.21,,sector model
+2026-12-09,M8,H4,cut_car_group_now_predicted_[-1;60],CAR [-1;60] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,26,mean=-9.068,-5.48,,sector model
+2026-12-09,M8,H4,cut_car_group_now_surprise_[-5;-2],CAR [-5;-2] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,15,mean=1.266,0.95,,sector model
+2026-12-09,M8,H4,cut_car_group_now_surprise_[-1;1],CAR [-1;1] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,15,mean=-6.876,-4.34,,sector model
+2026-12-09,M8,H4,cut_car_group_now_surprise_[2;10],CAR [2;10] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,15,mean=-0.683,-0.44,,sector model
+2026-12-09,M8,H4,cut_car_group_now_surprise_[11;30],CAR [11;30] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,15,mean=0.031,0.01,,sector model
+2026-12-09,M8,H4,cut_car_group_now_surprise_[31;60],CAR [31;60] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,15,mean=0.134,0.08,,sector model
+2026-12-09,M8,H4,cut_car_group_now_surprise_[-1;60],CAR [-1;60] (pct),event dummy,2012-2024 cuts,daily,cross-sectional t,15,mean=-7.394,-2.03,,sector model

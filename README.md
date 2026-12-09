@@ -38,7 +38,8 @@ so, can the lag be traded after costs?
 | M3 Discount panel + Stage 0 | Done. See [reports/m3_notes.md](reports/m3_notes.md) |
 | M4-M6 | Done (rates, controls, rate sensitivity). See reports/m4_m5_notes.md, reports/m6_rate_sensitivity.md |
 | M7 Stages 1-2 (H1-H3) | Done: small same-week rate effect, no sensitivity interaction, no lag. See [reports/m7_gate.md](reports/m7_gate.md) |
-| M8-M11 | Not started; waiting on the M7 gate decision |
+| M8-M9 Event studies, predictive tests (H4, H5) | Done: cut reactions consistent with efficient pricing; coverage does not predict hedged returns. See [reports/m8_m9_gate.md](reports/m8_m9_gate.md) |
+| M10-M11 | Not started; gate decision pending |
 
 ## Rules for this codebase
 
