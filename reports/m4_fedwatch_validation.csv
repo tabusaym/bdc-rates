@@ -1,0 +1,6 @@
+close_date,meeting,outcome,fedwatch_reported,ours,diff_pts,our_exp_change_bp,ours_yahoo,fut_source,source
+2015-12-04,2015-12-16,hike 25,0.79,0.744,-4.6,18.6,0.744,databento_settle,https://www.businesstoday.in/markets/global-markets/story/federal-funds-futures-imply-79percent-chances-of-interest-rate-hike-55221-2015-12-07
+2018-12-18,2018-12-19,hike 25,0.71,0.705,-0.5,17.6,0.705,databento_settle,https://investing.com/analysis/decision-time-rate-hike-looks-likely-today-despite-markets-struggles-200369599
+2022-06-14,2022-06-15,hike 75,0.89,0.88,-1.0,72.0,0.88,databento_settle,https://www.investing.com/news/economy/markets-grow-unanimous-on-aggressive-fed-move-on-wednesday-2836806
+2024-09-17,2024-09-18,cut 50,0.63,0.575,-5.5,-39.4,0.575,databento_settle,https://investinglive.com/centralbank/most-analysts-expect-a-25bp-interest-rate-cut-from-the-federal-reserve-today-20240917
+2025-12-09,2025-12-10,cut 25,0.9,0.945,4.5,-23.6,0.945,databento_settle,https://fortune.com/2025/12/10/fed-cut-interest-rates-2026

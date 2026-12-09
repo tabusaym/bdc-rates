@@ -10,6 +10,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest"]
+databento = ["zstandard"]   # decompress Databento CSV downloads (bdc.ingest.futures)
 
 [build-system]
 requires = ["setuptools>=68"]
