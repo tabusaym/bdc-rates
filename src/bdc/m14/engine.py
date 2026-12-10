@@ -1,4 +1,4 @@
-"""M13 event engine (rules fixed in reports/m13_preregistration.md)."""
+"""M13 event engine (rules fixed in reports/m14_cef_events_preregistration.md)."""
 from __future__ import annotations
 import numpy as np, pandas as pd
 from scipy import stats

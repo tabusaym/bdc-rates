@@ -1,13 +1,13 @@
-"""M13 runner. Usage: python scripts/m13/run.py dev   |   python scripts/m13/run.py holdout"""
+"""M13 runner. Usage: python scripts/m14/run.py dev   |   python scripts/m14/run.py holdout"""
 import sys, re
 import numpy as np, pandas as pd
 from statsmodels.stats.multitest import multipletests
-from bdc.m13.engine import Panel, run_event, clustered_mean, calendar_time, DEV_END, HO_START, HO_END
+from bdc.m14.engine import Panel, run_event, clustered_mean, calendar_time, DEV_END, HO_START, HO_END
 from bdc.utils.paths import PROCESSED, ROOT
 
 MODE = sys.argv[1]
-E = PROCESSED / 'm13'
-OUT = ROOT / 'reports' / 'm13'; OUT.mkdir(exist_ok=True, parents=True)
+E = PROCESSED / 'm14'
+OUT = ROOT / 'reports' / 'm14'; OUT.mkdir(exist_ok=True, parents=True)
 P = Panel(pd.read_parquet(E / 'cef_panel.parquet'))
 rd = lambda f, *c: pd.read_csv(E / f, parse_dates=list(c))
 

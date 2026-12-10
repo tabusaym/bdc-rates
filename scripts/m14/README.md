@@ -12,6 +12,6 @@ hard-coded there). Order:
    throttled to the free hourly cap), ticker accepted only if dates fit the fund's filing life.
 4. `hdr2.py`: SEC headers for 13D / proxy filings (subject vs filer).
 5. `fts.py`: EDGAR full-text search hits (rights offerings, liquidation, reorganization).
-6. `build_events.py`: event lists -> `data/processed/m13/ev_*.csv`.
+6. `build_events.py`: event lists -> `data/processed/m14/ev_*.csv`.
 
 Raw downloads (EDGAR indexes, Yahoo `m13.json`, Tiingo JSON) are not committed (~4 GB).

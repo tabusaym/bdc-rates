@@ -1,85 +1,66 @@
-# M13: closed-end fund (CEF) events, results
+# M13 results: buying tokenized funds below NAV on exchanges (USDY, ONyc)
 
-Run 2026-12-10. Protocol: [m13_preregistration.md](m13_preregistration.md) (with Amendment 1, made
-before the full dev run). Code: `scripts/m13/`, `src/bdc/m13/engine.py`. Outputs: `reports/m13/`.
-Commit order: event lists + pre-registration → amendment + engine → dev results → holdout (this).
+Run Dec 10, 2026. Rules: `reports/m13_tokenized_preregistration.md` (committed 87ad058 before any hourly data; one logged
+deviation: hours more than 10% from NAV dropped, 7 of about 30,000). Dev run and frozen thresholds: commit 8bb07cb. Holdout run once
+after that. Code: `src/bdc/m13/backtest.py`. Data: Allium hourly DEX trades (pulled on Taha's Mac, `data/raw/m13/`), issuer daily NAV,
+FRED DTB3.
 
-## Bottom line
+## Verdict
 
-**One event passes all three pre-registered rules: CEFs underperform after a rights offering.**
-From the day after the rights record date, the fund lags the equal-weight CEF benchmark by
-about 2.5-3% over the next 21 trading days. That held in 1996-2014 (36 offerings, Holm p = 0.012)
-and again in the untouched 2015-2026 holdout (87 offerings, t = 5.9, 76% of cases). After 50 bp of
-round-trip trading costs, hedge costs and 2%/yr borrow, a short earns **+1.8% per trade** (+1.0% at
-2x costs), and a calendar-time portfolio earned **+10.3% a year net** (t = 3.4), with a position open
-44% of the time.
+**No strategy passes.** The best one, an eligible non-US investor buying USDY below NAV on an exchange and redeeming it with Ondo,
+made money per dollar in both periods (holdout: +0.74% per trade after costs, about 36% a year on capital in use, t = 2.4). But under
+the pre-registered size limit it only traded about $27,000 a month, far under the $100,000 bar, for $2,982 of profit over 16.5 months.
+Buying cheap and waiting to sell higher on the same exchange (Holder) earned nothing. Moving USDY between bridged chains
+(Cross-chain) earned too little to matter.
 
-**Activist 13Ds are a near miss.** Funds hit by an activist 13D beat the benchmark by +2.1% over
-6 months in the holdout (t = 2.6, +5.9%/yr net in calendar time) but only +1.4% (t = 0.8) in the
-dev sample, so the pre-registered rule says no. Tender offers, post-tender re-widening and proxy
-fights do not work. Liquidation proposals have too few tradeable cases.
+The gap is real, but it was large only while it lasted on one chain (Sui, Jul 2025 to Feb 2026), and the people who could close it
+needed KYC, a non-US bank and a week of waiting. US investors (Taha, RiverNorth) can't legally hold USDY.
 
-## Results
+![USDY by chain](figures/m13_usdy_by_chain.png)
 
-BHAR = buy-and-hold fund return minus buy-and-hold EW CEF benchmark, signed so + means the trade
-made money. Dev p two-sided (Holm across H1-H6); holdout p one-sided.
+## Holdout (Jul 1, 2025 to Nov 14, 2026), thresholds frozen from dev
 
-| # | Event, trade | Dev n | Dev BHAR (t) | Holm p | Holdout n | Holdout BHAR (t) | Net/trade | Calendar-time net/yr (t) | Verdict |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| H1 | Activist 13D, long 126d | 76 | +1.4% (0.8) | 1.00 | 157 | +2.1% (2.6) | +1.5% | +5.9% (2.0) | Fails rule 1 (dev) |
-| H2 | Proxy fight, long 126d | 30 | +1.5% (0.7) | 1.00 | 71 | +1.9% (1.4) | +1.2% | +4.1% (1.3) | Fail |
-| H3 | Tender announced, long to completion | 73 | −1.8% (−2.4) | 0.06 | 149 | −0.6% (−1.0) | −1.2% | −5.4% | Fail (wrong sign) |
-| H4 | After tender, short 63d | 87 | +0.7% (0.7) | 1.00 | 156 | +0.6% (1.0) | −0.5% | −2.9% | Fail |
-| **H5** | **Rights offering, short 21d after record date** | **36** | **+2.8% (3.0)** | **0.012** | **87** | **+2.6% (5.9)** | **+1.8%** | **+10.3% (3.4)** | **Pass** |
-| H6 | Liquidation proposal, long to delisting | 3 | +12.1% | (n = 3) | 11 | +9.2% (1.5) | +8.6% | +4.1% (1.3) | Fail; too few cases |
+| Strategy | Threshold | Trades | Mean excess per trade | Excess a year on capital in use | t (weekly) | Traded a month | Profit | Pass |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Redeemer (buy, redeem at NAV in 7 days) | 0.25% | 123 | +0.74% | +36% | 2.41 | $27,331 | $2,982 | No (size) |
+| Holder (buy, sell when the gap closes) | 0.75% | 30 | +0.03% | +2.2% | 0.28 | $5,642 | $131 | No |
+| Cross-chain (bridged chains only) | 0.25% | 81 | +0.19% | n.m. (hours held) | 1.84 | $4,168 | $228 | No |
 
-Secondary: known activists only (Saba, Karpus, Bulldog, etc.) give the same holdout result
-(+2.1%, t = 2.6). Repeat tender programs lose more than first-time ones. The pre-registered H5
-before the amendment (entry the day after the filing, so it can include the ex-rights drop) shows
-larger numbers that are not real gains for a short seller. Reorganization proposals: nothing.
-Full tables: `reports/m13/{dev,holdout}_results.csv`; event-level rows in `*_events.csv`.
+Redeemer profit by chain: Sui $2,309 (64 trades), Solana $403, Ethereum $194, Arbitrum $55, Sei $21. By month: $1,242 in Jul 2025,
+$100 to $400 a month through Oct 2025, near zero from Mar to Aug 2026.
 
-![M13 event paths](figures/m13_events.png)
+## Dev (Feb 1, 2024 to Jun 30, 2025)
 
-## Why the rights effect could be real
+| Strategy | Best threshold | Trades | Mean excess per trade | t (weekly) | Traded a month | Profit |
+| --- | --- | --- | --- | --- | --- | --- |
+| Redeemer | 0.25% | 78 | +0.50% | 2.92 | $18,345 | $1,546 |
+| Holder | 0.75% | 19 | +0.38% | 0.74 | $2,951 | $123 |
+| Cross-chain | 0.25% | 34 | +0.44% | 1.84 | $2,170 | $98 |
 
-Rights offerings at a discount dilute NAV. During the ~3-week subscription period, arbitrageurs
-who buy rights short the shares to hedge, and new shares arrive at the end. Discounts widen by
-~2-3 points (live funds with NAV data). The figure shows the loss builds over the first ~12
-trading days and does not reverse within 2 months. This is the price-pressure story from the CEF
-literature, and it survives 12 fresh years.
+## The gap itself (descriptive)
 
-## Caveats
+- Sui minus Solana daily price gap: dev mean +0.87 points (Sui at a premium, spring 2025), holdout mean -0.84 points (Sui at a
+  discount). Half-life of the gap: about 21 days in dev, 6 days in holdout.
+- Sui went from a premium of up to 2.4% (Mar to May 2025) to a discount right after the Cetus exploit (May 22, 2025), reaching about
+  3.4% below NAV in Oct 2025, then narrowed to about 0.3% to 0.5% by late 2026. Solana and Sei stayed within about 0.5%.
+- Capacity, exploratory (not part of the test): in the holdout, Sui hours priced at least 0.25% below NAV traded $146M at an
+  average 1.5% discount, $110M of it from Jul to Oct 2025. A trader allowed to take 10% of that volume with overlapping positions
+  would have traded about $15M and made very roughly $190,000, almost all in four months. The pre-registered one-position-per-chain
+  rule (needed because redemption takes a week) is what kept the tested version small.
+- Solana's price drifts below NAV between jumps (a sawtooth, 2024): the exchange price lags the daily NAV accrual, then catches up.
 
-- **Borrow.** CEFs in a rights offering are often hard to borrow. The model charges 2%/yr. The
-  trade still breaks even at roughly 20% a year more in borrow fees, but availability is not
-  modelled. A long-only holder can use it instead by **not owning, or selling, a fund during its
-  subscription period** and buying back after.
-- **Capacity.** Median event fund trades about $1M a day. A short of a few hundred thousand dollars
-  per event is realistic; this is a small-account or tilt strategy, not a fund-size one.
-- **Repeat issuers.** 87 holdout events come from 48 funds (Oxford Lane 6, RiverNorth
-  Opportunities 6, RiverNorth/DoubleLine 5). Dropping the most frequent issuer leaves the result
-  unchanged (+2.5%).
-- **Dead funds.** 70 dead CEFs got Tiingo prices; ~250 dead funds could not be matched to a price
-  series (Tiingo's free tier lacks many pre-2005 deaths, and filings name tickers inconsistently).
-  These events are dropped, not guessed.
-- **Holdout re-run after a data fix.** After the first holdout run, I found that 18 dead funds
-  were mapped to a ticker shared with another fund (fund families file one report for several
-  funds; one ticker was the adviser's stock). All 18 were dropped and dev and holdout were re-run.
-  H5 barely moved (holdout +2.6% before and after); H6 lost its holdout significance (it was
-  driven by five Pioneer funds wrongly sharing one ticker); H1 fell from +3.0% to +2.1%.
-- **Dating.** Rights record dates were parsed from the prospectus for 157 of 276 offerings; the rest
-  are dropped. Event dates are EDGAR filing dates, usually later than the press release.
-- **Prices** are closes from Yahoo / Tiingo, not quotes, so small-fund spreads may exceed 25 bp a
-  side. At 2x costs the trade still nets +1.0% per trade.
+## Limits
 
-## Recommendation
+- Hourly volume-weighted prices are not executable quotes; the 0.10% cost per swap and the 10%-of-volume cap are the guard.
+- Sui's bridged-USDC pools (the main Sui market before Nov 2024, $413M traded) are excluded as pre-registered, so Sui enters only
+  from Nov 2024.
+- Redemption assumes an investor already onboarded with Ondo (KYC, non-US bank, $500 minimum, past any lockup). ONyc was tested only
+  as Holder because its redemption terms were not checked.
 
-- **H5 is the first result in this project that passes a pre-registered out-of-sample test after
-  costs.** It is worth paper-trading from now: every new CEF rights offering, short (or avoid)
-  from the day after the record date for 21 trading days, and log the borrow quote you could get.
-- **For a RiverNorth conversation:** RiverNorth runs rights offerings on its own funds, so the
-  pitch is the holder's side: CEF investors lose ~2.5% versus peers during a subscription period,
-  which an allocator can avoid by timing purchases. Frame it carefully.
-- **H1 (activist 13Ds)** is the next candidate: strong in 2015-2026, weak before. It needs new
-  data (future 13Ds) before it counts.
+## What this means
+
+- For Taha's own trading: nothing to trade. USDY is closed to US persons, and the US-accessible tokens have no secondary market.
+- For RiverNorth and recruiting: a clean, pre-registered example that a tokenized fund without open redemption trades like a
+  closed-end fund. A 1% to 3% discount opened on one chain when its market was hit and arbitrage was gated, lasted months, and closed
+  as volume left. It was capturable at small size by a qualified non-US redeemer.
+- Next clean check: paper-track the Sui and Solana gaps from Jan 2027.

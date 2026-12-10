@@ -1,4 +1,4 @@
-# M13 pre-registration: closed-end fund (CEF) events
+# M14 pre-registration: closed-end fund (CEF) events
 
 Written 2026-12-10, **before any event return was computed**. The commit that adds this file is
 the time stamp. The event lists and price downloads were built first; no price was looked at

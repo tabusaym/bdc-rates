@@ -1,5 +1,5 @@
 """M13 price panel: live CEFs from Yahoo (price + NAV), dead CEFs from Tiingo.
-Output: data/processed/m13/cef_panel.parquet (date, cik, ticker, ret, close, dv, adv60, discount)
+Output: data/processed/m14/cef_panel.parquet (date, cik, ticker, ret, close, dv, adv60, discount)
 """
 import json, sys
 from pathlib import Path
@@ -43,7 +43,7 @@ p.loc[p.ret_tr.abs() > 0.5, 'ret_tr'] = np.nan
 p['dv'] = p.close * p.volume
 p['adv60'] = p.groupby('cik').dv.transform(lambda s: s.rolling(60, min_periods=40).median())
 p = p.rename(columns={'ret_tr': 'ret'})[['date', 'cik', 'ticker', 'src', 'ret', 'close', 'dv', 'adv60', 'discount']]
-(PROCESSED / 'm13').mkdir(exist_ok=True)
-p.to_parquet(PROCESSED / 'm13' / 'cef_panel.parquet', index=False)
+(PROCESSED / 'm14').mkdir(exist_ok=True)
+p.to_parquet(PROCESSED / 'm14' / 'cef_panel.parquet', index=False)
 print(p.groupby('src').cik.nunique().to_dict(), p.date.min().date(), p.date.max().date())
 print(p.groupby(p.date.dt.year).cik.nunique().to_dict())
