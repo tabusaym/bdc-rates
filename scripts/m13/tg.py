@@ -12,6 +12,6 @@ def get(url,params=None,gap=0.6):
         except Exception as e:
             time.sleep(3); continue
         if r.status_code==429 or 'exceeding your API' in r.text[:300] or 'hourly request' in r.text[:300] or 'daily request' in r.text[:300]:
-            _i[0]=(_i[0]+1)%len(TOKS); print('rotate token ->',_i[0], r.text[:120],flush=True); time.sleep(300 if att%2 else 1); continue
+            _i[0]=(_i[0]+1)%len(TOKS); print('rotate token ->',_i[0], r.text[:120],flush=True); time.sleep(3700 if att%2 else 1); continue
         return r
     raise RuntimeError('tiingo failed '+url)
