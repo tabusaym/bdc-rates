@@ -1,0 +1,49 @@
+{
+ "stage": "holdout",
+ "period": [
+  "2025-07-01",
+  "2026-11-15"
+ ],
+ "strategies": {
+  "redeemer": {
+   "trades": 123,
+   "usd_excess": 2981.834975021457,
+   "ann_excess_on_capital": 0.36032016899609187,
+   "t_weekly": 2.407284102926118,
+   "traded_per_month": 27330.91584517236,
+   "mean_excess_pct": 0.744082996482568,
+   "gross_mean_pct": 0.816744985568213,
+   "T_bp": 25,
+   "pass": false
+  },
+  "holder": {
+   "trades": 30,
+   "usd_excess": 130.56021285452508,
+   "ann_excess_on_capital": 0.021655193317440743,
+   "t_weekly": 0.2756084838182698,
+   "traded_per_month": 5642.427711437167,
+   "mean_excess_pct": 0.030396632775348865,
+   "gross_mean_pct": 0.23046877889406994,
+   "T_bp": 75,
+   "pass": false
+  },
+  "crosschain": {
+   "trades": 81,
+   "usd_excess": 228.3901017575187,
+   "ann_excess_on_capital": 1.5624357726652038,
+   "t_weekly": 1.8436491729762763,
+   "traded_per_month": 4167.651792198479,
+   "mean_excess_pct": 0.18764327245696225,
+   "gross_mean_pct": 0.19814623203754733,
+   "T_bp": 25,
+   "pass": false
+  }
+ },
+ "gap": {
+  "n_days": 417,
+  "mean_gap_pct": -0.8351706077809117,
+  "median_gap_pct": -0.6306191980885167,
+  "ar1": 0.8981566697649614,
+  "halflife_days": 6.45323779639011
+ }
+}

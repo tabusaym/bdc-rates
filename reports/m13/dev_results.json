@@ -1,0 +1,135 @@
+{
+ "stage": "dev",
+ "period": [
+  "2024-02-01",
+  "2025-07-01"
+ ],
+ "strategies": {
+  "redeemer": {
+   "25bp": {
+    "trades": 78,
+    "usd_excess": 1545.5238972038803,
+    "ann_excess_on_capital": 0.2724101673908477,
+    "t_weekly": 2.9180802933049486,
+    "traded_per_month": 18345.184314744496,
+    "mean_excess_pct": 0.4991242423870441,
+    "gross_mean_pct": 0.586539065007346
+   },
+   "50bp": {
+    "trades": 48,
+    "usd_excess": 1267.8407021461185,
+    "ann_excess_on_capital": 0.32092830164659014,
+    "t_weekly": 2.4440614836739982,
+    "traded_per_month": 12726.533993443323,
+    "mean_excess_pct": 0.7288571528221867,
+    "gross_mean_pct": 0.8160106916349719
+   },
+   "75bp": {
+    "trades": 27,
+    "usd_excess": 621.295736211103,
+    "ann_excess_on_capital": 0.3679500272180668,
+    "t_weekly": 2.5043347993491634,
+    "traded_per_month": 5672.164077458356,
+    "mean_excess_pct": 0.9368024470788282,
+    "gross_mean_pct": 1.0232012294228157
+   },
+   "100bp": {
+    "trades": 11,
+    "usd_excess": 186.15610509540832,
+    "ann_excess_on_capital": 0.5035417095628469,
+    "t_weekly": 1.488266782492373,
+    "traded_per_month": 1262.350787773484,
+    "mean_excess_pct": 1.533333509180912,
+    "gross_mean_pct": 1.6208079799156556
+   }
+  },
+  "holder": {
+   "25bp": {
+    "trades": 27,
+    "usd_excess": -160.81365322981893,
+    "ann_excess_on_capital": -0.018508936463140026,
+    "t_weekly": -0.987956726380852,
+    "traded_per_month": 4893.644222282584,
+    "mean_excess_pct": -0.3836366334559737,
+    "gross_mean_pct": 0.10878548729491361
+   },
+   "50bp": {
+    "trades": 21,
+    "usd_excess": -7.557000174878429,
+    "ann_excess_on_capital": -0.0024655101156688722,
+    "t_weekly": -0.1730009360072452,
+    "traded_per_month": 2100.064873191887,
+    "mean_excess_pct": 0.24041169801755047,
+    "gross_mean_pct": 0.8076628395700617
+   },
+   "75bp": {
+    "trades": 19,
+    "usd_excess": 123.21544913690636,
+    "ann_excess_on_capital": 0.017359762994564903,
+    "t_weekly": 0.7393022374134997,
+    "traded_per_month": 2951.3742497266503,
+    "mean_excess_pct": 0.37828650755782395,
+    "gross_mean_pct": 0.9115612011410973
+   },
+   "100bp": {
+    "trades": 11,
+    "usd_excess": -9.454647850571373,
+    "ann_excess_on_capital": -0.012929182984608895,
+    "t_weekly": -0.29238376112864733,
+    "traded_per_month": 677.6791588406542,
+    "mean_excess_pct": 0.6738183228891187,
+    "gross_mean_pct": 1.2793002656039372
+   }
+  },
+  "crosschain": {
+   "25bp": {
+    "trades": 34,
+    "usd_excess": 97.83391033091848,
+    "ann_excess_on_capital": 3.448376477508008,
+    "t_weekly": 1.837813686307277,
+    "traded_per_month": 2170.166404630611,
+    "mean_excess_pct": 0.438080702578339,
+    "gross_mean_pct": 0.4419485510876058
+   },
+   "50bp": {
+    "trades": 18,
+    "usd_excess": 79.48844626667834,
+    "ann_excess_on_capital": 10.365906154666984,
+    "t_weekly": 1.5486482056744213,
+    "traded_per_month": 1551.8070005100703,
+    "mean_excess_pct": 0.6841919414518473,
+    "gross_mean_pct": 0.6882726111626541
+   },
+   "75bp": {
+    "trades": 9,
+    "usd_excess": 24.932929549356977,
+    "ann_excess_on_capital": 44.16604838845962,
+    "t_weekly": 1.2311145803687589,
+    "traded_per_month": 156.96456113335617,
+    "mean_excess_pct": 1.60110905433172,
+    "gross_mean_pct": 1.60110905433172
+   },
+   "100bp": {
+    "trades": 5,
+    "usd_excess": 22.854379362636216,
+    "ann_excess_on_capital": 102.90761514129052,
+    "t_weekly": 1.4135677497661125,
+    "traded_per_month": 57.85634169384891,
+    "mean_excess_pct": 2.65472317524309,
+    "gross_mean_pct": 2.65472317524309
+   }
+  }
+ },
+ "gap": {
+  "n_days": 182,
+  "mean_gap_pct": 0.8656996098611874,
+  "median_gap_pct": 0.5863660854695155,
+  "ar1": 0.9671608710812704,
+  "halflife_days": 20.758853608673164
+ },
+ "choice": {
+  "redeemer": 0.0025,
+  "holder": 0.0075,
+  "crosschain": 0.0025
+ }
+}
