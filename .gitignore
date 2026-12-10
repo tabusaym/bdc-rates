@@ -14,3 +14,6 @@ data/raw/edgar/companyfacts/
 # Settlements extracted from them are committed as data/processed/*_settlements.parquet
 data/raw/futures/databento/
 data/raw/edgar/form4/
+
+# M13 raw Yahoo pulls (~320 MB, re-downloadable)
+data/raw/prices/yahoo/*/m13.json
