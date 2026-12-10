@@ -99,3 +99,19 @@ A hypothesis that passes 1 and 2 but fails 3 is "real but not tradeable as speci
   long 252 days, sign not predicted (fund may be target or acquirer).
 - Discount change over each window for live funds (Yahoo NAV), to show the mechanism.
 - Event counts, funds dropped for no price, and capacity (median dollar volume of event funds).
+
+## Amendment 1 (2026-12-10, after a partial dev run, before the full dev run and the holdout)
+
+While checking the engine on development data (live funds only, dead-fund prices still
+downloading), H5 looked very strong (short rights-offering funds: +4% in 21 days). Data
+validation then showed why: the rights **record date is a median 8 days after** the filing we
+date the event by, so the ex-rights price drop usually falls inside the window. That drop is not
+a gain to a short seller, who must hand the rights (or their value) to the share lender. The
+pre-registered H5 is therefore mechanically biased and is replaced, for both dev and holdout, by:
+
+- **H5 (amended).** Entry at the close of the later of t+1 and the first trading day after the
+  record date (record date parsed from the same filing). Exit 21 trading days later. Short
+  fund, long benchmark, predicted sign −. Events whose record date cannot be parsed are dropped
+  (157 of 276 parse).
+
+The original H5 is still reported, labelled "biased (ex-rights)". Nothing else changes.
