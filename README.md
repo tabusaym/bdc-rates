@@ -41,6 +41,7 @@ so, can the lag be traded after costs?
 | M8-M9 Event studies, predictive tests (H4, H5) | Done: cut reactions consistent with efficient pricing; coverage does not predict hedged returns. See [reports/m8_m9_gate.md](reports/m8_m9_gate.md) |
 | M10 Backtest + holdout | Done: no signal earns alpha after costs; all negative in the 2025-26 holdout. See [reports/m10_backtest.md](reports/m10_backtest.md) |
 | M11 Write-up | Done: [reports/writeup.md](reports/writeup.md) |
+| M12 Second search (pre-registered, fresh data) | Done: no edge after costs; CEF discount mean reversion is real out of sample but breaks even at ~20 bp a trade. See [reports/m12_results.md](reports/m12_results.md) |
 
 ## Rules for this codebase
 

@@ -168,3 +168,20 @@ date,milestone,hypothesis,spec_id,dependent,regressors,sample,frequency,se_type,
 2026-12-09,M10,H6,bt_holdout_current_coverage | A | 2x costs,net daily return,monthly tercile,2025-01..2026-12 holdout,monthly rebalance,newey-west(3) monthly alpha,24,alpha_ann=-0.0965,-3.37,sharpe=-1.14,commit dd1ddbc
 2026-12-09,M10,H6,bt_holdout_current_coverage | B,net daily return,monthly tercile,2025-01..2026-12 holdout,monthly rebalance,newey-west(3) monthly alpha,24,alpha_ann=-0.0534,-1.17,sharpe=0.27,commit dd1ddbc
 2026-12-09,M10,H6,bt_holdout_benchmark: BIZD,net daily return,monthly tercile,2025-01..2026-12 holdout,monthly rebalance,newey-west(3) monthly alpha,24,alpha_ann=nan,nan,sharpe=-0.28,commit dd1ddbc
+2026-12-10,M12,B1,m12_B1_BDC-dev,see m12_preregistration.md,pre-registered signal,BDC-dev,weekly,nw,626,-0.1064,-1.33,not significant (p=0.185),dev; net_ann=-0.0509
+2026-12-10,M12,B2,m12_B2_BDC-dev,see m12_preregistration.md,pre-registered signal,BDC-dev,event,cluster_month,1979,0.2607,2.51,significant (p=0.012),dev; net_ann=nan
+2026-12-10,M12,B3,m12_B3_BDC-dev,see m12_preregistration.md,pre-registered signal,BDC-dev,monthly,nw,129,-0.0013,-0.69,not significant (p=0.491),dev; net_ann=-0.0653
+2026-12-10,M12,B4,m12_B4_BDC-dev,see m12_preregistration.md,pre-registered signal,BDC-dev,monthly,nw,143,0.0049,3.22,significant (p=0.001),dev; net_ann=0.0257
+2026-12-10,M12,C1,m12_C1_CEF-dev,see m12_preregistration.md,pre-registered signal,CEF-dev,monthly,nw,119,0.0075,3.54,significant (p=0.000),dev; net_ann=0.0530
+2026-12-10,M12,C2,m12_C2_CEF-dev,see m12_preregistration.md,pre-registered signal,CEF-dev,weekly,nw,443,0.0644,1.34,not significant (p=0.182),dev; net_ann=0.0549
+2026-12-10,M12,B3,"m12_B3_BDC-dev,_BIZD_hedge",see m12_preregistration.md,pre-registered signal,"BDC-dev, BIZD hedge",monthly,nw,129,-0.0012,-0.65,not significant (p=0.513),dev; net_ann=-0.0589
+2026-12-10,M12,B4,"m12_B4_BDC-dev,_BIZD_hedge",see m12_preregistration.md,pre-registered signal,"BDC-dev, BIZD hedge",monthly,nw,143,0.0053,3.34,significant (p=0.001),dev; net_ann=0.0326
+2026-12-10,M12,B2,"m12_B2_BDC-dev,_BIZD_hedge",see m12_preregistration.md,pre-registered signal,"BDC-dev, BIZD hedge",event,cluster_month,109,0.0031,1.79,not significant (p=0.073),dev; net_ann=-0.0068
+2026-12-10,M12,B1,m12_B1_F1_backcast,see m12_preregistration.md,pre-registered signal,F1 backcast,weekly,nw,235,-0.0041,-0.02,not significant (p=0.980),fresh; net_ann=-0.1377
+2026-12-10,M12,B3,m12_B3_F1_backcast,see m12_preregistration.md,pre-registered signal,F1 backcast,monthly,nw,45,0.0102,1.29,not significant (p=0.197),fresh; net_ann=0.0120
+2026-12-10,M12,C1,m12_C1_CEF-OOS,see m12_preregistration.md,pre-registered signal,CEF-OOS,monthly,nw,130,0.0025,3.71,significant (p=0.000),fresh; net_ann=-0.0050
+2026-12-10,M12,C2,m12_C2_CEF-OOS,see m12_preregistration.md,pre-registered signal,CEF-OOS,weekly,nw,568,0.0573,1.42,not significant (p=0.155),fresh; net_ann=0.0016
+2026-12-10,M12,B1,m12_B1_BDC-seen,see m12_preregistration.md,pre-registered signal,BDC-seen,weekly,nw,98,-0.4699,-1.33,not significant (p=0.182),fresh; net_ann=-0.1632
+2026-12-10,M12,B2,m12_B2_BDC-seen,see m12_preregistration.md,pre-registered signal,BDC-seen,event,cluster_month,325,0.7401,4.42,significant (p=0.000),fresh; net_ann=nan
+2026-12-10,M12,B3,m12_B3_BDC-seen,see m12_preregistration.md,pre-registered signal,BDC-seen,monthly,nw,19,-0.0122,-3.51,significant (p=0.000),fresh; net_ann=-0.1663
+2026-12-10,M12,B4,m12_B4_BDC-seen,see m12_preregistration.md,pre-registered signal,BDC-seen,monthly,nw,22,-0.0011,-0.44,not significant (p=0.661),fresh; net_ann=-0.0443

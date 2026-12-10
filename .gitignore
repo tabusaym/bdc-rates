@@ -13,3 +13,4 @@ data/raw/edgar/companyfacts/
 # Databento statistics downloads are ~0.5 GB each (paid from Taha's credit; keep a local copy).
 # Settlements extracted from them are committed as data/processed/*_settlements.parquet
 data/raw/futures/databento/
+data/raw/edgar/form4/
