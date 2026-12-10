@@ -68,3 +68,10 @@ All three:
 - Redemption needs KYC, a non-US bank, a $500 minimum and (for new subscriptions) a 40 to 50 day lockup; a secondary-market buyer
   is assumed to be already set up with Ondo.
 - ONyc redemption terms were not checked, so ONyc is tested as Holder only.
+
+## Deviations (logged before the holdout run)
+
+1. Dec 10, after the first dev run: a few hourly prints were absurd (one Ethereum hour at 46x NAV made the Holder dev mean +211%).
+   Hours more than 10% from NAV are dropped (7 of about 30,000 qualifying hours: 5 Ethereum, 1 Arbitrum, 1 Sui). Nothing else changed.
+2. Note, no change: Sui's bridged Wormhole USDC pairs, excluded as pre-registered, were Sui's main USDY market before Nov 2024
+   ($413M traded in total). So Sui enters the test only from Nov 2024, when Circle USDC pools began.
