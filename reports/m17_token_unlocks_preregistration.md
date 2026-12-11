@@ -115,3 +115,14 @@ Passing 1 and 2 but failing 3 = "real but not tradeable as specified".
 - Exchange-deposit sharpening (insider wallets sending to exchanges, via Allium) is **deferred**:
   Allium's exchange-label table was unavailable on 2026-12-11. If it is restored, it will get its
   own pre-registration before use.
+
+## Amendment 1 (2026-12-11, after building the event list, before any price download)
+
+DefiLlama labels 19,468 calendar rows "Uncategorized", including some plainly insider sections
+("Investors", "Team", "Team & advisors", "Private sale claims", "Core contributors"). The insider
+rule is widened to also take Uncategorized cliff rows whose section name matches
+`team|investor|advisor|founder|core contributor|private sale|strategic sale|seed|kol round|backers|early contributor`
+and does not contain "(incentives)". This adds 88 of 2,776 aggregated insider cliffs >= 0.5%
+(all years). The event-builder output before prices: 2,776 insider cliff-days >= 0.5% of max
+supply on 222 tokens; 1,738 fall in 2020-01-01 to 2026-10-31 (before the spacing and
+tradeability filters). Nothing else changes.
