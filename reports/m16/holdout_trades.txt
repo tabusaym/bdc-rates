@@ -1,0 +1,25 @@
+    n      mean         t         p hyp   kind    mean25  usd0_total  usd25_total  usd25_per_year  terminated  median_ret   min_ret  days_held
+0   5 -0.015287 -0.135274  0.550535  H1  dutch -0.044079 -499.568739  -624.568739      -48.341234           1    0.027086 -0.428163     7.4000
+1  16  0.036838  1.402528  0.090557  H2  fixed -0.016906  406.467309     6.467309        0.500566           1    0.006745 -0.136224     7.6875
+                                                                            name   kind        exp       close    guar   pstar  payoff      ret0       usd25  terminated   exp_src     src
+352             Inland American Real Estate Trust, Inc.  (IVT)  (CIK 0001307748)  dutch 2014-04-25    5.084034    6.10    6.50    6.50  0.265854  110.147482       False  schedule   yahoo
+28   FIRST REAL ESTATE INVESTMENT TRUST OF NEW JERSEY  (FREVS)  (CIK 0000036840)  fixed 2015-03-20   22.700001   23.00   23.00   23.00  0.003184  -17.773076       False    stated   yahoo
+151                                                  ITEX CORP  (CIK 0000860518)  fixed 2015-04-15    3.630000    4.00    4.00    4.00  0.091018    8.036289       False    stated   yahoo
+442                                         KCG Holdings, Inc.  (CIK 0001569391)  dutch 2015-06-02   13.470000   13.50   14.00   14.00  0.036755   24.136175       False    stated  tiingo
+142                                   MAM SOFTWARE GROUP, INC.  (CIK 0000832488)  fixed 2015-12-01    7.350000    7.50    7.50    7.50  0.010305  -17.426500       False    stated  tiingo
+163                                ProPhase Labs, Inc.  (PRPH)  (CIK 0000868278)  fixed 2017-12-18    2.290000    2.30    2.30    2.30 -0.005577  -26.277096       False    stated   yahoo
+10                                           ALICO INC  (ALCO)  (CIK 0000003545)  fixed 2018-10-03   33.799999   34.00   34.00   34.00 -0.004042  -38.661924       False    stated   yahoo
+439                                         Truett-Hurst, Inc.  (CIK 0001564709)  fixed 2019-02-22    2.287300    2.40    2.40    2.40  0.038883  -16.107127       False    stated  tiingo
+322                                Command Center, Inc.  (HQI)  (CIK 0001140102)  fixed 2019-07-25    5.680000    6.00    6.00    6.00  0.045879    1.056800       False    stated  tiingo
+121                           MGM Resorts International  (MGM)  (CIK 0000789570)  dutch 2020-03-12   17.879999   23.50     NaN   10.25 -0.428163 -784.795217        True  schedule   yahoo
+346                                              JMP GROUP LLC  (CIK 0001302350)  fixed 2020-03-20    2.900000    3.25     NaN    2.53 -0.136224  -64.501000        True  schedule  tiingo
+334                                        MARCHEX INC  (MCHX)  (CIK 0001224133)  fixed 2020-10-07    2.140000    2.15    2.15    2.15 -0.005274  -26.128610       False  schedule   yahoo
+286                                      MANNATECH INC  (MTEX)  (CIK 0001056358)  fixed 2021-06-25   25.820000   26.00   26.00   26.00 -0.002999  -32.741769       False    stated   yahoo
+421         KBS Real Estate Investment Trust III, Inc.  (KBSR)  (CIK 0001482430)  fixed 2021-07-01    7.420000   10.34   10.34   10.34  0.379734  256.734200       False    stated  tiingo
+355                         InvenTrust Properties Corp.  (IVT)  (CIK 0001307748)  dutch 2021-11-08   24.280001   25.00   25.00   25.00  0.027086   40.270632       False    stated   yahoo
+463                                            ADT Inc.  (ADT)  (CIK 0001703056)  fixed 2022-10-20    8.350000    9.00    9.00    9.00  0.075156   37.283337       False    stated   yahoo
+238                                 TRINET GROUP, INC.  (TNET)  (CIK 0000937098)  fixed 2023-08-28  106.449997  107.00  107.00  107.00  0.002660    3.103928       False    stated   yahoo
+130                      CALIFORNIA FIRST LEASING CORP  (CFNB)  (CIK 0000803016)  fixed 2023-12-04   16.469999   16.50   16.50   16.50 -0.008097  -38.335231       False  schedule   yahoo
+472                  ATI Physical Therapy, Inc.  (ATIP, ATIPW)  (CIK 0001815849)  fixed 2025-01-15    2.620000    2.85    2.85    2.85  0.077016   -4.823800       False  schedule  tiingo
+427                                    Moatable, Inc.  (MTBLY)  (CIK 0001509223)  fixed 2025-09-30    2.890000    3.00    3.00    3.00  0.027784  -16.971110       False    stated   yahoo
+406                             Arbutus Biopharma Corp  (ABUS)  (CIK 0001447028)  dutch 2026-09-29    4.880000    5.00    5.00    5.00  0.022035  -14.327811       False  schedule   yahoo
