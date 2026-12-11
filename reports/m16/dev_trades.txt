@@ -1,0 +1,19 @@
+    n      mean         t         p hyp   kind    mean25  usd0_total  usd25_total  usd25_per_year  terminated  median_ret   min_ret  days_held    holm_p
+0   5  0.052996  5.358005  0.005854  H1  dutch -0.008235  395.356470   270.356470       20.796652           1    0.058924  0.017065        7.4  0.011708
+1  10  0.056448  2.193668  0.055915  H2  fixed  0.041562  736.313177   486.313177       37.408706           0    0.019960 -0.002294        8.0  0.055915
+                                                                          name   kind        exp       close    guar   pstar  payoff      ret0       usd25  terminated   exp_src     src
+253                                      CHESTER BANCORP INC  (CIK 0001010838)  fixed 2001-08-15   17.500000   17.75   17.75   17.75  0.004243  -17.575000       False    stated   yahoo
+76                           GERMAN AMERICAN BANCORP  (GABC)  (CIK 0000714395)  fixed 2003-03-14   19.599999   20.00   20.00   20.00  0.010305   -4.803883       False  schedule   yahoo
+331  NORIMET LTD  (CIK 0001206625);STILLWATER MINING CO /DE/  (CIK 0000931948)  fixed 2003-08-19    5.930000    7.50    7.50    7.50  0.261601  128.962325       False  schedule  tiingo
+319                                       MBT FINANCIAL CORP  (CIK 0001118237)  fixed 2003-12-04   17.790000   18.50   18.50   18.50  0.029614   27.677900       False  schedule  tiingo
+70                           UNITED COMMUNITY FINANCIAL CORP  (CIK 0000707886)  fixed 2004-03-01   12.250000   12.50   12.50   12.50  0.010305  -12.377500       False    stated  tiingo
+328                                    BROOKFIELD HOMES CORP  (CIK 0001202157)  fixed 2005-11-15   51.850000   55.00   55.00   55.00  0.058107  274.017125       False    stated  tiingo
+34                                  CVS/CAREMARK CORP  (CVS)  (CIK 0000064803)  fixed 2007-04-24   34.910000   35.00   35.00   35.00  0.000078  -24.730210       False    stated   yahoo
+61             SCHWAB CHARLES CORP  (SCHW, SCHW-PD, SCHW-PJ)  (CIK 0000316709)  dutch 2007-07-31   19.250000   19.50   20.50   20.50  0.062279   93.985625       False    stated   yahoo
+7                                  IKON OFFICE SOLUTIONS INC  (CIK 0000003370)  dutch 2007-12-19   12.750000   13.00   13.00   13.00  0.017065   -3.405625       False    stated  tiingo
+259                                             SRS LABS INC  (CIK 0001016470)  dutch 2008-09-29    5.080000    5.75     NaN    5.39  0.050518    0.660800        True  schedule  tiingo
+82                         CASEYS GENERAL STORES INC  (CASY)  (CIK 0000726958)  dutch 2010-08-25   37.680000   38.00   40.00   40.00  0.058924  195.354170       False    stated   yahoo
+109                                 GLEACHER & COMPANY, INC.  (CIK 0000782842)  dutch 2011-11-22    1.150000    1.25    1.25    1.25  0.076195  -16.238500       False    stated  tiingo
+370                                             Seaspan CORP  (CIK 0001332639)  fixed 2012-01-11   13.640000   15.00   15.00   15.00  0.096964  106.264100       False    stated  tiingo
+97                WHITE MOUNTAINS INSURANCE GROUP LTD  (WTM)  (CIK 0000776867)  fixed 2012-03-22  499.899994  500.00  500.00  500.00 -0.002294 -138.824644       False    stated   yahoo
+250                                JAKKS PACIFIC INC  (JAKK)  (CIK 0001009829)  fixed 2012-06-27   18.210001   20.00   20.00   20.00  0.095559  147.702964       False    stated   yahoo
