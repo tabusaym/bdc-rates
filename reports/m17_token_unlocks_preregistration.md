@@ -126,3 +126,12 @@ and does not contain "(incentives)". This adds 88 of 2,776 aggregated insider cl
 (all years). The event-builder output before prices: 2,776 insider cliff-days >= 0.5% of max
 supply on 222 tokens; 1,738 fall in 2020-01-01 to 2026-10-31 (before the spacing and
 tradeability filters). Nothing else changes.
+
+## Data fix 1 (2026-12-12, after a first dev run, before the holdout)
+
+The first dev run showed only 88 of 331 events with a usable window, beta stuck at 1 and no
+2022 events. Cause: DefiLlama's daily price points fall a few seconds either side of midnight
+UTC, and the downloader dated them by the calendar day of the timestamp, so ~10% of days
+(including BTC/ETH days) went missing and doubled up. Fix: date each point by the *nearest*
+UTC midnight (prices re-downloaded; coverage now ~99%). No rule changed. The dev numbers
+reported are from the fixed data; the buggy run's numbers are not used.
