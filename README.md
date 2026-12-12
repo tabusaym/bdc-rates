@@ -42,6 +42,7 @@ so, can the lag be traded after costs?
 | M10 Backtest + holdout | Done: no signal earns alpha after costs; all negative in the 2025-26 holdout. See [reports/m10_backtest.md](reports/m10_backtest.md) |
 | M11 Write-up | Done: [reports/writeup.md](reports/writeup.md) |
 | M12 Second search (pre-registered, fresh data) | Done: no edge after costs; CEF discount mean reversion is real out of sample but breaks even at ~20 bp a trade. See [reports/m12_results.md](reports/m12_results.md) |
+| M17 Token unlocks (pre-registered event study) | Done: no rule-based pass; tokens with vesting bleed vs BTC/ETH regardless of unlock timing. See [reports/m17_token_unlocks_results.md](reports/m17_token_unlocks_results.md) |
 
 ## Rules for this codebase
 

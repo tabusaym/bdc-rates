@@ -1,0 +1,945 @@
+protocol,gecko_id,group,day,amount,categories,sections,any_first_cliff,size,status
+geodnet,geodnet,insider,2024-07-01,29999989.0,Uncategorized,Investors,False,0.029999989,mcap proxy < $50M
+maverick-protocol,maverick-protocol,insider,2024-07-01,38168000.0,insiders|privateSale,Advisors|Foundation & Treasury|Investors,True,0.019084,ok
+optimism-foundation,optimism,insider,2024-07-01,28633115.0,insiders,Seed Fund,True,0.0066633349368571,ok
+acala,acala,insider,2024-07-02,27433333.333333336,insiders|privateSale,Investors|Team,False,0.0171458333333333,ok
+cetus,cetus-protocol,insider,2024-07-02,20833333.33333333,insiders|privateSale,Investors|Team & Advisors,False,0.0208333333333333,mcap proxy < $50M
+liquity,liquity,insider,2024-07-04,740277.7777777778,insiders,Team and advisors,False,0.0074027777777777,ok
+stader,stader,insider,2024-07-05,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+immutablex,immutable-x,insider,2024-07-06,27745838.888888888,insiders|privateSale,Private Sale|Project Development,False,0.0138729194444444,ok
+hashflow,hashflow,insider,2024-07-07,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,ok
+stepn,stepn,insider,2024-07-08,56348400.0,insiders|privateSale,Advisors|Private Sale|Team,False,0.0094633174271191,ok
+ens,ethereum-name-service,insider,2024-07-08,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2024-07-09,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+delysium,delysium,insider,2024-07-10,38333333.333333336,privateSale,Private Sale|Strategic Sale,False,0.0127777777777777,ok
+uxd,uxd-protocol-token,insider,2024-07-14,78093750.0,insiders|privateSale,Preseed investors|Seed investors|Team,False,0.0205455801104972,mcap proxy < $50M
+starknet-bridge,starknet,insider,2024-07-14,126773097.82608695,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0126836516185649,short history
+arbitrum-foundation,arbitrum,insider,2024-07-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+numbers-protocol,numbers-protocol,insider,2024-07-15,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+apecoin,apecoin,insider,2024-07-16,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+superrare,superrare,insider,2024-07-17,7083333.333333333,insiders,Team,False,0.0070833333333333,ok
+uxlink,uxlink,insider,2024-07-18,250000000.0,insiders,Builders & Partners,True,0.25,no price t-31
+fast-token,fasttoken,insider,2024-07-20,21000000.0,insiders|privateSale,Advisors|Private Sale,False,0.021,ok
+avalanche,avalanche-2,insider,2024-07-25,8417000.0,insiders,Foundation|Strategic Partners|Team,False,0.0116902777777777,ok
+altlayer,altlayer,insider,2024-07-26,614500000.0,insiders|privateSale,Advisors|Investors|Protocol Development|Team,True,0.06144999984023,ok
+axelar-network,axelar,insider,2024-07-27,6725000.0,privateSale,Series A|Series B,False,0.0053244255485745,ok
+hypha,gogopool,insider,2024-07-28,719653.8461538461,insiders|privateSale,Advisors|Original Team|Pre IDO Partner Sale|Seed Round,False,0.0319846153846153,mcap proxy < $50M
+optimism-foundation,optimism,insider,2024-07-30,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+echelon-prime,echelon-prime,insider,2024-07-31,750000.0,privateSale,Parallel Studios Investors,False,0.0067499985487503,ok
+cetus,cetus-protocol,insider,2024-08-01,20833333.33333333,insiders|privateSale,Investors|Team & Advisors,False,0.0208333333333333,mcap proxy < $50M
+zetachain,zetachain,insider,2024-08-01,44916666.66666667,insiders,Core Contributors|Purchasers & Advisors,True,0.0213888888888888,ok
+acala,acala,insider,2024-08-02,27433333.333333336,insiders|privateSale,Investors|Team,False,0.0171458333333333,ok
+stader,stader,insider,2024-08-04,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+immutablex,immutable-x,insider,2024-08-06,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+stepn,stepn,insider,2024-08-07,56348400.0,insiders|privateSale,Advisors|Private Sale|Team,False,0.0094633174271191,ok
+hashflow,hashflow,insider,2024-08-07,5208333.333333333,privateSale,Early Investors,False,0.0052083333333333,ok
+ens,ethereum-name-service,insider,2024-08-08,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2024-08-09,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+starknet-bridge,starknet,insider,2024-08-14,126773097.82608695,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0126836516185649,short history
+uxd,uxd-protocol-token,insider,2024-08-14,78093750.0,insiders|privateSale,Preseed investors|Seed investors|Team,False,0.0205455801104972,mcap proxy < $50M
+arbitrum-foundation,arbitrum,insider,2024-08-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+apecoin,apecoin,insider,2024-08-15,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+numbers-protocol,numbers-protocol,insider,2024-08-15,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+superrare,superrare,insider,2024-08-16,7083333.333333333,insiders,Team,False,0.0070833333333333,ok
+benqi,benqi,insider,2024-08-18,150000000.0,insiders,Core Contributors|Foundation Treasury,False,0.0208333333333333,ok
+fast-token,fasttoken,insider,2024-08-20,21000000.0,insiders|privateSale,Advisors|Private Sale,False,0.021,ok
+moonwell,moonwell-artemis,insider,2024-08-22,38541666.66666666,insiders,Core Contributors|Founding Contributors|Key Partners,False,0.0077083333333333,ok
+axelar-network,axelar,insider,2024-08-27,6725000.0,privateSale,Series A|Series B,False,0.0053244255485745,ok
+optimism-foundation,optimism,insider,2024-08-29,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+echelon-prime,echelon-prime,insider,2024-08-30,750000.0,privateSale,Parallel Studios Investors,False,0.0067499985487503,ok
+cetus,cetus-protocol,insider,2024-08-31,20833333.33333333,insiders|privateSale,Investors|Team & Advisors,False,0.0208333333333333,mcap proxy < $50M
+dinero,dinero-2,insider,2024-08-31,24375000.0,insiders|privateSale,Founding Team|Seed,False,0.01875,short history
+zetachain,zetachain,insider,2024-09-01,44916666.66666667,insiders,Core Contributors|Purchasers & Advisors,False,0.0213888888888888,ok
+stader,stader,insider,2024-09-03,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+cellana-finance,cellena-finance,insider,2024-09-05,6250000.0,insiders,Team,True,0.00625,short history
+immutablex,immutable-x,insider,2024-09-05,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+hashflow,hashflow,insider,2024-09-06,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,ok
+stepn,stepn,insider,2024-09-07,76690800.0,insiders|privateSale,Advisors|Private Sale|Team,False,0.0128796804193146,ok
+ens,ethereum-name-service,insider,2024-09-07,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2024-09-08,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+sei,sei-network,insider,2024-09-12,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,True,0.0135277777541111,ok
+maple-finance,syrup,insider,2024-09-12,510000000.0,insiders|privateSale,Seed Investors|Team and Advisors,True,0.4150593290688021,no price t-31
+starknet-bridge,starknet,insider,2024-09-13,126773097.82608695,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0126836516185649,ok
+uxd,uxd-protocol-token,insider,2024-09-13,78093750.0,insiders|privateSale,Preseed investors|Seed investors|Team,False,0.0205455801104972,mcap proxy < $50M
+arbitrum-foundation,arbitrum,insider,2024-09-14,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+numbers-protocol,numbers-protocol,insider,2024-09-14,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+apecoin,apecoin,insider,2024-09-15,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+velo-finance,velo,insider,2024-09-19,750000000.0,insiders,Founders,False,0.0312467060765312,ok
+fast-token,fasttoken,insider,2024-09-19,21000000.0,insiders|privateSale,Advisors|Private Sale,False,0.021,ok
+chainlink,chainlink,insider,2024-09-20,18750000.0,insiders,Node Operators & Company,False,0.01875,ok
+moonwell,moonwell-artemis,insider,2024-09-21,38541666.66666666,insiders,Core Contributors|Founding Contributors|Key Partners,False,0.0077083333333333,mcap proxy < $50M
+axelar-network,axelar,insider,2024-09-26,6725000.0,privateSale,Series A|Series B,False,0.0053244255485745,ok
+optimism-foundation,optimism,insider,2024-09-28,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+echelon-prime,echelon-prime,insider,2024-09-29,750000.0,privateSale,Parallel Studios Investors,False,0.0067499985487503,ok
+pike,pike-finance,insider,2024-09-30,262150000.0,insiders,Advisors|Foundation Treasury,True,0.1225,no price t-31
+maverick-protocol,maverick-protocol,insider,2024-09-30,38168000.0,insiders|privateSale,Advisors|Foundation & Treasury|Investors,False,0.019084,ok
+cetus,cetus-protocol,insider,2024-10-01,20833333.33333333,insiders|privateSale,Investors|Team & Advisors,False,0.0208333333333333,mcap proxy < $50M
+zetachain,zetachain,insider,2024-10-01,44916666.66666667,insiders,Core Contributors|Purchasers & Advisors,False,0.0213888888888888,ok
+stader,stader,insider,2024-10-04,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+cellana-finance,cellena-finance,insider,2024-10-05,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+immutablex,immutable-x,insider,2024-10-06,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+hashflow,hashflow,insider,2024-10-07,5208333.333333333,privateSale,Early Investors,False,0.0052083333333333,ok
+stepn,stepn,insider,2024-10-07,44319000.0,insiders|privateSale,Advisors|Private Sale|Team,False,0.0074430643115419,ok
+ens,ethereum-name-service,insider,2024-10-08,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2024-10-09,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+delysium,delysium,insider,2024-10-09,38333333.333333336,privateSale,Private Sale|Strategic Sale,False,0.0127777777777777,ok
+sei,sei-network,insider,2024-10-13,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+starknet-bridge,starknet,insider,2024-10-14,126773097.82608695,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0126836516185649,ok
+connex,connex,insider,2024-10-14,1300000.0,insiders,Advisor & Partner|Team,True,0.013,ok
+deepbook,deep,insider,2024-10-14,100000000.0,insiders,Mysten Labs,True,0.01,no price t-31
+uxd,uxd-protocol-token,insider,2024-10-14,78093750.0,insiders|privateSale,Preseed investors|Seed investors|Team,False,0.0205455801104972,mcap proxy < $50M
+arbitrum-foundation,arbitrum,insider,2024-10-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+numbers-protocol,numbers-protocol,insider,2024-10-15,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+apecoin,apecoin,insider,2024-10-15,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+fast-token,fasttoken,insider,2024-10-20,21000000.0,insiders|privateSale,Advisors|Private Sale,False,0.021,ok
+moonwell,moonwell-artemis,insider,2024-10-22,38541666.66666666,insiders,Core Contributors|Founding Contributors|Key Partners,False,0.0077083333333333,ok
+avalanche,avalanche-2,insider,2024-10-24,8417000.0,insiders,Foundation|Strategic Partners|Team,False,0.0116902777777777,ok
+axelar-network,axelar,insider,2024-10-26,6725000.0,privateSale,Series A|Series B,False,0.0053244255485745,ok
+hypha,gogopool,insider,2024-10-27,719653.8461538461,insiders|privateSale,Advisors|Original Team|Pre IDO Partner Sale|Seed Round,False,0.0319846153846153,mcap proxy < $50M
+memecoin,memecoin-2,insider,2024-10-27,1035000000.0,Uncategorized,Advisory,False,0.015,ok
+common-wealth,common-wealth,insider,2024-10-29,6960000.0,insiders,Strategic Partners Round 1,True,0.00696,short history
+optimism-foundation,optimism,insider,2024-10-29,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+echelon-prime,echelon-prime,insider,2024-10-30,750000.0,privateSale,Parallel Studios Investors,False,0.0067499985487503,ok
+celestia,celestia,insider,2024-10-30,175560000.0,insiders|privateSale,Early Backers Seed|Early Backers Series A&B|Initial Core Contributors,True,0.1314808607672242,ok
+cetus,cetus-protocol,insider,2024-10-31,20833333.33333333,insiders|privateSale,Investors|Team & Advisors,False,0.0208333333333333,ok
+zetachain,zetachain,insider,2024-10-31,44916666.66666667,insiders,Core Contributors|Purchasers & Advisors,False,0.0213888888888888,ok
+stader,stader,insider,2024-11-03,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+cellana-finance,cellena-finance,insider,2024-11-05,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+immutablex,immutable-x,insider,2024-11-05,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+hashflow,hashflow,insider,2024-11-06,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,ok
+stepn,stepn,insider,2024-11-06,44319000.0,insiders|privateSale,Advisors|Private Sale|Team,False,0.0074430643115419,ok
+ens,ethereum-name-service,insider,2024-11-07,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2024-11-08,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+sei,sei-network,insider,2024-11-12,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+peaq,peaq-2,insider,2024-11-12,93450000.0,privateSale,Investors,True,0.0165164481967143,no price t-31
+starknet-bridge,starknet,insider,2024-11-13,126773097.82608695,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0126836516185649,ok
+uxd,uxd-protocol-token,insider,2024-11-13,78093750.0,insiders|privateSale,Preseed investors|Seed investors|Team,False,0.0205455801104972,mcap proxy < $50M
+cyberconnect,cyberconnect,insider,2024-11-13,2368333.333333333,insiders|privateSale,Early Integration Partners|Ecosystem Partners|Private Sale,True,0.0236833333333333,ok
+connex,connex,insider,2024-11-14,1300000.0,insiders,Advisor & Partner|Team,False,0.013,ok
+apecoin,apecoin,insider,2024-11-14,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+arbitrum-foundation,arbitrum,insider,2024-11-14,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+numbers-protocol,numbers-protocol,insider,2024-11-14,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+benqi,benqi,insider,2024-11-18,150000000.0,insiders,Core Contributors|Foundation Treasury,False,0.0208333333333333,ok
+geodnet,geodnet,insider,2024-11-18,12500000.0,Uncategorized,Investors,False,0.0125,ok
+fast-token,fasttoken,insider,2024-11-19,21000000.0,insiders|privateSale,Advisors|Private Sale,False,0.021,ok
+morpho,morpho,insider,2024-11-20,309260000.0,insiders,Contributors|Founders|Strategic Partners,True,0.30926,no price t-31
+moonwell,moonwell-artemis,insider,2024-11-21,38541666.66666666,insiders,Core Contributors|Founding Contributors|Key Partners,False,0.0077083333333333,ok
+axelar-network,axelar,insider,2024-11-26,6725000.0,privateSale,Series A|Series B,False,0.0053244255485745,ok
+holdstation,holdstation,insider,2024-11-26,2550000.0,insiders,Team,True,0.085,mcap proxy < $50M
+world-of-dypians,world-of-dypians,insider,2024-11-27,10550000.0,insiders|privateSale,KOL|Private|Seed,True,0.01055,no price t-31
+optimism-foundation,optimism,insider,2024-11-28,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+echelon-prime,echelon-prime,insider,2024-11-29,750000.0,privateSale,Parallel Studios Investors,False,0.0067499985487503,ok
+across,across-protocol,insider,2024-11-30,45543251.0,insiders,Risk Labs Foundation,True,0.045543251,mcap proxy < $50M
+zetachain,zetachain,insider,2024-12-01,44916666.66666667,insiders,Core Contributors|Purchasers & Advisors,False,0.0213888888888888,ok
+cetus,cetus-protocol,insider,2024-12-01,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+dinero,dinero-2,insider,2024-12-01,24375000.0,insiders|privateSale,Founding Team|Seed,False,0.01875,short history
+stader,stader,insider,2024-12-04,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+cellana-finance,cellena-finance,insider,2024-12-05,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+immutablex,immutable-x,insider,2024-12-06,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+hashflow,hashflow,insider,2024-12-06,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,ok
+jito,jito-governance-token,insider,2024-12-06,135666666.6666667,insiders|privateSale,Core Contributors|Investors,True,0.1687208689354701,ok
+stepn,stepn,insider,2024-12-07,44319000.0,insiders|privateSale,Advisors|Private Sale|Team,False,0.0074430643115419,ok
+ens,ethereum-name-service,insider,2024-12-08,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+movement,movement,insider,2024-12-09,250000000.0,insiders,Foundation,True,0.025,no price t-31
+flare,flare-networks,insider,2024-12-09,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+suilend-protocol,suilend,insider,2024-12-12,10000000.0,insiders,Treasury,True,0.1,no price t-31
+thena,thena,insider,2024-12-12,5400000.0,insiders,Team,True,0.0165583220900282,mcap proxy < $50M
+sei,sei-network,insider,2024-12-12,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+bluefin,bluefin,insider,2024-12-12,28333333.0,insiders,Protocol Development,True,0.028333333,no price t-31
+uxd,uxd-protocol-token,insider,2024-12-13,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,mcap proxy < $50M
+starknet-bridge,starknet,insider,2024-12-13,126773097.82608695,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0126836516185649,ok
+connex,connex,insider,2024-12-14,1300000.0,insiders,Advisor & Partner|Team,False,0.013,ok
+arbitrum-foundation,arbitrum,insider,2024-12-14,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+apecoin,apecoin,insider,2024-12-15,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+numbers-protocol,numbers-protocol,insider,2024-12-15,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+chainlink,chainlink,insider,2024-12-20,11250000.0,insiders,Node Operators & Company,False,0.01125,ok
+moonwell,moonwell-artemis,insider,2024-12-22,38541666.66666666,insiders,Core Contributors|Founding Contributors|Key Partners,False,0.0077083333333333,ok
+geodnet,geodnet,insider,2024-12-24,8333333.333000001,Uncategorized,Investors,False,0.008333333333,ok
+level-finance,level,insider,2024-12-25,3333333.333333333,insiders,Team,True,0.0666666666666666,mcap proxy < $50M
+axelar-network,axelar,insider,2024-12-26,6725000.0,privateSale,Series A|Series B,False,0.0053244255485745,ok
+optimism-foundation,optimism,insider,2024-12-29,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+maverick-protocol,maverick-protocol,insider,2024-12-30,38168000.0,insiders|privateSale,Advisors|Foundation & Treasury|Investors,False,0.019084,ok
+echelon-prime,echelon-prime,insider,2024-12-30,750000.0,privateSale,Parallel Studios Investors,False,0.0067499985487503,ok
+cetus,cetus-protocol,insider,2024-12-31,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+xdc-network,xdce-crowd-sale,insider,2024-12-31,441176470.0,insiders,Founders and Team,False,0.0159608427173291,ok
+across,across-protocol,insider,2024-12-31,37500000.0,insiders,Risk Labs Team,True,0.0375,mcap proxy < $50M
+zetachain,zetachain,insider,2024-12-31,44916666.66666667,insiders,Core Contributors|Purchasers & Advisors,False,0.0213888888888888,ok
+stader,stader,insider,2025-01-03,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+cellana-finance,cellena-finance,insider,2025-01-05,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+immutablex,immutable-x,insider,2025-01-05,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+stepn,stepn,insider,2025-01-06,44319000.0,insiders|privateSale,Advisors|Private Sale|Team,False,0.0074430643115419,ok
+hashflow,hashflow,insider,2025-01-06,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,ok
+ens,ethereum-name-service,insider,2025-01-07,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2025-01-08,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+delysium,delysium,insider,2025-01-09,38333333.333333336,privateSale,Private Sale|Strategic Sale,False,0.0127777777777777,ok
+sei,sei-network,insider,2025-01-12,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+starknet-bridge,starknet,insider,2025-01-13,126773097.82608695,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0126836516185649,ok
+uxd,uxd-protocol-token,insider,2025-01-13,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,mcap proxy < $50M
+connex,connex,insider,2025-01-13,1300000.0,insiders,Advisor & Partner|Team,False,0.013,ok
+numbers-protocol,numbers-protocol,insider,2025-01-14,5468750.0,insiders,Team and Advisors,False,0.00546875,ok
+arbitrum-foundation,arbitrum,insider,2025-01-14,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+apecoin,apecoin,insider,2025-01-14,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+uxlink,uxlink,insider,2025-01-16,26562500.0,privateSale,Partners,True,0.0265625,ok
+ondo-finance,ondo-finance,insider,2025-01-17,918049208.8,insiders|privateSale,Private Sales|Protocol Development,True,0.09180492088,ok
+moonwell,moonwell-artemis,insider,2025-01-21,38541666.66666666,insiders,Core Contributors|Founding Contributors|Key Partners,False,0.0077083333333333,ok
+altlayer,altlayer,insider,2025-01-25,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+venice,venice-token,insider,2025-01-27,27500000.0,insiders,Company|Team,True,0.3380947901626139,no price t-31
+hypha,gogopool,insider,2025-01-27,719653.8461538461,insiders|privateSale,Advisors|Original Team|Pre IDO Partner Sale|Seed Round,False,0.0319846153846153,mcap proxy < $50M
+common-wealth,common-wealth,insider,2025-01-28,14000000.0,insiders,Team,True,0.014,mcap proxy < $50M
+optimism-foundation,optimism,insider,2025-01-28,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+echelon-prime,echelon-prime,insider,2025-01-29,750000.0,privateSale,Parallel Studios Investors,False,0.0067499985487503,ok
+jupiter,jupiter-exchange-solana,insider,2025-01-31,466666666.7,insiders,Team,True,0.0666666666718095,ok
+cetus,cetus-protocol,insider,2025-01-31,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+zetachain,zetachain,insider,2025-01-31,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+stader,stader,insider,2025-02-03,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,ok
+cellana-finance,cellena-finance,insider,2025-02-04,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+quai-network,quai-network,insider,2025-02-05,135477496.0,insiders|privateSale,Development Company|Seed 1 Investors|Strategic,True,0.084807789584089,no price t-31
+immutablex,immutable-x,insider,2025-02-05,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+hashflow,hashflow,insider,2025-02-05,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,ok
+stepn,stepn,insider,2025-02-06,44319000.0,insiders|privateSale,Advisors|Private Sale|Team,False,0.0074430643115419,ok
+berachain,berachain-bera,insider,2025-02-06,48000000.0,insiders,Ecosystem & R&D,True,0.0846490814567592,no price t-31
+ens,ethereum-name-service,insider,2025-02-07,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2025-02-07,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+sei,sei-network,insider,2025-02-11,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+myshell,myshell,insider,2025-02-12,25000000.0,insiders,Marketing,True,0.025,no price t-31
+cyberconnect,cyberconnect,insider,2025-02-12,3618333.333333333,Uncategorized|insiders|privateSale,Early Integration Partners|Ecosystem Partners|Private Sale|Team & Advisors,True,0.0361833333333333,ok
+uxd,uxd-protocol-token,insider,2025-02-12,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,mcap proxy < $50M
+starknet-bridge,starknet,insider,2025-02-12,144606430.82608694,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0144678770326993,ok
+data-network,story-2,insider,2025-02-13,50000000.0,insiders,Foundation,True,0.05,no price t-31
+connex,connex,insider,2025-02-13,1300000.0,insiders,Advisor & Partner|Team,False,0.013,ok
+arbitrum-foundation,arbitrum,insider,2025-02-13,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+numbers-protocol,numbers-protocol,insider,2025-02-14,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+apecoin,apecoin,insider,2025-02-14,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+benqi,benqi,insider,2025-02-17,150000000.0,insiders,Core Contributors|Foundation Treasury,False,0.0208333333333333,ok
+fast-token,fasttoken,insider,2025-02-18,20000000.0,insiders,Founders,True,0.02,ok
+melania-meme,melania-meme,insider,2025-02-18,30000000.0,insiders,Team Vesting,True,0.03,no price t-31
+altlayer,altlayer,insider,2025-02-24,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+optimism-foundation,optimism,insider,2025-02-28,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+echelon-prime,echelon-prime,insider,2025-03-01,750000.0,privateSale,Parallel Studios Investors,False,0.0067499985487503,ok
+cetus,cetus-protocol,insider,2025-03-02,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+zetachain,zetachain,insider,2025-03-02,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+dinero,dinero-2,insider,2025-03-02,24375000.0,insiders|privateSale,Founding Team|Seed,False,0.01875,ok
+jupiter,jupiter-exchange-solana,insider,2025-03-03,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+stader,stader,insider,2025-03-05,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+ethena,ethena,insider,2025-03-05,2062500000.0,insiders|privateSale,Investors|Team,True,0.1375,ok
+cellana-finance,cellena-finance,insider,2025-03-07,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+immutablex,immutable-x,insider,2025-03-07,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+stepn,stepn,insider,2025-03-08,44319000.0,insiders|privateSale,Advisors|Private Sale|Team,False,0.0074430643115419,ok
+hashflow,hashflow,insider,2025-03-08,5208333.333333333,privateSale,Early Investors,False,0.0052083333333333,ok
+ens,ethereum-name-service,insider,2025-03-09,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2025-03-10,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+sei,sei-network,insider,2025-03-14,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+chainlink,chainlink,insider,2025-03-14,19000000.0,insiders,Node Operators & Company,False,0.019,ok
+uxd,uxd-protocol-token,insider,2025-03-15,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,mcap proxy < $50M
+starknet-bridge,starknet,insider,2025-03-15,144606430.82608694,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0144678770326993,ok
+connex,connex,insider,2025-03-15,1300000.0,insiders,Advisor & Partner|Team,False,0.013,ok
+apecoin,apecoin,insider,2025-03-16,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+arbitrum-foundation,arbitrum,insider,2025-03-16,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+numbers-protocol,numbers-protocol,insider,2025-03-16,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+quantixai,quantixai,insider,2025-03-18,333333.3333333333,privateSale,Investments,True,0.0333333333333333,ok
+fast-token,fasttoken,insider,2025-03-21,20000000.0,insiders,Founders,False,0.02,ok
+moonwell,moonwell-artemis,insider,2025-03-23,38541666.66666666,insiders,Core Contributors|Founding Contributors|Key Partners,False,0.0077083333333333,ok
+walrus-protocol,walrus-2,insider,2025-03-27,50000000.0,insiders,Mysten Labs,True,0.01000000000088,no price t-31
+altlayer,altlayer,insider,2025-03-27,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+optimism-foundation,optimism,insider,2025-03-30,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+echelon-prime,echelon-prime,insider,2025-03-31,750000.0,privateSale,Parallel Studios Investors,False,0.0067499985487503,ok
+maverick-protocol,maverick-protocol,insider,2025-04-01,36350000.0,insiders|privateSale,Advisors|Investors,False,0.018175,mcap proxy < $50M
+jupiter,jupiter-exchange-solana,insider,2025-04-02,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+cetus,cetus-protocol,insider,2025-04-02,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+zetachain,zetachain,insider,2025-04-02,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+portal,wormhole,insider,2025-04-03,1487500000.0,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,True,0.14875,ok
+stader,stader,insider,2025-04-04,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+ethena,ethena,insider,2025-04-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+immutablex,immutable-x,insider,2025-04-06,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+cellana-finance,cellena-finance,insider,2025-04-06,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+hashflow,hashflow,insider,2025-04-07,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+stepn,stepn,insider,2025-04-08,38064000.0,insiders|privateSale,Private Sale|Team,False,0.006392581059016,ok
+ens,ethereum-name-service,insider,2025-04-08,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2025-04-09,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+tensor,tensor,insider,2025-04-09,90000000.0,insiders,Core Contributors|Investors & Advisors,True,0.09,ok
+saga,saga-2,insider,2025-04-09,133333333.33333331,insiders|privateSale,Core Contributors|Fundraising,True,0.1333333333333333,ok
+delysium,delysium,insider,2025-04-10,38333333.333333336,privateSale,Private Sale|Strategic Sale,False,0.0127777777777777,ok
+carv,carv,insider,2025-04-11,21000000.0,privateSale,Early Investors|Private Fundraising,True,0.021,ok
+sei,sei-network,insider,2025-04-13,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+starknet-bridge,starknet,insider,2025-04-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+uxd,uxd-protocol-token,insider,2025-04-14,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,mcap proxy < $50M
+arbitrum-foundation,arbitrum,insider,2025-04-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+connex,connex,insider,2025-04-15,1300000.0,insiders,Advisor & Partner|Team,False,0.013,ok
+numbers-protocol,numbers-protocol,insider,2025-04-15,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+apecoin,apecoin,insider,2025-04-16,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+quantixai,quantixai,insider,2025-04-17,333333.3333333333,privateSale,Investments,False,0.0333333333333333,ok
+debridge,debridge,insider,2025-04-17,740000000.0,insiders|privateSale,Core Contributors|Strategic Partners,True,0.074,ok
+omni-network,omni-network,insider,2025-04-17,1040562500.0,insiders|privateSale,Advisors|Core Contributors|Investors,True,0.1387416666666666,ok
+uxlink,uxlink,insider,2025-04-17,37500000.0,insiders|privateSale,Partners|Team,True,0.0375,ok
+official-trump,official-trump,insider,2025-04-19,40000000.0,insiders,Creators & CIC Digital 1|Creators & CIC Digital 4,True,0.04,short history
+melania-meme,melania-meme,insider,2025-04-20,22500000.0,insiders,Team Vesting,False,0.0225,short history
+fast-token,fasttoken,insider,2025-04-20,20000000.0,insiders,Founders,False,0.02,ok
+dolomite,dolomite,insider,2025-04-24,40000000.0,Uncategorized|insiders,Early Contributors|Service Providers,True,0.04,no price t-31
+zealousswap,zeal,insider,2025-04-24,9600000.0,insiders,Nacho creators,True,0.04,no price t-31
+altlayer,altlayer,insider,2025-04-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+hypha,gogopool,insider,2025-04-28,719653.8461538461,insiders|privateSale,Advisors|Original Team|Pre IDO Partner Sale|Seed Round,False,0.0319846153846153,mcap proxy < $50M
+across,across-protocol,insider,2025-04-30,20576132.0,privateSale,Strategic Raise,False,0.020576132,mcap proxy < $50M
+optimism-foundation,optimism,insider,2025-04-30,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+renzo,renzo,insider,2025-04-30,398933333.3333333,insiders|privateSale,Core Contributors|Fundraising,True,0.04064680633605,mcap proxy < $50M
+echelon-prime,echelon-prime,insider,2025-05-01,1191309.0,insiders|privateSale,Parallel Studios Investors|Parallel Studios Reserve,False,0.0107217786948175,ok
+jupiter,jupiter-exchange-solana,insider,2025-05-02,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+zetachain,zetachain,insider,2025-05-02,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+cetus,cetus-protocol,insider,2025-05-02,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+ethena,ethena,insider,2025-05-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+stader,stader,insider,2025-05-05,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+cellana-finance,cellena-finance,insider,2025-05-06,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+immutablex,immutable-x,insider,2025-05-07,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+hashflow,hashflow,insider,2025-05-08,5208333.333333333,privateSale,Early Investors,False,0.0052083333333333,mcap proxy < $50M
+stepn,stepn,insider,2025-05-08,38064000.0,insiders|privateSale,Private Sale|Team,False,0.006392581059016,ok
+ens,ethereum-name-service,insider,2025-05-09,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+delysium,delysium,insider,2025-05-10,33333333.33333333,insiders|privateSale,Strategic Sale|Team,True,0.0111111111111111,ok
+flare,flare-networks,insider,2025-05-10,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+bouncebit,bouncebit,insider,2025-05-12,29925000.0,insiders|privateSale,Advisors|Investors|Team,True,0.01425,mcap proxy < $50M
+peaq,peaq-2,insider,2025-05-13,93450000.0,privateSale,Investors,False,0.0165164481967143,ok
+sei,sei-network,insider,2025-05-14,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+connex,connex,insider,2025-05-15,1300000.0,insiders,Advisor & Partner|Team,False,0.013,ok
+cyberconnect,cyberconnect,insider,2025-05-15,3618333.333333333,Uncategorized|insiders|privateSale,Early Integration Partners|Ecosystem Partners|Private Sale|Team & Advisors,False,0.0361833333333333,mcap proxy < $50M
+starknet-bridge,starknet,insider,2025-05-15,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+uxd,uxd-protocol-token,insider,2025-05-15,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,mcap proxy < $50M
+alaya-ai,alaya-ai,insider,2025-05-15,350000000.00000006,insiders,Marketing,True,0.07,no price t-31
+apecoin,apecoin,insider,2025-05-16,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+numbers-protocol,numbers-protocol,insider,2025-05-16,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+arbitrum-foundation,arbitrum,insider,2025-05-16,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+quantixai,quantixai,insider,2025-05-18,333333.3333333333,privateSale,Investments,False,0.0333333333333333,ok
+benqi,benqi,insider,2025-05-19,60000000.0,insiders,Core Contributors,False,0.0083333333333333,ok
+pyth,pyth-network,insider,2025-05-19,462500000.0,insiders|privateSale,Private Sales|Protocol Development,False,0.04625,ok
+melania-meme,melania-meme,insider,2025-05-20,22500000.0,insiders,Team Vesting,False,0.0225,short history
+fast-token,fasttoken,insider,2025-05-21,20000000.0,insiders,Founders,False,0.02,ok
+moonwell,moonwell-artemis,insider,2025-05-23,38541666.66666666,insiders,Core Contributors|Founding Contributors|Key Partners,False,0.0077083333333333,ok
+altlayer,altlayer,insider,2025-05-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+renzo,renzo,insider,2025-05-30,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,mcap proxy < $50M
+optimism-foundation,optimism,insider,2025-05-30,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+echelon-prime,echelon-prime,insider,2025-05-31,1191309.0,insiders|privateSale,Parallel Studios Investors|Parallel Studios Reserve,False,0.0107217786948175,ok
+jupiter,jupiter-exchange-solana,insider,2025-06-01,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+dinero,dinero-2,insider,2025-06-01,24375000.0,insiders|privateSale,Founding Team|Seed,False,0.01875,mcap proxy < $50M
+zetachain,zetachain,insider,2025-06-01,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+cetus,cetus-protocol,insider,2025-06-01,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+stader,stader,insider,2025-06-04,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+ethena,ethena,insider,2025-06-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+immutablex,immutable-x,insider,2025-06-06,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+cellana-finance,cellena-finance,insider,2025-06-06,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+hashflow,hashflow,insider,2025-06-07,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+stepn,stepn,insider,2025-06-08,38064000.0,insiders|privateSale,Private Sale|Team,False,0.006392581059016,ok
+ens,ethereum-name-service,insider,2025-06-08,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2025-06-09,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+delysium,delysium,insider,2025-06-10,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,ok
+bouncebit,bouncebit,insider,2025-06-12,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,ok
+sei,sei-network,insider,2025-06-13,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+uxd,uxd-protocol-token,insider,2025-06-14,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,no price t-31
+starknet-bridge,starknet,insider,2025-06-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+connex,connex,insider,2025-06-15,1300000.0,insiders,Advisor & Partner|Team,False,0.013,ok
+numbers-protocol,numbers-protocol,insider,2025-06-15,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+arbitrum-foundation,arbitrum,insider,2025-06-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+apecoin,apecoin,insider,2025-06-16,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+zksync-era,zksync,insider,2025-06-17,769923000.0,insiders|privateSale,Investors|Team,True,0.036663,ok
+quantixai,quantixai,insider,2025-06-17,333333.3333333333,privateSale,Investments,False,0.0333333333333333,ok
+melania-meme,melania-meme,insider,2025-06-20,22500000.0,insiders,Team Vesting,False,0.0225,short history
+fast-token,fasttoken,insider,2025-06-20,20000000.0,insiders,Founders,False,0.02,ok
+chainlink,chainlink,insider,2025-06-20,21000000.0,insiders,Node Operators & Company,False,0.021,ok
+lista-dao,lista,insider,2025-06-20,21562500.0,insiders,Investors & Advisors|Team,True,0.026953125,mcap proxy < $50M
+blast-l2,blast,insider,2025-06-25,10500000000.0,insiders|privateSale,Core Contributors|Investors,True,0.105,ok
+altlayer,altlayer,insider,2025-06-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+optimism-foundation,optimism,insider,2025-06-29,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+renzo,renzo,insider,2025-06-30,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,mcap proxy < $50M
+across,across-protocol,insider,2025-06-30,160000000.0,privateSale,Seed Raise|Strategic Raise,True,0.16,mcap proxy < $50M
+jupiter,jupiter-exchange-solana,insider,2025-07-01,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+maverick-protocol,maverick-protocol,insider,2025-07-01,38168000.0,insiders|privateSale,Advisors|Foundation & Treasury|Investors,False,0.019084,mcap proxy < $50M
+zetachain,zetachain,insider,2025-07-02,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+cetus,cetus-protocol,insider,2025-07-02,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+memecore,memecore,insider,2025-07-03,100000000.0,insiders,Team,True,0.01,no price t-31
+stader,stader,insider,2025-07-05,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+ethena,ethena,insider,2025-07-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+cellana-finance,cellena-finance,insider,2025-07-06,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+hashflow,hashflow,insider,2025-07-07,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+immutablex,immutable-x,insider,2025-07-07,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+stepn,stepn,insider,2025-07-08,38064000.0,insiders|privateSale,Private Sale|Team,False,0.006392581059016,ok
+credbull,credbull,insider,2025-07-08,8655555.555555556,Uncategorized|privateSale,KOL Round|Private Sale,True,0.0092375192695363,mcap proxy < $50M
+ens,ethereum-name-service,insider,2025-07-09,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+delysium,delysium,insider,2025-07-10,63333333.33333333,insiders|privateSale,Private Sale|Strategic Sale|Team,False,0.0211111111111111,ok
+flare,flare-networks,insider,2025-07-10,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+carv,carv,insider,2025-07-11,38777777.77777778,insiders|privateSale,Early Investors|Founding Team & Advisors|Private Fundraising,True,0.0387777777777777,ok
+bouncebit,bouncebit,insider,2025-07-12,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,ok
+pump,pump-fun,insider,2025-07-12,20000000000.0,insiders,Foundation,True,0.02,no price t-31
+uxd,uxd-protocol-token,insider,2025-07-14,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,no price t-31
+sei,sei-network,insider,2025-07-14,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+starknet-bridge,starknet,insider,2025-07-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+connex,connex,insider,2025-07-15,1300000.0,insiders,Advisor & Partner|Team,False,0.013,ok
+numbers-protocol,numbers-protocol,insider,2025-07-16,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+apecoin,apecoin,insider,2025-07-16,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+arbitrum-foundation,arbitrum,insider,2025-07-16,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+debridge,debridge,insider,2025-07-17,246666666.6666667,insiders|privateSale,Core Contributors|Strategic Partners,False,0.0246666666666666,mcap proxy < $50M
+zksync-era,zksync,insider,2025-07-17,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+quantixai,quantixai,insider,2025-07-17,333333.3333333333,privateSale,Investments,False,0.0333333333333333,ok
+sanctum,sanctum-2,insider,2025-07-18,125400000.0,insiders|privateSale,Investors|Team,True,0.1254,mcap proxy < $50M
+uxlink,uxlink,insider,2025-07-18,37500000.0,insiders|privateSale,Partners|Team,False,0.0375,ok
+official-trump,official-trump,insider,2025-07-19,50000000.0,insiders,Creators & CIC Digital 2|Creators & CIC Digital 5,True,0.05,ok
+melania-meme,melania-meme,insider,2025-07-20,22500000.0,insiders,Team Vesting,False,0.0225,ok
+layerzero,layerzero,insider,2025-07-20,23625000.0,insiders,Core Contributors|Strategic Partners,True,0.023625,ok
+fast-token,fasttoken,insider,2025-07-21,20000000.0,insiders,Founders,False,0.02,ok
+altlayer,altlayer,insider,2025-07-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+hypha,gogopool,insider,2025-07-28,719653.8461538461,insiders|privateSale,Advisors|Original Team|Pre IDO Partner Sale|Seed Round,False,0.0319846153846153,mcap proxy < $50M
+renzo,renzo,insider,2025-07-30,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,mcap proxy < $50M
+rhea-finance,rhea-2,insider,2025-07-30,30000000.0,insiders,Marketing,True,0.03,no price t-31
+optimism-foundation,optimism,insider,2025-07-30,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+jupiter,jupiter-exchange-solana,insider,2025-07-31,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+zetachain,zetachain,insider,2025-08-01,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+cetus,cetus-protocol,insider,2025-08-01,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+stader,stader,insider,2025-08-04,1204166.6666666665,insiders|privateSale,Private Sale|Team & Advisors,False,0.0100347222222222,mcap proxy < $50M
+ethena,ethena,insider,2025-08-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+immutablex,immutable-x,insider,2025-08-06,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+cellana-finance,cellena-finance,insider,2025-08-06,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+hashflow,hashflow,insider,2025-08-07,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,ok
+stepn,stepn,insider,2025-08-07,38064000.0,insiders|privateSale,Private Sale|Team,False,0.006392581059016,ok
+credbull,credbull,insider,2025-08-08,8655555.555555556,Uncategorized|privateSale,KOL Round|Private Sale,False,0.0092375192695363,mcap proxy < $50M
+ens,ethereum-name-service,insider,2025-08-08,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2025-08-09,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+delysium,delysium,insider,2025-08-10,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,ok
+bouncebit,bouncebit,insider,2025-08-11,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,ok
+sei,sei-network,insider,2025-08-13,135277777.0,insiders|privateSale,Foundation|Private Sale|Strategic Allocation|Team,False,0.0135277777541111,ok
+cyberconnect,cyberconnect,insider,2025-08-14,3618333.333333333,Uncategorized|insiders|privateSale,Early Integration Partners|Ecosystem Partners|Private Sale|Team & Advisors,False,0.0361833333333333,ok
+uxd,uxd-protocol-token,insider,2025-08-14,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,no price t-31
+etherex,etherex,insider,2025-08-14,87500000.0,insiders,Linea/Consensys,True,0.2121969124291294,no price t-31
+starknet-bridge,starknet,insider,2025-08-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+apecoin,apecoin,insider,2025-08-15,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+arbitrum-foundation,arbitrum,insider,2025-08-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+numbers-protocol,numbers-protocol,insider,2025-08-15,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+quantixai,quantixai,insider,2025-08-17,333333.3333333333,privateSale,Investments,False,0.0333333333333333,ok
+zksync-era,zksync,insider,2025-08-17,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+layerzero,layerzero,insider,2025-08-20,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+fast-token,fasttoken,insider,2025-08-20,20000000.0,insiders,Founders,False,0.02,ok
+melania-meme,melania-meme,insider,2025-08-20,22500000.0,insiders,Team Vesting,False,0.0225,ok
+orderly,orderly-network,insider,2025-08-26,50000000.0,insiders,Team and Advisors,True,0.05,mcap proxy < $50M
+altlayer,altlayer,insider,2025-08-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+renzo,renzo,insider,2025-08-29,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,ok
+optimism-foundation,optimism,insider,2025-08-29,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+layer3,layer3,insider,2025-08-29,45370370.36583333,insiders,Advisors|Core Contributors|Investors,True,0.0136111111111111,mcap proxy < $50M
+jupiter,jupiter-exchange-solana,insider,2025-08-30,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+eigencloud,eigenlayer,insider,2025-08-31,36820227.0,insiders|privateSale,Early Contributors|Investors,True,0.0231436575230123,ok
+zetachain,zetachain,insider,2025-09-01,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+cetus,cetus-protocol,insider,2025-09-01,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+cellana-finance,cellena-finance,insider,2025-09-05,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+ethena,ethena,insider,2025-09-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+hashflow,hashflow,insider,2025-09-06,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+immutablex,immutable-x,insider,2025-09-06,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+credbull,credbull,insider,2025-09-07,8655555.555555556,Uncategorized|privateSale,KOL Round|Private Sale,False,0.0092375192695363,mcap proxy < $50M
+stepn,stepn,insider,2025-09-07,34738800.0,insiders|privateSale,Private Sale|Team,False,0.0058341371083687,ok
+ens,ethereum-name-service,insider,2025-09-08,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2025-09-09,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+delysium,delysium,insider,2025-09-09,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,ok
+bouncebit,bouncebit,insider,2025-09-11,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,ok
+sei,sei-network,insider,2025-09-12,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+starknet-bridge,starknet,insider,2025-09-13,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+uxd,uxd-protocol-token,insider,2025-09-13,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,no price t-31
+arbitrum-foundation,arbitrum,insider,2025-09-14,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+numbers-protocol,numbers-protocol,insider,2025-09-15,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+apecoin,apecoin,insider,2025-09-15,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+zksync-era,zksync,insider,2025-09-16,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+layerzero,layerzero,insider,2025-09-19,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+fast-token,fasttoken,insider,2025-09-19,20000000.0,insiders,Founders,False,0.02,ok
+melania-meme,melania-meme,insider,2025-09-19,22500000.0,insiders,Team Vesting,False,0.0225,ok
+lista-dao,lista,insider,2025-09-19,21562500.0,insiders,Investors & Advisors|Team,False,0.026953125,ok
+velo-finance,velo,insider,2025-09-20,900000000.0,insiders,Founders,False,0.0374960472918375,ok
+altlayer,altlayer,insider,2025-09-25,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+optimism-foundation,optimism,insider,2025-09-29,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+renzo,renzo,insider,2025-09-29,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,ok
+layer3,layer3,insider,2025-09-29,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+zora-protocol,zora,insider,2025-09-29,125000000.0,insiders|privateSale,Investors|Team,True,0.0125,short history
+jupiter,jupiter-exchange-solana,insider,2025-09-29,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+falcon-finance,falcon-finance-ff,insider,2025-09-29,950000000.0,insiders,Marketing|Pre TGE Sale & Marketing,True,0.095,no price t-31
+eigencloud,eigenlayer,insider,2025-09-30,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+maverick-protocol,maverick-protocol,insider,2025-09-30,38168000.0,insiders|privateSale,Advisors|Foundation & Treasury|Investors,False,0.019084,ok
+cetus,cetus-protocol,insider,2025-10-01,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+zetachain,zetachain,insider,2025-10-01,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+doublezero,doublezero,insider,2025-10-02,570000000.0,insiders|privateSale,Jump Crypto|Validators Sale,True,0.057,no price t-31
+portal,wormhole,insider,2025-10-03,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+ethena,ethena,insider,2025-10-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+immutablex,immutable-x,insider,2025-10-06,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+cellana-finance,cellena-finance,insider,2025-10-06,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+stepn,stepn,insider,2025-10-07,34738800.0,insiders|privateSale,Private Sale|Team,False,0.0058341371083687,ok
+hashflow,hashflow,insider,2025-10-07,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,ok
+ens,ethereum-name-service,insider,2025-10-08,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+credbull,credbull,insider,2025-10-08,7916666.666666667,privateSale,Private Sale,False,0.0084489505514051,mcap proxy < $50M
+flare,flare-networks,insider,2025-10-09,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+delysium,delysium,insider,2025-10-10,63333333.33333333,insiders|privateSale,Private Sale|Strategic Sale|Team,False,0.0211111111111111,ok
+carv,carv,insider,2025-10-10,38777777.77777778,insiders|privateSale,Early Investors|Founding Team & Advisors|Private Fundraising,False,0.0387777777777777,ok
+chainlink,chainlink,insider,2025-10-10,18750000.0,insiders,Node Operators & Company,False,0.01875,ok
+bouncebit,bouncebit,insider,2025-10-11,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,ok
+sei,sei-network,insider,2025-10-13,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+uxd,uxd-protocol-token,insider,2025-10-14,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,no price t-31
+starknet-bridge,starknet,insider,2025-10-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+deepbook,deep,insider,2025-10-14,613333333.3333333,insiders|privateSale,Early Contributors|Investors,True,0.0613333333333333,ok
+apecoin,apecoin,insider,2025-10-15,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+arbitrum-foundation,arbitrum,insider,2025-10-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+numbers-protocol,numbers-protocol,insider,2025-10-15,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+omni-network,omni-network,insider,2025-10-16,638640625.0,insiders|privateSale,Advisors|Core Contributors|Investors,False,0.0851520833333333,ok
+zksync-era,zksync,insider,2025-10-16,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+debridge,debridge,insider,2025-10-17,246666666.6666667,insiders|privateSale,Core Contributors|Strategic Partners,False,0.0246666666666666,ok
+uxlink,uxlink,insider,2025-10-17,37500000.0,insiders|privateSale,Partners|Team,False,0.0375,ok
+layerzero,layerzero,insider,2025-10-19,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+melania-meme,melania-meme,insider,2025-10-19,22500000.0,insiders,Team Vesting,False,0.0225,ok
+fast-token,fasttoken,insider,2025-10-20,20000000.0,insiders,Founders,False,0.02,ok
+hyperswap,hyperswap,insider,2025-10-20,25000000.0,privateSale,Early Investors,True,0.3530563498538736,no price t-31
+rain,rain,insider,2025-10-23,12185955043.817184,Uncategorized,"Contributors, Advisors & Partners Claims|Private Sale Claims|Team Claims",True,0.0105964826467975,short history
+altlayer,altlayer,insider,2025-10-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+grass,grass,insider,2025-10-28,126000000.0,privateSale,Early Investors,True,0.126,ok
+hypha,gogopool,insider,2025-10-28,719653.8461538461,insiders|privateSale,Advisors|Original Team|Pre IDO Partner Sale|Seed Round,False,0.0319846153846153,mcap proxy < $50M
+rhea-finance,rhea-2,insider,2025-10-29,15000000.0,insiders,Marketing,False,0.015,short history
+renzo,renzo,insider,2025-10-29,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,ok
+optimism-foundation,optimism,insider,2025-10-29,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+zora-protocol,zora,insider,2025-10-29,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,ok
+jupiter,jupiter-exchange-solana,insider,2025-10-29,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+layer3,layer3,insider,2025-10-29,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+portal,wormhole,insider,2025-10-31,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+across,across-protocol,insider,2025-10-31,23367914.0,insiders|privateSale,Risk Labs Team|Strategic Raise,False,0.023367914,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2025-10-31,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+zetachain,zetachain,insider,2025-11-01,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+cetus,cetus-protocol,insider,2025-11-01,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,ok
+ethena,ethena,insider,2025-11-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+immutablex,immutable-x,insider,2025-11-05,13888888.888888888,insiders,Project Development,False,0.0069444444444444,ok
+cellana-finance,cellena-finance,insider,2025-11-05,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+hashflow,hashflow,insider,2025-11-06,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+stepn,stepn,insider,2025-11-07,34738800.0,insiders|privateSale,Private Sale|Team,False,0.0058341371083687,ok
+credbull,credbull,insider,2025-11-07,7916666.666666667,privateSale,Private Sale,False,0.0084489505514051,mcap proxy < $50M
+ens,ethereum-name-service,insider,2025-11-07,937500.0,insiders,DAO Community Treasury,False,0.009375,ok
+flare,flare-networks,insider,2025-11-08,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+delysium,delysium,insider,2025-11-09,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,ok
+bouncebit,bouncebit,insider,2025-11-11,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,ok
+sei,sei-network,insider,2025-11-12,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+cyberconnect,cyberconnect,insider,2025-11-13,3618333.333333333,Uncategorized|insiders|privateSale,Early Integration Partners|Ecosystem Partners|Private Sale|Team & Advisors,False,0.0361833333333333,ok
+starknet-bridge,starknet,insider,2025-11-13,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+uxd,uxd-protocol-token,insider,2025-11-13,62562499.99999999,insiders|privateSale,Seed investors|Team,False,0.0164594843462246,no price t-31
+numbers-protocol,numbers-protocol,insider,2025-11-14,5468750.0,insiders,Team and Advisors,False,0.00546875,mcap proxy < $50M
+arbitrum-foundation,arbitrum,insider,2025-11-14,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+apecoin,apecoin,insider,2025-11-15,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+zksync-era,zksync,insider,2025-11-16,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+melania-meme,melania-meme,insider,2025-11-19,22500000.0,insiders,Team Vesting,False,0.0225,ok
+usual,usual,insider,2025-11-19,100000000.0,insiders|privateSale,Investors|Team & Advisors,True,0.0353588902331203,mcap proxy < $50M
+fast-token,fasttoken,insider,2025-11-19,20000000.0,insiders,Founders,False,0.02,ok
+layerzero,layerzero,insider,2025-11-19,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+altlayer,altlayer,insider,2025-11-25,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+grass,grass,insider,2025-11-27,10500000.0,privateSale,Early Investors,False,0.0105,ok
+portal,wormhole,insider,2025-11-28,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+jupiter,jupiter-exchange-solana,insider,2025-11-28,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+layer3,layer3,insider,2025-11-28,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+optimism-foundation,optimism,insider,2025-11-29,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+zora-protocol,zora,insider,2025-11-29,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,ok
+renzo,renzo,insider,2025-11-29,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,ok
+across,across-protocol,insider,2025-11-30,17637668.0,insiders|privateSale,Risk Labs Team|Strategic Raise,False,0.017637668,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2025-11-30,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+zetachain,zetachain,insider,2025-12-01,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+cetus,cetus-protocol,insider,2025-12-01,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,mcap proxy < $50M
+humidifi,humidifi,insider,2025-12-03,80000000.0,insiders,Foundation,True,0.08,no price t-31
+ethena,ethena,insider,2025-12-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+cellana-finance,cellena-finance,insider,2025-12-05,6250000.0,insiders,Team,False,0.00625,no price t-31
+stepn,stepn,insider,2025-12-07,34738800.0,insiders|privateSale,Private Sale|Team,False,0.0058341371083687,ok
+hashflow,hashflow,insider,2025-12-07,5208333.333333333,privateSale,Early Investors,False,0.0052083333333333,mcap proxy < $50M
+credbull,credbull,insider,2025-12-08,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,True,0.0136369026443732,mcap proxy < $50M
+delysium,delysium,insider,2025-12-09,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,ok
+flare,flare-networks,insider,2025-12-09,1016960000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0096951105039276,ok
+rain,rain,insider,2025-12-09,59121145222.08597,Uncategorized,"Contributors, Advisors & Partners Claims|Private Sale Claims|Strategic Sale Claims|Team Claims",True,0.051409691497466,short history
+movement,movement,insider,2025-12-09,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,True,0.0114583333333333,ok
+magic-eden,magic-eden,insider,2025-12-10,193964091.0,insiders,Contributors|Strategic Participants,True,0.1939640910310342,ok
+bouncebit,bouncebit,insider,2025-12-11,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,ok
+sei,sei-network,insider,2025-12-13,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+starknet-bridge,starknet,insider,2025-12-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+apecoin,apecoin,insider,2025-12-15,8257575.757575757,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0082575757575757,ok
+arbitrum-foundation,arbitrum,insider,2025-12-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+zksync-era,zksync,insider,2025-12-16,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+melania-meme,melania-meme,insider,2025-12-19,22500000.0,insiders,Team Vesting,False,0.0225,ok
+lista-dao,lista,insider,2025-12-19,21562500.0,insiders,Investors & Advisors|Team,False,0.026953125,ok
+chainlink,chainlink,insider,2025-12-19,11250000.0,insiders,Node Operators & Company,False,0.01125,ok
+layerzero,layerzero,insider,2025-12-19,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+level-finance,level,insider,2025-12-25,3333333.333333333,insiders,Team,False,0.0666666666666666,mcap proxy < $50M
+portal,wormhole,insider,2025-12-26,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+altlayer,altlayer,insider,2025-12-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+grass,grass,insider,2025-12-27,10500000.0,privateSale,Early Investors,False,0.0105,ok
+jupiter,jupiter-exchange-solana,insider,2025-12-28,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+zora-protocol,zora,insider,2025-12-29,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,ok
+optimism-foundation,optimism,insider,2025-12-29,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+renzo,renzo,insider,2025-12-29,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,mcap proxy < $50M
+layer3,layer3,insider,2025-12-29,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2025-12-31,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+maverick-protocol,maverick-protocol,insider,2025-12-31,36350000.0,insiders|privateSale,Advisors|Investors,False,0.018175,mcap proxy < $50M
+cetus,cetus-protocol,insider,2025-12-31,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,mcap proxy < $50M
+xdc-network,xdce-crowd-sale,insider,2026-01-01,441176470.0,insiders,Founders and Team,False,0.0159608427173291,ok
+zetachain,zetachain,insider,2026-01-01,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+ethena,ethena,insider,2026-01-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+cellana-finance,cellena-finance,insider,2026-01-05,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+hashflow,hashflow,insider,2026-01-06,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+credbull,credbull,insider,2026-01-07,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,False,0.0136369026443732,no price t-31
+stepn,stepn,insider,2026-01-07,34738800.0,insiders|privateSale,Private Sale|Team,False,0.0058341371083687,ok
+flare,flare-networks,insider,2026-01-08,886400000.0,insiders|privateSale,Backers|Flare Foundation|Flare Labs|Flare VC Fund|Team,False,0.0084504267136184,ok
+movement,movement,insider,2026-01-08,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,False,0.0114583333333333,ok
+delysium,delysium,insider,2026-01-09,63333333.33333333,insiders|privateSale,Private Sale|Strategic Sale|Team,False,0.0211111111111111,mcap proxy < $50M
+carv,carv,insider,2026-01-09,38777777.77777778,insiders|privateSale,Early Investors|Founding Team & Advisors|Private Fundraising,False,0.0387777777777777,ok
+bouncebit,bouncebit,insider,2026-01-11,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,ok
+sei,sei-network,insider,2026-01-12,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+starknet-bridge,starknet,insider,2026-01-13,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+arbitrum-foundation,arbitrum,insider,2026-01-14,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+apecoin,apecoin,insider,2026-01-15,7500000.0,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0075,ok
+uxlink,uxlink,insider,2026-01-16,37500000.0,insiders|privateSale,Partners|Team,False,0.0375,mcap proxy < $50M
+debridge,debridge,insider,2026-01-16,246666666.6666667,insiders|privateSale,Core Contributors|Strategic Partners,False,0.0246666666666666,ok
+zksync-era,zksync,insider,2026-01-16,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+official-trump,official-trump,insider,2026-01-17,50000000.0,insiders,Creators & CIC Digital 3|Creators & CIC Digital 6,True,0.05,ok
+ondo-finance,ondo-finance,insider,2026-01-17,918049208.8,insiders|privateSale,Private Sales|Protocol Development,False,0.09180492088,ok
+melania-meme,melania-meme,insider,2026-01-19,22500000.0,insiders,Team Vesting,False,0.0225,ok
+layerzero,layerzero,insider,2026-01-19,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+plume-mainnet,plume,insider,2026-01-21,1353000000.0,insiders|privateSale,Core Contributors|Early Backers,True,0.1353,ok
+river,river,insider,2026-01-22,1500000.0,privateSale,Investors,True,0.015,short history
+portal,wormhole,insider,2026-01-23,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+altlayer,altlayer,insider,2026-01-25,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+grass,grass,insider,2026-01-27,10500000.0,privateSale,Early Investors,False,0.0105,ok
+hypha,gogopool,insider,2026-01-27,719653.8461538461,insiders|privateSale,Advisors|Original Team|Pre IDO Partner Sale|Seed Round,False,0.0319846153846153,mcap proxy < $50M
+jupiter,jupiter-exchange-solana,insider,2026-01-27,53472222.22,insiders,Mercurial Stakeholders|Team,False,0.007638888888615,ok
+layer3,layer3,insider,2026-01-28,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+optimism-foundation,optimism,insider,2026-01-28,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+zora-protocol,zora,insider,2026-01-29,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,ok
+renzo,renzo,insider,2026-01-29,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,mcap proxy < $50M
+rhea-finance,rhea-2,insider,2026-01-29,15000000.0,insiders,Marketing,False,0.015,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2026-01-30,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+zetachain,zetachain,insider,2026-01-31,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+across,across-protocol,insider,2026-01-31,22173067.0,privateSale,Strategic Raise,False,0.022173067,mcap proxy < $50M
+cetus,cetus-protocol,insider,2026-01-31,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,mcap proxy < $50M
+cellana-finance,cellena-finance,insider,2026-02-04,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+quai-network,quai-network,insider,2026-02-05,18248392.57142857,insiders|privateSale,Development Company|Seed 2,True,0.0114233424970119,mcap proxy < $50M
+ethena,ethena,insider,2026-02-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+stepn,stepn,insider,2026-02-06,34738800.0,insiders|privateSale,Private Sale|Team,False,0.0058341371083687,ok
+credbull,credbull,insider,2026-02-06,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,False,0.0136369026443732,no price t-31
+berachain,berachain-bera,insider,2026-02-06,42583333.33333333,insiders|privateSale,Initial Core Contributors|Investors,True,0.0750966677507013,ok
+hashflow,hashflow,insider,2026-02-06,5208333.333333333,privateSale,Early Investors,False,0.0052083333333333,mcap proxy < $50M
+delysium,delysium,insider,2026-02-08,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,mcap proxy < $50M
+movement,movement,insider,2026-02-08,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,False,0.0114583333333333,ok
+solayer,solayer,insider,2026-02-10,98308333.33333334,insiders|privateSale,Investors|Team and Advisors,True,0.0983083333333333,ok
+bouncebit,bouncebit,insider,2026-02-10,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,ok
+sei,sei-network,insider,2026-02-12,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+cyberconnect,cyberconnect,insider,2026-02-13,3618333.333333333,Uncategorized|insiders|privateSale,Early Integration Partners|Ecosystem Partners|Private Sale|Team & Advisors,False,0.0361833333333333,mcap proxy < $50M
+starknet-bridge,starknet,insider,2026-02-13,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+arbitrum-foundation,arbitrum,insider,2026-02-14,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+apecoin,apecoin,insider,2026-02-14,7500000.0,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0075,ok
+zksync-era,zksync,insider,2026-02-15,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+vana,vana,insider,2026-02-15,969169.604863222,insiders|privateSale,Investors|Team,True,0.0080764124955503,ok
+solv-protocol,solv-protocol,insider,2026-02-16,126483113.51351352,insiders|privateSale,"Private Sale|Team, Advisors and Contractors",True,0.0130934900117508,mcap proxy < $50M
+rain,rain,insider,2026-02-16,74620364668.3944,Uncategorized,"Contributors, Advisors & Partners Claims|Private Sale Claims|Strategic Sale Claims|Team Claims",False,0.0648872736246907,short history
+kaito,kaito,insider,2026-02-18,9250000.0,insiders|privateSale,Core Contributors|Early Backers,True,0.00925,ok
+layerzero,layerzero,insider,2026-02-18,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+melania-meme,melania-meme,insider,2026-02-18,22500000.0,insiders,Team Vesting,False,0.0225,ok
+portal,wormhole,insider,2026-02-20,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+altlayer,altlayer,insider,2026-02-24,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+jupiter,jupiter-exchange-solana,insider,2026-02-25,77968558.7,insiders,Mercurial Stakeholders,False,0.011138365528635,ok
+grass,grass,insider,2026-02-26,10500000.0,privateSale,Early Investors,False,0.0105,ok
+optimism-foundation,optimism,insider,2026-02-28,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+renzo,renzo,insider,2026-02-28,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,mcap proxy < $50M
+across,across-protocol,insider,2026-02-28,11886898.0,privateSale,Strategic Raise,False,0.011886898,mcap proxy < $50M
+zora-protocol,zora,insider,2026-02-28,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,ok
+layer3,layer3,insider,2026-02-28,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+cetus,cetus-protocol,insider,2026-03-02,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2026-03-02,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+zetachain,zetachain,insider,2026-03-02,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+opinion,opinion,insider,2026-03-04,77000000.0,insiders,Marketing,True,0.077000000000924,no price t-31
+ethena,ethena,insider,2026-03-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+cellana-finance,cellena-finance,insider,2026-03-07,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+quai-network,quai-network,insider,2026-03-07,25331725.904761907,insiders|privateSale,Development Company|Seed 1 Investors|Seed 2|Strategic|Team,True,0.0158574504531207,ok
+hashflow,hashflow,insider,2026-03-08,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+credbull,credbull,insider,2026-03-09,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,False,0.0136369026443732,no price t-31
+movement,movement,insider,2026-03-10,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,False,0.0114583333333333,ok
+delysium,delysium,insider,2026-03-11,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,mcap proxy < $50M
+bouncebit,bouncebit,insider,2026-03-13,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,mcap proxy < $50M
+sei,sei-network,insider,2026-03-14,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+starknet-bridge,starknet,insider,2026-03-15,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+apecoin,apecoin,insider,2026-03-16,7500000.0,insiders,Jane Goodall Legacy Foundation|founders|launch contributors|yuga labs,False,0.0075,ok
+arbitrum-foundation,arbitrum,insider,2026-03-16,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+vana,vana,insider,2026-03-17,969169.604863222,insiders|privateSale,Investors|Team,False,0.0080764124955503,ok
+zksync-era,zksync,insider,2026-03-18,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+quantixai,quantixai,insider,2026-03-18,1000000.0,insiders,Team,True,0.1,ok
+solv-protocol,solv-protocol,insider,2026-03-19,126483113.51351352,insiders|privateSale,"Private Sale|Team, Advisors and Contractors",False,0.0130934900117508,mcap proxy < $50M
+portal,wormhole,insider,2026-03-20,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+kaito,kaito,insider,2026-03-20,9250000.0,insiders|privateSale,Core Contributors|Early Backers,False,0.00925,ok
+lista-dao,lista,insider,2026-03-21,21562500.0,insiders,Investors & Advisors|Team,False,0.026953125,mcap proxy < $50M
+melania-meme,melania-meme,insider,2026-03-21,22500000.0,insiders,Team Vesting,False,0.0225,ok
+layerzero,layerzero,insider,2026-03-21,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+walrus-protocol,walrus-2,insider,2026-03-27,607500000.0,insiders|privateSale,Early Contributor|Investors|Mysten Labs,True,0.1215000000106919,ok
+altlayer,altlayer,insider,2026-03-27,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,mcap proxy < $50M
+grass,grass,insider,2026-03-29,10500000.0,privateSale,Early Investors,False,0.0105,ok
+layer3,layer3,insider,2026-03-30,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+optimism-foundation,optimism,insider,2026-03-30,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+gunz,gunz,insider,2026-03-31,293277777.7777778,insiders|privateSale,Advisors|Private A|Private B|Strategic Round,True,0.0293145862139814,mcap proxy < $50M
+zora-protocol,zora,insider,2026-03-31,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,ok
+renzo,renzo,insider,2026-03-31,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,mcap proxy < $50M
+maverick-protocol,maverick-protocol,insider,2026-04-01,38168000.0,insiders|privateSale,Advisors|Foundation & Treasury|Investors,False,0.019084,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2026-04-01,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+cetus,cetus-protocol,insider,2026-04-02,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,mcap proxy < $50M
+zetachain,zetachain,insider,2026-04-02,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+chainlink,chainlink,insider,2026-04-03,19000000.0,insiders,Node Operators & Company,False,0.019,ok
+stakestone,stakestone,insider,2026-04-03,13125000.0,insiders|privateSale,Investor|Team,True,0.013125,mcap proxy < $50M
+ethena,ethena,insider,2026-04-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+cellana-finance,cellena-finance,insider,2026-04-06,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+quai-network,quai-network,insider,2026-04-07,15912869.21904762,insiders|privateSale,Development Company|Seed 2|Strategic|Team,False,0.009961324236522,mcap proxy < $50M
+hashflow,hashflow,insider,2026-04-07,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+credbull,credbull,insider,2026-04-08,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,False,0.0136369026443732,no price t-31
+movement,movement,insider,2026-04-09,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,False,0.0114583333333333,ok
+babylon-protocol,babylon,insider,2026-04-10,612500000.0,insiders|privateSale,Advisors|Early Private Round Investors|Team,True,0.0464277313882611,mcap proxy < $50M
+delysium,delysium,insider,2026-04-10,63333333.33333333,insiders|privateSale,Private Sale|Strategic Sale|Team,False,0.0211111111111111,mcap proxy < $50M
+carv,carv,insider,2026-04-11,38777777.77777778,insiders|privateSale,Early Investors|Founding Team & Advisors|Private Fundraising,False,0.0387777777777777,mcap proxy < $50M
+bouncebit,bouncebit,insider,2026-04-12,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,mcap proxy < $50M
+sei,sei-network,insider,2026-04-13,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+starknet-bridge,starknet,insider,2026-04-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+arbitrum-foundation,arbitrum,insider,2026-04-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+vana,vana,insider,2026-04-16,969169.604863222,insiders|privateSale,Investors|Team,False,0.0080764124955503,ok
+zksync-era,zksync,insider,2026-04-17,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+omni-network,omni-network,insider,2026-04-17,638640625.0,insiders|privateSale,Advisors|Core Contributors|Investors,False,0.0851520833333333,ok
+portal,wormhole,insider,2026-04-17,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+debridge,debridge,insider,2026-04-17,246666666.6666667,insiders|privateSale,Core Contributors|Strategic Partners,False,0.0246666666666666,ok
+solv-protocol,solv-protocol,insider,2026-04-18,126483113.51351352,insiders|privateSale,"Private Sale|Team, Advisors and Contractors",False,0.0130934900117508,mcap proxy < $50M
+uxlink,uxlink,insider,2026-04-18,37500000.0,insiders|privateSale,Partners|Team,False,0.0375,mcap proxy < $50M
+layerzero,layerzero,insider,2026-04-20,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+kaito,kaito,insider,2026-04-20,9250000.0,insiders|privateSale,Core Contributors|Early Backers,False,0.00925,ok
+limitless-exchange,limitless-3,insider,2026-04-22,50000000.0,privateSale,Investors,True,0.05,mcap proxy < $50M
+dolomite,dolomite,insider,2026-04-24,115731960.0,Uncategorized,Advisors|Core Team|Long Vest Investors,True,0.11573196,mcap proxy < $50M
+altlayer,altlayer,insider,2026-04-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,mcap proxy < $50M
+hypha,gogopool,insider,2026-04-28,719653.8461538461,insiders|privateSale,Advisors|Original Team|Pre IDO Partner Sale|Seed Round,False,0.0319846153846153,mcap proxy < $50M
+grass,grass,insider,2026-04-28,10500000.0,privateSale,Early Investors,False,0.0105,ok
+b2-buzz,bsquared-network,insider,2026-04-29,1423333.3333333335,insiders|privateSale,Investors|Team & Advisors,True,0.0067780876332124,ok
+zora-protocol,zora,insider,2026-04-30,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,ok
+layer3,layer3,insider,2026-04-30,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+renzo,renzo,insider,2026-04-30,320033333.3333333,insiders|privateSale,Core Contributors|Fundraising,False,0.0326077863997673,mcap proxy < $50M
+optimism-foundation,optimism,insider,2026-04-30,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+gunz,gunz,insider,2026-04-30,293277777.7777778,insiders|privateSale,Advisors|Private A|Private B|Strategic Round,False,0.0293145862139814,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2026-05-01,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+cetus,cetus-protocol,insider,2026-05-02,8333333.333333333,insiders,Team & Advisors,False,0.0083333333333333,mcap proxy < $50M
+zetachain,zetachain,insider,2026-05-02,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+stakestone,stakestone,insider,2026-05-03,13125000.0,insiders|privateSale,Investor|Team,False,0.013125,ok
+tangible,tangible,insider,2026-05-04,5559999.9444,Uncategorized,Pre Seed & Advisors|Team,True,0.1668,no price t-31
+ethena,ethena,insider,2026-05-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+cellana-finance,cellena-finance,insider,2026-05-07,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+quai-network,quai-network,insider,2026-05-07,15912869.21904762,insiders|privateSale,Development Company|Seed 2|Strategic|Team,False,0.009961324236522,mcap proxy < $50M
+hashflow,hashflow,insider,2026-05-08,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+credbull,credbull,insider,2026-05-09,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,False,0.0136369026443732,no price t-31
+movement,movement,insider,2026-05-10,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,False,0.0114583333333333,ok
+delysium,delysium,insider,2026-05-11,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,mcap proxy < $50M
+bouncebit,bouncebit,insider,2026-05-12,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,mcap proxy < $50M
+cbrs,cerebras-bstocks-tokenized-stock,insider,2026-05-14,2500000.0,insiders,Employee Early Release,True,0.0113837988825162,no price t-31
+sei,sei-network,insider,2026-05-14,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+sign,sign-global,insider,2026-05-15,111111111.1111111,insiders|privateSale,Backers|Early Team Members,True,0.0111111111111111,ok
+cyberconnect,cyberconnect,insider,2026-05-15,3618333.333333333,Uncategorized|insiders|privateSale,Early Integration Partners|Ecosystem Partners|Private Sale|Team & Advisors,False,0.0361833333333333,mcap proxy < $50M
+portal,wormhole,insider,2026-05-15,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+starknet-bridge,starknet,insider,2026-05-15,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+arbitrum-foundation,arbitrum,insider,2026-05-16,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+solv-protocol,solv-protocol,insider,2026-05-17,419476314.21,privateSale,Bitcoin Reserve Offering,False,0.0434240490900621,mcap proxy < $50M
+vana,vana,insider,2026-05-17,969169.604863222,insiders|privateSale,Investors|Team,False,0.0080764124955503,ok
+zksync-era,zksync,insider,2026-05-18,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+pyth,pyth-network,insider,2026-05-19,462500000.0,insiders|privateSale,Private Sales|Protocol Development,False,0.04625,ok
+kaito,kaito,insider,2026-05-20,9250000.0,insiders|privateSale,Core Contributors|Early Backers,False,0.00925,ok
+layerzero,layerzero,insider,2026-05-21,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+nest,nest-2,insider,2026-05-22,50000000.0,privateSale,Raise,True,0.0244105128227366,short history
+limitless-exchange,limitless-3,insider,2026-05-23,8333333.333333333,privateSale,Investors,False,0.0083333333333333,mcap proxy < $50M
+solstice,solstice,insider,2026-05-24,20000000.0,privateSale,Strategic TVL Partners,True,0.02,no price t-31
+rain,rain,insider,2026-05-26,52722750944.862175,Uncategorized,"Contributors, Advisors & Partners Claims|Private Sale Claims|Strategic Sale Claims|Team Claims",False,0.0458458703868366,ok
+altlayer,altlayer,insider,2026-05-27,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,mcap proxy < $50M
+grass,grass,insider,2026-05-29,10500000.0,privateSale,Early Investors,False,0.0105,ok
+b2-buzz,bsquared-network,insider,2026-05-29,1423333.3333333335,insiders|privateSale,Investors|Team & Advisors,False,0.0067780876332124,mcap proxy < $50M
+zora-protocol,zora,insider,2026-05-30,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,ok
+layer3,layer3,insider,2026-05-30,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+optimism-foundation,optimism,insider,2026-05-30,32212254.720000003,insiders|privateSale,Investors|Team,False,0.0074962518842507,ok
+renzo,renzo,insider,2026-05-30,83333333.33333333,insiders,Core Contributors,False,0.0084907265909195,mcap proxy < $50M
+gunz,gunz,insider,2026-05-31,293277777.7777778,insiders|privateSale,Advisors|Private A|Private B|Strategic Round,False,0.0293145862139814,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2026-06-01,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+zetachain,zetachain,insider,2026-06-02,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+stakestone,stakestone,insider,2026-06-03,13125000.0,insiders|privateSale,Investor|Team,False,0.013125,mcap proxy < $50M
+humidifi,humidifi,insider,2026-06-03,142500000.0,insiders,Foundation|Labs,True,0.1425,short history
+ethena,ethena,insider,2026-06-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+quai-network,quai-network,insider,2026-06-06,15912869.21904762,insiders|privateSale,Development Company|Seed 2|Strategic|Team,False,0.009961324236522,mcap proxy < $50M
+cellana-finance,cellena-finance,insider,2026-06-06,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+hashflow,hashflow,insider,2026-06-07,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+credbull,credbull,insider,2026-06-08,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,False,0.0136369026443732,no price t-31
+movement,movement,insider,2026-06-09,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,False,0.0114583333333333,ok
+magic-eden,magic-eden,insider,2026-06-10,165073219.69,insiders,Contributors|Strategic Participants,False,0.1650732197164117,ok
+delysium,delysium,insider,2026-06-10,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,mcap proxy < $50M
+portal,wormhole,insider,2026-06-12,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+bouncebit,bouncebit,insider,2026-06-12,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,mcap proxy < $50M
+sei,sei-network,insider,2026-06-13,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+alaya-ai,alaya-ai,insider,2026-06-14,64166666.66666667,insiders|privateSale,Adviser|KOL Round|Private Round|Seed Round|Team,True,0.0128333333333333,mcap proxy < $50M
+starknet-bridge,starknet,insider,2026-06-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+sign,sign-global,insider,2026-06-14,111111111.1111111,insiders|privateSale,Backers|Early Team Members,False,0.0111111111111111,mcap proxy < $50M
+arbitrum-foundation,arbitrum,insider,2026-06-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+vana,vana,insider,2026-06-16,969169.604863222,insiders|privateSale,Investors|Team,False,0.0080764124955503,ok
+zksync-era,zksync,insider,2026-06-17,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+spark,spark-2,insider,2026-06-17,300000000.0,insiders,Team,True,0.03,ok
+solv-protocol,solv-protocol,insider,2026-06-18,126483113.51351352,insiders|privateSale,"Private Sale|Team, Advisors and Contractors",False,0.0130934900117508,mcap proxy < $50M
+chainlink,chainlink,insider,2026-06-19,21000000.0,insiders,Node Operators & Company,False,0.021,ok
+kaito,kaito,insider,2026-06-19,9250000.0,insiders|privateSale,Core Contributors|Early Backers,False,0.00925,ok
+layerzero,layerzero,insider,2026-06-20,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+lista-dao,lista,insider,2026-06-20,21562500.0,insiders,Investors & Advisors|Team,False,0.026953125,mcap proxy < $50M
+limitless-exchange,limitless-3,insider,2026-06-22,8333333.333333333,privateSale,Investors,False,0.0083333333333333,mcap proxy < $50M
+humanity,humanity,insider,2026-06-24,161111111.1111111,insiders|privateSale,Investors|Team,True,0.0161111111111111,ok
+rain,rain,insider,2026-06-25,11594574271.434029,Uncategorized,"Contributors, Advisors & Partners Claims|Private Sale Claims|Team Claims",False,0.0100822384968991,ok
+cbrs,cerebras-bstocks-tokenized-stock,insider,2026-06-25,27700000.0,insiders,Q1 Earnings Release,True,0.1261324916182796,no price t-31
+altlayer,altlayer,insider,2026-06-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,mcap proxy < $50M
+resolv,resolv,insider,2026-06-27,18241468.041666668,insiders|privateSale,Advisors|Private Sale|Team,True,0.0182414681875984,mcap proxy < $50M
+grass,grass,insider,2026-06-28,10500000.0,privateSale,Early Investors,False,0.0105,ok
+b2-buzz,bsquared-network,insider,2026-06-29,1423333.3333333335,insiders|privateSale,Investors|Team & Advisors,False,0.0067780876332124,mcap proxy < $50M
+layer3,layer3,insider,2026-06-30,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+zora-protocol,zora,insider,2026-06-30,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,mcap proxy < $50M
+gunz,gunz,insider,2026-06-30,293277777.7777778,insiders|privateSale,Advisors|Private A|Private B|Strategic Round,False,0.0293145862139814,mcap proxy < $50M
+renzo,renzo,insider,2026-06-30,83333333.33333333,insiders,Core Contributors,False,0.0084907265909195,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2026-07-01,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+maverick-protocol,maverick-protocol,insider,2026-07-01,38168000.0,insiders|privateSale,Advisors|Foundation & Treasury|Investors,False,0.019084,mcap proxy < $50M
+zetachain,zetachain,insider,2026-07-02,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+stakestone,stakestone,insider,2026-07-03,13125000.0,insiders|privateSale,Investor|Team,False,0.013125,mcap proxy < $50M
+ethena,ethena,insider,2026-07-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+cellana-finance,cellena-finance,insider,2026-07-07,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+quai-network,quai-network,insider,2026-07-07,15912869.21904762,insiders|privateSale,Development Company|Seed 2|Strategic|Team,False,0.009961324236522,mcap proxy < $50M
+hashflow,hashflow,insider,2026-07-08,5208333.333333333,privateSale,Early Investors,False,0.0052083333333333,mcap proxy < $50M
+credbull,credbull,insider,2026-07-09,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,False,0.0136369026443732,no price t-31
+movement,movement,insider,2026-07-10,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,False,0.0114583333333333,ok
+portal,wormhole,insider,2026-07-10,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+flare,flare-networks,insider,2026-07-10,1200000000.0,privateSale,Backers,False,0.011440108366812,ok
+carv,carv,insider,2026-07-11,38777777.77777778,insiders|privateSale,Early Investors|Founding Team & Advisors|Private Fundraising,False,0.0387777777777777,mcap proxy < $50M
+delysium,delysium,insider,2026-07-11,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,mcap proxy < $50M
+pump,pump-fun,insider,2026-07-12,82500000000.0,insiders,Existing Investors|Team,True,0.0825,ok
+bouncebit,bouncebit,insider,2026-07-12,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,mcap proxy < $50M
+sei,sei-network,insider,2026-07-14,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+sign,sign-global,insider,2026-07-15,111111111.1111111,insiders|privateSale,Backers|Early Team Members,False,0.0111111111111111,mcap proxy < $50M
+alaya-ai,alaya-ai,insider,2026-07-15,64166666.66666667,insiders|privateSale,Adviser|KOL Round|Private Round|Seed Round|Team,False,0.0128333333333333,mcap proxy < $50M
+starknet-bridge,starknet,insider,2026-07-15,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+arbitrum-foundation,arbitrum,insider,2026-07-16,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+vana,vana,insider,2026-07-17,969169.604863222,insiders|privateSale,Investors|Team,False,0.0080764124955503,ok
+zksync-era,zksync,insider,2026-07-17,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+uxlink,uxlink,insider,2026-07-18,37500000.0,insiders|privateSale,Partners|Team,False,0.0375,mcap proxy < $50M
+debridge,debridge,insider,2026-07-18,246666666.6666667,insiders|privateSale,Core Contributors|Strategic Partners,False,0.0246666666666666,ok
+solv-protocol,solv-protocol,insider,2026-07-18,126483113.51351352,insiders|privateSale,"Private Sale|Team, Advisors and Contractors",False,0.0130934900117508,mcap proxy < $50M
+kaito,kaito,insider,2026-07-20,9250000.0,insiders|privateSale,Core Contributors|Early Backers,False,0.00925,ok
+layerzero,layerzero,insider,2026-07-20,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+limitless-exchange,limitless-3,insider,2026-07-22,8333333.333333333,privateSale,Investors,False,0.0083333333333333,mcap proxy < $50M
+humanity,humanity,insider,2026-07-24,161111111.1111111,insiders|privateSale,Investors|Team,False,0.0161111111111111,ok
+altlayer,altlayer,insider,2026-07-27,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,mcap proxy < $50M
+resolv,resolv,insider,2026-07-27,18241468.041666668,insiders|privateSale,Advisors|Private Sale|Team,False,0.0182414681875984,mcap proxy < $50M
+grass,grass,insider,2026-07-28,10500000.0,privateSale,Early Investors,False,0.0105,ok
+b2-buzz,bsquared-network,insider,2026-07-29,1423333.3333333335,insiders|privateSale,Investors|Team & Advisors,False,0.0067780876332124,mcap proxy < $50M
+hypha,gogopool,insider,2026-07-29,719653.8461538461,insiders|privateSale,Advisors|Original Team|Pre IDO Partner Sale|Seed Round,False,0.0319846153846153,mcap proxy < $50M
+layer3,layer3,insider,2026-07-30,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+renzo,renzo,insider,2026-07-30,83333333.33333333,insiders,Core Contributors,False,0.0084907265909195,mcap proxy < $50M
+zora-protocol,zora,insider,2026-07-30,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,mcap proxy < $50M
+gunz,gunz,insider,2026-07-31,293277777.7777778,insiders|privateSale,Advisors|Private A|Private B|Strategic Round,False,0.0293145862139814,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2026-08-01,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+zetachain,zetachain,insider,2026-08-02,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+stakestone,stakestone,insider,2026-08-02,13125000.0,insiders|privateSale,Investor|Team,False,0.013125,mcap proxy < $50M
+ethena,ethena,insider,2026-08-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+quai-network,quai-network,insider,2026-08-06,15912869.21904762,insiders|privateSale,Development Company|Seed 2|Strategic|Team,False,0.009961324236522,mcap proxy < $50M
+rain,rain,insider,2026-08-06,6517029811.735413,Uncategorized,"Contributors, Advisors & Partners Claims|Private Sale Claims|Team Claims",False,0.0056669824449873,ok
+cellana-finance,cellena-finance,insider,2026-08-06,6250000.0,insiders,Team,False,0.00625,mcap proxy < $50M
+portal,wormhole,insider,2026-08-07,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+hashflow,hashflow,insider,2026-08-07,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+credbull,credbull,insider,2026-08-08,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,False,0.0136369026443732,no price t-31
+movement,movement,insider,2026-08-09,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,False,0.0114583333333333,mcap proxy < $50M
+spcx,spacex-bstocks-tokenized-stock,insider,2026-08-10,1367300000.0,insiders,180-Day Lock-up|Additional Release Shares,True,0.1018407366808672,short history
+delysium,delysium,insider,2026-08-10,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,mcap proxy < $50M
+pump,pump-fun,insider,2026-08-12,6875000000.0,insiders,Existing Investors|Team,False,0.006875,ok
+bouncebit,bouncebit,insider,2026-08-12,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,mcap proxy < $50M
+sei,sei-network,insider,2026-08-13,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+cyberconnect,cyberconnect,insider,2026-08-14,3618333.333333333,Uncategorized|insiders|privateSale,Early Integration Partners|Ecosystem Partners|Private Sale|Team & Advisors,False,0.0361833333333333,mcap proxy < $50M
+starknet-bridge,starknet,insider,2026-08-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+alaya-ai,alaya-ai,insider,2026-08-14,64166666.66666667,insiders|privateSale,Adviser|KOL Round|Private Round|Seed Round|Team,False,0.0128333333333333,mcap proxy < $50M
+arbitrum-foundation,arbitrum,insider,2026-08-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+vana,vana,insider,2026-08-16,969169.604863222,insiders|privateSale,Investors|Team,False,0.0080764124955503,ok
+zksync-era,zksync,insider,2026-08-17,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+solv-protocol,solv-protocol,insider,2026-08-17,445945269.638,privateSale,Bitcoin Reserve Offering,False,0.0461641065877846,mcap proxy < $50M
+cbrs,cerebras-bstocks-tokenized-stock,insider,2026-08-19,14600000.0,insiders,Scheduled Releases,True,0.0664813854738946,short history
+kaito,kaito,insider,2026-08-19,9250000.0,insiders|privateSale,Core Contributors|Early Backers,False,0.00925,ok
+layerzero,layerzero,insider,2026-08-20,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+limitless-exchange,limitless-3,insider,2026-08-22,8333333.333333333,privateSale,Investors,False,0.0083333333333333,mcap proxy < $50M
+humanity,humanity,insider,2026-08-24,161111111.1111111,insiders|privateSale,Investors|Team,False,0.0161111111111111,ok
+altlayer,altlayer,insider,2026-08-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,mcap proxy < $50M
+resolv,resolv,insider,2026-08-27,18241468.041666668,insiders|privateSale,Advisors|Private Sale|Team,False,0.0182414681875984,mcap proxy < $50M
+b2-buzz,bsquared-network,insider,2026-08-28,1423333.3333333335,insiders|privateSale,Investors|Team & Advisors,False,0.0067780876332124,mcap proxy < $50M
+grass,grass,insider,2026-08-28,10500000.0,privateSale,Early Investors,False,0.0105,ok
+layer3,layer3,insider,2026-08-29,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+gunz,gunz,insider,2026-08-30,293277777.7777778,insiders|privateSale,Advisors|Private A|Private B|Strategic Round,False,0.0293145862139814,mcap proxy < $50M
+zora-protocol,zora,insider,2026-08-30,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,mcap proxy < $50M
+renzo,renzo,insider,2026-08-30,83333333.33333333,insiders,Core Contributors,False,0.0084907265909195,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2026-08-31,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+zetachain,zetachain,insider,2026-09-01,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,mcap proxy < $50M
+stakestone,stakestone,insider,2026-09-02,13125000.0,insiders|privateSale,Investor|Team,False,0.013125,mcap proxy < $50M
+portal,wormhole,insider,2026-09-04,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+ethena,ethena,insider,2026-09-05,171875000.0,insiders|privateSale,Investors|Team,False,0.0114583333333333,ok
+quai-network,quai-network,insider,2026-09-06,15912869.21904762,insiders|privateSale,Development Company|Seed 2|Strategic|Team,False,0.009961324236522,mcap proxy < $50M
+hashflow,hashflow,insider,2026-09-07,5208333.333333333,privateSale,Early Investors,False,0.0052083333333333,mcap proxy < $50M
+credbull,credbull,insider,2026-09-08,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,False,0.0136369026443732,no price t-31
+spcx,spacex-bstocks-tokenized-stock,insider,2026-09-09,319000000.0,insiders,180-Day Lock-up,False,0.0237601075120285,short history
+movement,movement,insider,2026-09-09,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,False,0.0114583333333333,mcap proxy < $50M
+delysium,delysium,insider,2026-09-09,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,mcap proxy < $50M
+pump,pump-fun,insider,2026-09-11,6875000000.0,insiders,Existing Investors|Team,False,0.006875,ok
+bouncebit,bouncebit,insider,2026-09-11,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,mcap proxy < $50M
+alaya-ai,alaya-ai,insider,2026-09-13,64166666.66666667,insiders|privateSale,Adviser|KOL Round|Private Round|Seed Round|Team,False,0.0128333333333333,mcap proxy < $50M
+sei,sei-network,insider,2026-09-13,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+starknet-bridge,starknet,insider,2026-09-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+arbitrum-foundation,arbitrum,insider,2026-09-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+zksync-era,zksync,insider,2026-09-16,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,mcap proxy < $50M
+cbrs,cerebras-bstocks-tokenized-stock,insider,2026-09-16,14600000.0,insiders,Scheduled Releases,False,0.0664813854738946,short history
+vana,vana,insider,2026-09-16,969169.604863222,insiders|privateSale,Investors|Team,False,0.0080764124955503,ok
+solv-protocol,solv-protocol,insider,2026-09-17,126483113.51351352,insiders|privateSale,"Private Sale|Team, Advisors and Contractors",False,0.0130934900117508,mcap proxy < $50M
+lista-dao,lista,insider,2026-09-19,21562500.0,insiders,Investors & Advisors|Team,False,0.026953125,mcap proxy < $50M
+layerzero,layerzero,insider,2026-09-19,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+kaito,kaito,insider,2026-09-19,9250000.0,insiders|privateSale,Core Contributors|Early Backers,False,0.00925,ok
+limitless-exchange,limitless-3,insider,2026-09-21,8333333.333333333,privateSale,Investors,False,0.0083333333333333,mcap proxy < $50M
+humanity,humanity,insider,2026-09-23,161111111.1111111,insiders|privateSale,Investors|Team,False,0.0161111111111111,ok
+altlayer,altlayer,insider,2026-09-25,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,mcap proxy < $50M
+plasma,plasma,insider,2026-09-25,1666666666.6666667,insiders|privateSale,Investors|Team,True,0.1666666666666666,ok
+resolv,resolv,insider,2026-09-26,18241468.041666668,insiders|privateSale,Advisors|Private Sale|Team,False,0.0182414681875984,mcap proxy < $50M
+grass,grass,insider,2026-09-27,10500000.0,privateSale,Early Investors,False,0.0105,ok
+b2-buzz,bsquared-network,insider,2026-09-28,1423333.3333333335,insiders|privateSale,Investors|Team & Advisors,False,0.0067780876332124,mcap proxy < $50M
+falcon-finance,falcon-finance-ff,insider,2026-09-29,68055555.55555555,insiders|privateSale,Core Team & Early Contributors|Investors,True,0.0068055555555555,ok
+renzo,renzo,insider,2026-09-29,83333333.33333333,insiders,Core Contributors,False,0.0084907265909195,mcap proxy < $50M
+zora-protocol,zora,insider,2026-09-29,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,mcap proxy < $50M
+layer3,layer3,insider,2026-09-29,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+gunz,gunz,insider,2026-09-30,209944444.44444445,insiders|privateSale,Advisors|Private A|Private B,False,0.0209850011939071,mcap proxy < $50M
+maverick-protocol,maverick-protocol,insider,2026-10-01,36350000.0,insiders|privateSale,Advisors|Investors,False,0.018175,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2026-10-01,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
+zetachain,zetachain,insider,2026-10-01,22458333.333333336,insiders,Core Contributors|Purchasers & Advisors,False,0.0106944444444444,ok
+doublezero,doublezero,insider,2026-10-02,1555000000.0,insiders|privateSale,Builders|Institutions|Jump Crypto|Malbec Labs|Team|Validators Sale,True,0.1555,ok
+portal,wormhole,insider,2026-10-02,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+stakestone,stakestone,insider,2026-10-02,13125000.0,insiders|privateSale,Investor|Team,False,0.013125,mcap proxy < $50M
+ethena,ethena,insider,2026-10-05,1500000000.0,insiders|privateSale,Investors|Team,False,0.1,ok
+quai-network,quai-network,insider,2026-10-06,15912869.21904762,insiders|privateSale,Development Company|Seed 2|Strategic|Team,False,0.009961324236522,mcap proxy < $50M
+hashflow,hashflow,insider,2026-10-07,7983333.333333333,insiders|privateSale,Core Team|Early Investors,False,0.0079833333333333,mcap proxy < $50M
+credbull,credbull,insider,2026-10-08,12777777.777777778,insiders|privateSale,Core & Future Team|Partners & Advisors|Private Sale,False,0.0136369026443732,no price t-31
+movement,movement,insider,2026-10-09,114583333.33333334,insiders|privateSale,Early Backers|Early Contributors|Foundation,False,0.0114583333333333,mcap proxy < $50M
+spcx,spacex-bstocks-tokenized-stock,insider,2026-10-09,328400000.0,insiders,180-Day Lock-up,False,0.024460248611129,short history
+chainlink,chainlink,insider,2026-10-09,18750000.0,insiders,Node Operators & Company,False,0.01875,ok
+carv,carv,insider,2026-10-10,38777777.77777778,insiders|privateSale,Early Investors|Founding Team & Advisors|Private Fundraising,False,0.0387777777777777,mcap proxy < $50M
+delysium,delysium,insider,2026-10-10,33333333.33333333,insiders|privateSale,Strategic Sale|Team,False,0.0111111111111111,mcap proxy < $50M
+bouncebit,bouncebit,insider,2026-10-12,29925000.0,insiders|privateSale,Advisors|Investors|Team,False,0.01425,mcap proxy < $50M
+pump,pump-fun,insider,2026-10-12,6875000000.0,insiders,Existing Investors|Team,False,0.006875,ok
+sei,sei-network,insider,2026-10-13,106111110.0,insiders|privateSale,Private Sale|Strategic Allocation|Team,False,0.0106111110424444,ok
+alaya-ai,alaya-ai,insider,2026-10-14,64166666.66666667,insiders|privateSale,Adviser|KOL Round|Private Round|Seed Round|Team,False,0.0128333333333333,ok
+starknet-bridge,starknet,insider,2026-10-14,207606430.8260869,insiders|privateSale,Donations|Early Contributors|Foundation Strategic Reserves|Foundation Treasury|Grants including Development Partners|Investors|Starkware,False,0.0207710286135322,ok
+cbrs,cerebras-bstocks-tokenized-stock,insider,2026-10-14,19400000.0,insiders,Scheduled Releases,False,0.0883382793283258,short history
+arbitrum-foundation,arbitrum,insider,2026-10-15,92645833.33333334,insiders|privateSale,"Investors|Team, Contributors & Advisors",False,0.0092645833333333,ok
+vana,vana,insider,2026-10-16,969169.604863222,insiders|privateSale,Investors|Team,False,0.0080764124955503,ok
+zksync-era,zksync,insider,2026-10-17,173038250.0,insiders|privateSale,Investors|Team,False,0.0082399166666666,ok
+omni-network,omni-network,insider,2026-10-17,638640625.0,insiders|privateSale,Advisors|Core Contributors|Investors,False,0.0851520833333333,ok
+debridge,debridge,insider,2026-10-17,246666666.6666667,insiders|privateSale,Core Contributors|Strategic Partners,False,0.0246666666666666,ok
+uxlink,uxlink,insider,2026-10-17,37500000.0,insiders|privateSale,Partners|Team,False,0.0375,mcap proxy < $50M
+solv-protocol,solv-protocol,insider,2026-10-18,126483113.51351352,insiders|privateSale,"Private Sale|Team, Advisors and Contractors",False,0.0130934900117508,mcap proxy < $50M
+kaito,kaito,insider,2026-10-19,9250000.0,insiders|privateSale,Core Contributors|Early Backers,False,0.00925,ok
+layerzero,layerzero,insider,2026-10-20,23625000.0,insiders,Core Contributors|Strategic Partners,False,0.023625,ok
+limitless-exchange,limitless-3,insider,2026-10-22,90833333.33333331,insiders|privateSale,Investors|Team,True,0.0908333333333333,mcap proxy < $50M
+apriori,apriori,insider,2026-10-23,116666666.66666669,insiders|privateSale,Core Contributors|Early Backers,True,0.1166666666666666,mcap proxy < $50M
+humanity,humanity,insider,2026-10-23,161111111.1111111,insiders|privateSale,Investors|Team,False,0.0161111111111111,ok
+plasma,plasma,insider,2026-10-25,138888888.8888889,insiders|privateSale,Investors|Team,False,0.0138888888888888,ok
+altlayer,altlayer,insider,2026-10-26,158680000.44444445,insiders|privateSale,Advisors|Investors|Protocol Development|Team,False,0.0158680000031876,ok
+resolv,resolv,insider,2026-10-27,18241468.041666668,insiders|privateSale,Advisors|Private Sale|Team,False,0.0182414681875984,mcap proxy < $50M
+grass,grass,insider,2026-10-28,41116666.66666667,insiders|privateSale,Contributors|Early Investors,False,0.0411166666666666,ok
+b2-buzz,bsquared-network,insider,2026-10-28,1423333.3333333335,insiders|privateSale,Investors|Team & Advisors,False,0.0067780876332124,mcap proxy < $50M
+hypha,gogopool,insider,2026-10-28,719653.8461538461,insiders|privateSale,Advisors|Original Team|Pre IDO Partner Sale|Seed Round,False,0.0319846153846153,mcap proxy < $50M
+layer3,layer3,insider,2026-10-29,45370370.36583333,insiders,Advisors|Core Contributors|Investors,False,0.0136111111111111,mcap proxy < $50M
+falcon-finance,falcon-finance-ff,insider,2026-10-29,68055555.55555555,insiders|privateSale,Core Team & Early Contributors|Investors,False,0.0068055555555555,ok
+gunz,gunz,insider,2026-10-30,209944444.44444445,insiders|privateSale,Advisors|Private A|Private B,False,0.0209850011939071,mcap proxy < $50M
+renzo,renzo,insider,2026-10-30,83333333.33333333,insiders,Core Contributors,False,0.0084907265909195,mcap proxy < $50M
+portal,wormhole,insider,2026-10-30,50411392.40506329,insiders,Core Contributors|Ecosystem & Incubation|Guardian Nodes|Strategic Network Participants,False,0.0050411392405063,ok
+zora-protocol,zora,insider,2026-10-30,125000000.0,insiders|privateSale,Investors|Team,False,0.0125,mcap proxy < $50M
+eigencloud,eigenlayer,insider,2026-10-31,36820227.0,insiders|privateSale,Early Contributors|Investors,False,0.0231436575230123,ok
